@@ -170,13 +170,19 @@ export async function runWorkerTick(limit = 20): Promise<{ processed: number; re
     [nowIso, limit]
   );
 
+  let processed = 0;
   for (const job of pendingJobs) {
-    await executeSql(`UPDATE jobs SET status = 'processing', updated_at = ${nowSqlExpr()} WHERE id = ?`, [job.id]);
+    const claim = await executeSql(
+      `UPDATE jobs SET status = 'processing', updated_at = ${nowSqlExpr()} WHERE id = ? AND status = 'pending'`,
+      [job.id]
+    );
+    if (claim.affectedRows !== 1) continue;
     await processSingleJob(job);
+    processed += 1;
   }
 
   const reminders = await dispatchDueAppointmentReminders();
-  return { processed: pendingJobs.length, reminders };
+  return { processed, reminders };
 }
 
 // Execute continuous loop ONLY when invoked directly as the standalone worker process

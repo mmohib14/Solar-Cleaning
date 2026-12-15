@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "functions": {
+    "app.ts": {
+      "includeFiles": [
+        "views/**",
+        "images-manifest.json",
+        "migrations/schema.mysql.sql"
+      ],
+      "maxDuration": 60
+    }
+  }
+}

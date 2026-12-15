@@ -17,6 +17,7 @@
     }
   },
   "include": [
+    "app.ts",
     "server.ts",
     "config/**/*.ts",
     "migrations/**/*.ts",

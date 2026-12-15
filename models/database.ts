@@ -228,7 +228,7 @@ export async function initDatabase(): Promise<DbDialect> {
         password: process.env.MYSQL_PASSWORD || '',
         database: process.env.MYSQL_DATABASE,
         waitForConnections: true,
-        connectionLimit: 10,
+        connectionLimit: process.env.VERCEL === '1' ? 2 : 10,
         timezone: 'Z',
       });
       await mysqlPool.query('SELECT 1');
@@ -243,9 +243,17 @@ export async function initDatabase(): Promise<DbDialect> {
       activeDialect = 'mysql';
       return activeDialect;
     } catch (err) {
-      console.warn('[DB] MySQL unavailable, falling back to local SQLite persistence:', err);
       mysqlPool = null;
+      if (process.env.VERCEL === '1') {
+        console.error('[DB] MySQL unavailable in the Vercel runtime:', err);
+        throw new Error('Vercel requires a reachable MySQL database; SQLite fallback is not persistent.');
+      }
+      console.warn('[DB] MySQL unavailable, falling back to local SQLite persistence:', err);
     }
+  }
+
+  if (process.env.VERCEL === '1') {
+    throw new Error('Vercel deployments require MySQL environment variables; SQLite is local-preview only.');
   }
 
   const dataDir = path.resolve(process.cwd(), 'data');

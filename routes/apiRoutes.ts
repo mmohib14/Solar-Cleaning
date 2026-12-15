@@ -1,11 +1,42 @@
+import { timingSafeEqual } from 'node:crypto';
 import { Router } from 'express';
 import { submitLeadHandler } from '../controllers/leadController';
+import { runWorkerTick } from '../jobs/worker';
 import { verifyCsrfProtection } from '../middleware/csrfMiddleware';
 import { publicLeadLimiter } from '../middleware/rateLimitMiddleware';
 import { getActivePlans, getActiveServices, getApprovedReviews, getPricingRules, getPublicSettingsMap } from '../models/contentModel';
 import { queryOne } from '../models/database';
 
 const router = Router();
+
+router.get('/cron/worker', async (req, res) => {
+  const expectedSecret = (process.env.CRON_SECRET || '').trim();
+  if (!expectedSecret) {
+    res.status(503).json({ error: 'Scheduled worker is not configured.' });
+    return;
+  }
+  if (expectedSecret.length < 32) {
+    res.status(503).json({ error: 'CRON_SECRET must contain at least 32 characters.' });
+    return;
+  }
+
+  const authorization = req.get('authorization') || '';
+  const providedSecret = authorization.startsWith('Bearer ') ? authorization.slice(7) : '';
+  const expected = Buffer.from(expectedSecret);
+  const provided = Buffer.from(providedSecret);
+  if (provided.length !== expected.length || !timingSafeEqual(provided, expected)) {
+    res.status(401).json({ error: 'Unauthorized.' });
+    return;
+  }
+
+  try {
+    const result = await runWorkerTick(10);
+    res.json({ status: 'ok', ...result });
+  } catch (err) {
+    console.error('[Cron] Worker tick failed:', err);
+    res.status(500).json({ error: 'Scheduled worker execution failed.' });
+  }
+});
 
 router.get('/health', async (_req, res) => {
   try {

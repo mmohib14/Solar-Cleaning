@@ -14,6 +14,17 @@ import pageRouter from './routes/pageRoutes';
 import seoRouter from './routes/seoRoutes';
 
 export async function createApp() {
+  if (process.env.VERCEL === '1') {
+    const required = ['MYSQL_HOST', 'MYSQL_USER', 'MYSQL_DATABASE', 'SESSION_SECRET'];
+    const missing = required.filter((key) => !(process.env[key] || '').trim());
+    if (missing.length > 0) {
+      throw new Error(`Missing required Vercel environment variables: ${missing.join(', ')}`);
+    }
+    if ((process.env.SESSION_SECRET || '').trim().length < 32) {
+      throw new Error('SESSION_SECRET must contain at least 32 characters on Vercel.');
+    }
+  }
+
   const dialect = await initDatabase();
   await seedDatabase();
 
