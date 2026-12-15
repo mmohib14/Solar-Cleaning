@@ -1,0 +1,75 @@
+<%
+  const postMediaMap = {
+    'solar-panel-cleaning-cost-mclean-va': 'process-step-2',
+    'how-often-clean-solar-panels-northern-virginia': 'season-autumn',
+    'mclean-pollen-season-solar-panels': 'season-spring',
+    'squirrel-damage-prevention-solar-panels-mclean': 'critter-squirrel',
+    'deionized-pure-water-solar-cleaning-explained': 'window-pure-droplets',
+    'solar-panel-cleaning-manufacturer-warranty-guide': 'res-racking-closeup',
+    'signs-your-solar-panels-need-cleaning': 'ba-before',
+    'winter-snow-care-solar-panels-virginia': 'season-winter',
+    'commercial-solar-maintenance-checklist-mclean': 'com-rooftop-tilted',
+    'before-after-solar-cleaning-case-studies-mclean': 'ba-after',
+  };
+%>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+  <%- include('../partials/breadcrumbs') %>
+
+  <main>
+    <!-- 1. Full-Screen Blog Hero -->
+    <%- include('../partials/hero-full', {
+      heroMedia: 'season-autumn',
+      heroKicker: 'Northern Virginia Solar Library',
+      heroHeadline: 'McLean Solar Care Guides & Blog',
+      heroSubline: 'Practical field guides on pollen cycles, cost factors, deionized water, and wildlife mesh.',
+      heroPrimaryCta: 'Request Free Quote'
+    }) %>
+
+    <!-- 2. Visual 10-Article Photo Card Grid -->
+    <section class="section section-surface" data-section="blog-visual-grid" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">10 Local Guides</p>
+          <h2>Explore McLean Solar Care Articles</h2>
+        </div>
+
+        <div class="photo-grid-2">
+          <% posts.forEach(function(post) { %>
+            <% const mId = postMediaMap[post.slug] || 'res-panel-grid'; %>
+            <article class="photo-card">
+              <a href="/blog/<%= post.slug %>" class="photo-card-media" tabindex="-1" aria-hidden="true">
+                <%- include('../partials/picture', { media: mId, sizes: '(max-width: 720px) 100vw, 50vw' }) %>
+              </a>
+              <div class="photo-card-body">
+                <div class="meta-line">
+                  <span><%= post.category %></span>
+                  <span aria-hidden="true">·</span>
+                  <span><%= post.readTime %></span>
+                  <span aria-hidden="true">·</span>
+                  <span><%= post.publishedLabel %></span>
+                </div>
+                <h3><a href="/blog/<%= post.slug %>"><%= post.title %></a></h3>
+                <p class="muted" style="font-size:0.875rem;margin-bottom:12px;"><%= post.excerpt %></p>
+                <a href="/blog/<%= post.slug %>" style="font-weight:600;text-decoration:underline;margin-top:auto;">Read Article →</a>
+              </div>
+            </article>
+          <% }); %>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Block: Call Now + The ONE Form + Service-Area Map -->
+    <%- include('../partials/closing-block') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+</body>
+</html>

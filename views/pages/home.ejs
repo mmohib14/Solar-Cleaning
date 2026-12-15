@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+
+  <main>
+    <%- include('../partials/hero-full', {
+      heroMedia: 'hero-main',
+      heroKicker: 'Local solar care · McLean, VA 22101 & 22102',
+      heroHeadline: 'Professional Solar Panel Cleaning in McLean, VA',
+      heroSubline: 'Pure water cleaning for cleaner panels, better care, and lasting performance.',
+      heroPrimaryCta: 'Get Free Quote'
+    }) %>
+
+    <section class="trust-strip" aria-label="Our service standards">
+      <div class="container trust-strip-inner">
+        <span><i aria-hidden="true">✦</i> Pure Water Cleaning</span>
+        <span><i aria-hidden="true">↘</i> No High Pressure Washing</span>
+        <span><i aria-hidden="true">⌂</i> Residential &amp; Commercial</span>
+        <span><i aria-hidden="true">●</i> Local McLean Service</span>
+      </div>
+    </section>
+
+    <section class="section why-section" data-section="why-us" data-reveal>
+      <div class="container split-band">
+        <div class="why-media">
+          <%- include('../partials/picture', { media: 'res-panel-grid', sizes: '(max-width: 900px) 100vw, 50vw' }) %>
+          <span class="why-photo-note">Gentle care for residential solar</span>
+        </div>
+        <div class="why-copy">
+          <p class="kicker">Care for your roof and panels</p>
+          <h2>Clean panels. A careful process.</h2>
+          <p class="muted">McLean tree cover leaves pollen, sap, and debris on rooftop arrays. Our low-impact process is built around the surface and your property.</p>
+          <ul class="benefit-list">
+            <li><span>01</span><div><strong>Mineral-free rinse</strong><p>Deionized water dries without mineral spots.</p></div></li>
+            <li><span>02</span><div><strong>Gentle by design</strong><p>Soft brushes, no pressure washing or soaps.</p></div></li>
+            <li><span>03</span><div><strong>Clear follow-through</strong><p>Every visit includes a visual review.</p></div></li>
+          </ul>
+          <a href="/about" class="text-link">Learn about our approach <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <%- include('../partials/sections/services-visual-grid') %>
+    <%- include('../partials/sections/before-after-band', { sliderId: 'home-ba-range' }) %>
+    <%- include('../partials/sections/process-timeline') %>
+
+    <section class="section homepage-calculator" data-section="calculator" data-reveal>
+      <div class="container">
+        <div class="section-heading-row">
+          <div class="section-header">
+            <p class="kicker">A clear starting point</p>
+            <h2>Estimate your service</h2>
+            <p class="muted">Adjust the details for an estimate based on your roof and array.</p>
+          </div>
+          <a href="/pricing" class="text-link">Pricing details <span aria-hidden="true">→</span></a>
+        </div>
+
+        <% if (calculatorPublished) { %>
+          <div
+            class="homepage-calc-layout"
+            data-calculator-root
+            data-pricing-rules="<%- JSON.stringify(pricingRules).replace(/"/g, '&quot;') %>"
+          >
+            <div class="homepage-calc-controls">
+              <div class="field">
+                <div class="calc-field-heading">
+                  <label for="home-calc-panels">Number of solar panels</label>
+                  <strong class="tabular" data-calc-panels-val>20 Panels</strong>
+                </div>
+                <input id="home-calc-panels" type="range" min="4" max="160" value="20" data-calc-panels />
+              </div>
+
+              <div class="field">
+                <label>Roof height</label>
+                <div class="segmented" role="group" aria-label="Roof height">
+                  <button type="button" class="seg-btn" data-calc-story="1">1 story</button>
+                  <button type="button" class="seg-btn is-active" data-calc-story="2">2 stories</button>
+                  <button type="button" class="seg-btn" data-calc-story="3">3 stories</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>Roof access</label>
+                <div class="segmented" role="group" aria-label="Roof access">
+                  <button type="button" class="seg-btn is-active" data-calc-access="standard">Standard</button>
+                  <button type="button" class="seg-btn" data-calc-access="moderate">Moderate</button>
+                  <button type="button" class="seg-btn" data-calc-access="steep">Steep</button>
+                </div>
+              </div>
+
+              <fieldset class="calc-addons">
+                <legend>Optional add-ons</legend>
+                <label class="checkbox-row"><input type="checkbox" data-calc-addon="critter" /><span>Critter guards</span></label>
+                <label class="checkbox-row"><input type="checkbox" data-calc-addon="gutter" /><span>Gutter cleaning</span></label>
+                <label class="checkbox-row"><input type="checkbox" data-calc-addon="window" /><span>Exterior windows</span></label>
+              </fieldset>
+            </div>
+
+            <aside class="homepage-calc-summary">
+              <p class="kicker">Estimated range</p>
+              <div class="calc-total" data-calc-range aria-live="polite">Calculating…</div>
+              <p class="field-hint">Final pricing is confirmed by phone after reviewing roof access.</p>
+              <ul data-calc-items></ul>
+              <button type="button" class="btn btn-primary" data-calc-lock>Get this estimate</button>
+            </aside>
+          </div>
+        <% } else { %>
+          <div class="calculator-unpublished">
+            <div>
+              <strong>Online estimates are being updated.</strong>
+              <p>Request a free phone estimate for your McLean property.</p>
+            </div>
+            <a href="#the-one-form" class="btn btn-primary">Request an Estimate</a>
+          </div>
+        <% } %>
+      </div>
+    </section>
+
+    <section class="section area-section" data-section="service-area" data-reveal>
+      <div class="container">
+        <%- include('../partials/service-area-map') %>
+      </div>
+    </section>
+
+    <%- include('../partials/sections/reviews-section') %>
+    <%- include('../partials/sections/image-faq', { faqLimit: 6 }) %>
+
+    <section class="final-cta" data-section="final-cta">
+      <div class="container final-cta-inner">
+        <div>
+          <p class="kicker">McLean solar care, made simple</p>
+          <h2>Ready for Cleaner Solar Panels?</h2>
+          <p>Get a free estimate for your McLean property.</p>
+        </div>
+        <div class="final-cta-actions">
+          <a href="#the-one-form" class="btn btn-gold">Get Free Quote</a>
+          <a href="<%= phoneHref %>" class="btn btn-ghost-light" data-call-location="final-cta">Call Now</a>
+        </div>
+      </div>
+    </section>
+
+    <%- include('../partials/the-one-form') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+  <script type="module" src="/js/slider.js"></script>
+  <% if (calculatorPublished) { %>
+  <script type="module" src="/js/calculator.js"></script>
+  <% } %>
+</body>
+</html>

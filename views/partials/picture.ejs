@@ -1,0 +1,36 @@
+<%
+  const imgObj = typeof media === 'string' ? getMedia(media) : media;
+  const imgSizes = typeof sizes !== 'undefined' && sizes ? sizes : '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw';
+  const isEager = typeof eager !== 'undefined' && eager === true;
+  const showCaption = typeof withCaption !== 'undefined' && withCaption === true;
+  const isZoom = typeof zoomable !== 'undefined' && zoomable === true;
+  const customAlt = typeof altOverride !== 'undefined' && altOverride ? altOverride : imgObj.alt;
+  const customCap = typeof captionOverride !== 'undefined' && captionOverride ? captionOverride : imgObj.caption;
+  const avifSet = buildAvifSrcset(imgObj);
+  const webpSet = buildWebpSrcset(imgObj);
+  const lqipStyle = imgObj.blurDataUrl
+    ? `background-image:url('${imgObj.blurDataUrl}');background-size:cover;background-position:center;`
+    : '';
+%>
+<% if (showCaption) { %><figure class="picture-frame <%= isZoom ? 'is-zoomable' : '' %>"><% } %>
+  <picture>
+    <% if (avifSet) { %>
+    <source type="image/avif" srcset="<%= avifSet %>" sizes="<%= imgSizes %>" />
+    <% } %>
+    <source type="image/webp" srcset="<%= webpSet %>" sizes="<%= imgSizes %>" />
+    <img
+      src="<%= imgObj.publicPath %>"
+      width="<%= imgObj.width %>"
+      height="<%= imgObj.height %>"
+      alt="<%= customAlt %>"
+      loading="<%= isEager ? 'eager' : 'lazy' %>"
+      decoding="<%= isEager ? 'sync' : 'async' %>"
+      <% if (isEager) { %>fetchpriority="high"<% } %>
+      referrerpolicy="no-referrer"
+      style="<%= lqipStyle %>"
+    />
+  </picture>
+<% if (showCaption) { %>
+  <figcaption class="picture-caption"><%= customCap %><% if (imgObj.illustrative) { %> · Illustrative image<% } %></figcaption>
+</figure>
+<% } %>

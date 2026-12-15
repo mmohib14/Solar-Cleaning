@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+  <%- include('../partials/breadcrumbs') %>
+
+  <main>
+    <!-- 1. Full-Screen FAQ Hero -->
+    <%- include('../partials/hero-full', {
+      heroMedia: 'process-step-3',
+      heroKicker: 'Plain-Language Answers · McLean 22101 & 22102',
+      heroHeadline: 'Solar Panel Cleaning FAQ',
+      heroSubline: 'Clear answers on deionized water, panel warranties, spring oak pollen, squirrels, and winter safety.',
+      heroPrimaryCta: 'Ask About Your Roof'
+    }) %>
+
+    <!-- 2. Complete 14-Item Visual FAQ Accordion -->
+    <%- include('../partials/sections/image-faq', { faqList: faqs, faqLimit: 14 }) %>
+
+    <!-- 3. Seasonal Northern Virginia Timing Tabs -->
+    <%- include('../partials/sections/seasonal-tabs') %>
+
+    <!-- Closing Block: Call Now + The ONE Form + Service-Area Map -->
+    <%- include('../partials/closing-block') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<%
+  const heroMediaObj = typeof heroMedia !== 'undefined' ? getMedia(heroMedia) : getMedia('hero-main');
+%>
+<section class="hero-full" data-section="hero">
+  <div class="container hero-full-inner">
+    <div class="hero-full-grid">
+      <div class="hero-full-content">
+        <p class="kicker"><%= heroKicker %></p>
+        <h1><%= heroHeadline %></h1>
+        <p class="hero-full-sub"><%= heroSubline %></p>
+        <div class="hero-cta-row">
+          <a href="#the-one-form" class="btn btn-primary"><%= heroPrimaryCta || 'Get a Free Quote' %></a>
+          <a href="<%= phoneHref %>" class="btn btn-secondary" data-call-location="hero">Call Now</a>
+        </div>
+        <ul class="hero-trust-list" aria-label="Service highlights">
+          <li><span aria-hidden="true">✓</span> Pure-water cleaning</li>
+          <li><span aria-hidden="true">✓</span> No high pressure</li>
+          <li><span aria-hidden="true">✓</span> Local McLean service</li>
+        </ul>
+      </div>
+      <figure class="hero-full-media">
+        <%- include('./picture', { media: heroMediaObj, sizes: '(max-width: 900px) 100vw, 52vw', eager: true }) %>
+        <figcaption class="hero-full-caption">
+          <%= heroMediaObj.caption %><% if (heroMediaObj.illustrative) { %> <span>Illustrative image</span><% } %>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>

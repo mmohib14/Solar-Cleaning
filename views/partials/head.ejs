@@ -1,0 +1,67 @@
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title><%= meta.title %></title>
+<meta name="description" content="<%= meta.description %>" />
+<link rel="canonical" href="<%= baseUrl + meta.path %>" />
+<% if (meta.noindex) { %>
+<meta name="robots" content="noindex, nofollow" />
+<% } else { %>
+<meta name="robots" content="index, follow" />
+<% } %>
+<%
+  const ogImgPath = (meta && meta.ogImage) ? meta.ogImage : '/images/og/og-home.webp';
+  const preloadTarget = (meta && meta.preloadImage) ? meta.preloadImage : (typeof getMedia === 'function' ? getMedia('hero-main') : null);
+%>
+<meta property="og:type" content="<%= meta.ogType || 'website' %>" />
+<meta property="og:site_name" content="<%= settings.business_name || siteConfig.businessName %>" />
+<meta property="og:title" content="<%= meta.title %>" />
+<meta property="og:description" content="<%= meta.description %>" />
+<meta property="og:url" content="<%= baseUrl + meta.path %>" />
+<meta property="og:image" content="<%= baseUrl + ogImgPath %>" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="<%= meta.title %>" />
+<meta name="twitter:description" content="<%= meta.description %>" />
+<meta name="twitter:image" content="<%= baseUrl + ogImgPath %>" />
+<% if (typeof analytics !== 'undefined' && analytics.gscVerification) { %>
+<meta name="google-site-verification" content="<%= analytics.gscVerification %>" />
+<% } %>
+<% if (meta.preloadHero && preloadTarget && typeof buildWebpSrcset === 'function') {
+  const avifPreload = typeof buildAvifSrcset === 'function' ? buildAvifSrcset(preloadTarget) : '';
+  const preloadSrcset = avifPreload || buildWebpSrcset(preloadTarget);
+  const preloadType = avifPreload ? 'image/avif' : 'image/webp';
+%>
+<link
+  rel="preload"
+  as="image"
+  type="<%= preloadType %>"
+  fetchpriority="high"
+  imagesrcset="<%= preloadSrcset %>"
+  imagesizes="100vw"
+/>
+<% } %>
+<link rel="stylesheet" href="/css/design-system.css" />
+<script>
+  window.__MSW_CSRF__ = <%- JSON.stringify(csrfToken || '') %>;
+  window.__MSW_USES_COOKIES__ = <%= (typeof analytics !== 'undefined' && analytics.usesNonEssentialCookies) ? 'true' : 'false' %>;
+</script>
+<% if (typeof jsonLdGraphs !== 'undefined' && Array.isArray(jsonLdGraphs)) { %>
+  <% jsonLdGraphs.forEach(function(graphJson) { %>
+<script type="application/ld+json"><%- graphJson %></script>
+  <% }); %>
+<% } %>
+<% if (typeof analytics !== 'undefined' && analytics.ga4Id) { %>
+<script async src="https://www.googletagmanager.com/gtag/js?id=<%= analytics.ga4Id %>"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (localStorage.getItem('msw_cookie_consent') === 'accepted') {
+    gtag('js', new Date());
+    gtag('config', '<%= analytics.ga4Id %>');
+  }
+</script>
+<% } %>
+<% if (typeof turnstileEnabled !== 'undefined' && turnstileEnabled) { %>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<% } %>

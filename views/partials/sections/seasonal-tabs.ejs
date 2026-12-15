@@ -1,0 +1,93 @@
+<%
+  const seasons = [
+    {
+      key: 'spring',
+      label: 'Spring Pollen',
+      mediaId: 'season-spring',
+      title: 'Late-Spring Oak & Pine Pollen',
+      bullets: [
+        'Heavy April–May yellow pollen coats glass panels across Fairfax.',
+        'Sticky tree sap traps windborne dust along frame borders.',
+        'Schedule mid-to-late May washing once oak catkins drop.'
+      ],
+      detail: 'Fairfax County tree canopies release heavy oak, maple, and pine pollen from March through mid-May. Cleaning immediately after peak drop clears stubborn yellow haze before long June daylight hours begin.'
+    },
+    {
+      key: 'summer',
+      label: 'Summer Dust',
+      mediaId: 'season-summer',
+      title: 'UV-Baked Sap & Bird Droppings',
+      bullets: [
+        'High afternoon UV heat bakes opaque bird spots fast.',
+        'Dry Tysons corridor traffic dust builds hazy surface film.',
+        'Cool morning pure-water washes prevent thermal glass shock.'
+      ],
+      detail: 'Midday solar glass reaches high surface temperatures in July and August. We schedule summer residential washes during cooler morning windows using ambient deionized water for zero thermal stress.'
+    },
+    {
+      key: 'autumn',
+      label: 'Autumn Leaves',
+      mediaId: 'season-autumn',
+      title: 'Fall Leaves, Acorns & Gutters',
+      bullets: [
+        'Oak leaves pack underneath panel skirts and into roof valleys.',
+        'Wet debris blocks gutter drainage right below bottom rows.',
+        'Late-fall flush prevents winter moisture dams and critters.'
+      ],
+      detail: 'Dense hardwood neighborhoods like Langley and Chesterbrook drop thick oak foliage in October and November. Pairing autumn array flushing with gutter clearing keeps drainage clear before winter freezes.'
+    },
+    {
+      key: 'winter',
+      label: 'Winter Snow',
+      mediaId: 'season-winter',
+      title: 'Safe Mild-Day Winter Inspections',
+      bullets: [
+        'Never scrape frosted anti-reflective solar glass with metal tools.',
+        'Avoid hot water or de-icing salts on cold arrays.',
+        'Pure-water washing resumes safely whenever days exceed 40°F.'
+      ],
+      detail: 'Freeze-thaw weeks in January and February call for restraint: let snow slide naturally and book a quick pure-water wash on mild 45°F+ Virginia afternoons to clear winter ash and soot.'
+    }
+  ];
+%>
+<section class="section" data-section="seasonal-tabs" data-reveal>
+  <div class="container" data-season-tabs>
+    <div class="section-header">
+      <p class="kicker">Northern Virginia Four-Season Calendar</p>
+      <h2>Solar Care Through Every McLean Season</h2>
+      <p class="muted">Select a season to see how local foliage and weather affect rooftop arrays.</p>
+    </div>
+
+    <div class="season-tab-bar" role="tablist" aria-label="McLean seasonal solar conditions">
+      <% seasons.forEach(function(s, i) { %>
+        <button
+          type="button"
+          role="tab"
+          aria-selected="<%= i === 0 ? 'true' : 'false' %>"
+          class="season-tab-btn <%= i === 0 ? 'is-active' : '' %>"
+          data-season-tab="<%= s.key %>"
+        ><%= s.label %></button>
+      <% }); %>
+    </div>
+
+    <% seasons.forEach(function(s, i) { %>
+      <div class="split-band <%= i === 0 ? '' : 'hidden' %>" role="tabpanel" data-season-panel="<%= s.key %>">
+        <div>
+          <%- include('../picture', { media: s.mediaId, sizes: '(max-width: 900px) 100vw, 50vw', withCaption: true, zoomable: true }) %>
+        </div>
+        <div class="card">
+          <div class="editorial-num"><%= s.label %></div>
+          <h3><%= s.title %></h3>
+          <ul class="short-bullets" style="margin-bottom:16px;">
+            <% s.bullets.forEach(function(b) { %><li><%= b %></li><% }); %>
+          </ul>
+          <a href="#the-one-form" class="btn btn-primary btn-sm">Schedule <%= s.label %> Wash</a>
+          <details class="seo-details">
+            <summary>Seasonal McLean solar care notes</summary>
+            <div class="seo-details-body"><%= s.detail %></div>
+          </details>
+        </div>
+      </div>
+    <% }); %>
+  </div>
+</section>

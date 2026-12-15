@@ -1,0 +1,188 @@
+<%
+  const svcBundles = {
+    'residential-cleaning': {
+      kicker: 'McLean Residential Solar · 22101 & 22102',
+      headline: 'Residential Solar Panel Cleaning in McLean',
+      subline: 'Gentle soft-bristle deionized washing keeping soaps and pressure off home roofs.',
+      pair: [
+        { mediaId: 'season-spring', title: 'Oak & Pine Pollen Film', bullets: ['Spring haze diffuses morning sunlight.', 'Soft bristles lift sticky tree sap.', 'Zero abrasives on tempered glass.'] },
+        { mediaId: 'res-panel-grid', title: 'Spot-Free Glass Restoration', bullets: ['Water filtered under 10 ppm TDS.', 'Dries crystal clear without calcium rings.', 'Safe runoff for yard plantings.'] }
+      ],
+      scope: [
+        { mediaId: 'res-safety-harness', title: 'Anchor & Ladder Care', caption: 'Padded standoffs protect shingle edges and gutters.' },
+        { mediaId: 'res-racking-closeup', title: 'Frame & Seal Check', caption: 'Visual inspection of clamps, flashing, and junction boxes.' },
+        { mediaId: 'process-step-4', title: 'Before & After Photos', caption: 'Emailed inspection proof with GPS metadata stripped.' }
+      ],
+      details: 'Residential solar arrays across McLean sit beneath tall oak, maple, and pine canopies that shed pollen, sap, and acorns. We flood modules with mineral-free deionized water and wash gently using water-fed soft nylon brushes—always verify your panel manufacturer care PDF for warranty requirements.',
+      faqIdx: [0, 1, 2, 3]
+    },
+    'commercial-cleaning': {
+      kicker: 'Commercial & HOA Solar · Tysons & McLean',
+      headline: 'Commercial Solar Cleaning in McLean',
+      subline: 'Scheduled pure-water array washing for flat roofs, offices, schools, and HOAs.',
+      pair: [
+        { mediaId: 'com-rooftop-tilted', title: 'Multi-Row Ballasted Arrays', bullets: ['Coordinated aisle washing along Route 123.', 'Clears concrete dust and exhaust soot.', 'Timestamped asset photo reporting.'] },
+        { mediaId: 'com-large-rows', title: 'Off-Peak Building Coordination', bullets: ['Scheduled around facility quiet windows.', 'Roof drain and scupper checks included.', 'Consistent (<10 ppm) water filtration.'] }
+      ],
+      scope: [
+        { mediaId: 'process-step-1', title: 'Roof Access Brief', caption: 'Coordinate roof keys, safety zones, and water hookups.' },
+        { mediaId: 'process-step-2', title: 'High-Capacity DI Tanks', caption: 'Continuous mineral-free output for large commercial rows.' },
+        { mediaId: 'service-commercial-card', title: 'Portfolio Documentation', caption: 'Before-and-after zone records organized by roof section.' }
+      ],
+      details: 'Commercial flat roofs along the McLean–Tysons border collect airborne HVAC residue, highway soot, and pigeon droppings around tilted ballasted racks. Our pure-water rinse cleans wide row spans smoothly without harsh surfactants entering roof membrane drains.',
+      faqIdx: [8, 3, 4, 9]
+    },
+    'critter-guards': {
+      kicker: 'Wildlife Exclusion · Non-Penetrating Mesh',
+      headline: 'Solar Critter & Squirrel Guards in McLean',
+      subline: 'PVC-coated steel perimeter mesh stopping nesting squirrels and chewing damage safely.',
+      pair: [
+        { mediaId: 'critter-squirrel', title: 'Active Wooded Roof Squirrels', bullets: ['Eastern gray squirrels nest under panels.', 'Dry twigs create roof debris dams.', 'Chewed DC wiring causes system faults.'] },
+        { mediaId: 'service-critter-card', title: 'Non-Penetrating Steel Barrier', bullets: ['Black PVC-coated 1/2-inch steel mesh.', 'Attached using anodized J-clips only.', 'Zero holes drilled into module frames.'] }
+      ],
+      scope: [
+        { mediaId: 'res-racking-closeup', title: 'Under-Array Debris Flush', caption: 'Remove existing nests, acorns, and leaves first.' },
+        { mediaId: 'critter-mesh-edge', title: 'Precision Contour Trim', caption: 'Trimmed cleanly around vents, seams, and conduit.' },
+        { mediaId: 'process-step-4', title: 'Post-Install Seal Check', caption: '360-degree visual check and roof photos provided.' }
+      ],
+      details: 'Wooded McLean parcels near Langley, Great Falls borders, and Woodside Estates experience constant squirrel and bird traffic on roof ridges. Our non-invasive stainless J-clips secure vinyl-coated steel mesh tightly to solar frames without drilling or compromising panel warranties.',
+      faqIdx: [6, 1, 7, 13]
+    },
+    'gutter-cleaning': {
+      kicker: 'Roofline Protection · Bundled Exterior Care',
+      headline: 'Gutter Cleaning Add-On in McLean',
+      subline: 'Clear oak leaves, catkins, and downspout clogs alongside your solar panel wash.',
+      pair: [
+        { mediaId: 'service-gutter-card', title: 'Oak Leaves & Spring Catkins', bullets: ['Leaves accumulate directly beneath bottom rows.', 'Clogged valleys push water under eaves.', 'Downspouts flushed cleanly to the ground.'] },
+        { mediaId: 'gutter-autumn-canopy', title: 'Bundled One-Visit Setup', bullets: ['Avoid paying twice for ladder staging.', 'Clears fascia drip lines around arrays.', 'Ideal late-May and November timing.'] }
+      ],
+      scope: [
+        { mediaId: 'bg-roof-eaves-detail', title: 'Roof Valley Sweep', caption: 'Clear pine needles wedged at array borders.' },
+        { mediaId: 'gallery-patio-roofline', title: 'Downspout Flow Check', caption: 'Confirm unobstructed water drainage away from siding.' },
+        { mediaId: 'process-step-1', title: 'Clean Patio Cleanup', caption: 'Organic gutter debris bagged neatly off walkways.' }
+      ],
+      details: 'Heavy Fairfax oak and tulip poplar canopies drop damp tassels in spring and dense leaves every autumn. Clearing roof valleys and gutters during the same visit as solar cleaning stops dirty splash-back onto bottom glass rows.',
+      faqIdx: [2, 5, 10, 13]
+    },
+    'window-washing': {
+      kicker: 'Spot-Free Exterior Glass · Pure Water',
+      headline: 'Pure-Water Window Washing in McLean',
+      subline: 'Streak-free second- and third-story exterior glass using deionized solar water.',
+      pair: [
+        { mediaId: 'service-window-card', title: 'Three-Story Carbon Reach', bullets: ['Washes upper panes safely from ground.', 'Rinses frames, sills, and glass cleanly.', 'Zero soap film attracting fresh dust.'] },
+        { mediaId: 'window-pure-droplets', title: 'Mineral-Free Clarity', bullets: ['Pure <10 ppm water dries completely clear.', 'Safe on brick, stucco, and wood trim.', 'Easy add-on with rooftop solar care.'] }
+      ],
+      scope: [
+        { mediaId: 'window-exterior-pros', title: 'Screen & Frame Rinse', caption: 'Flush pollen from upper exterior trim channels.' },
+        { mediaId: 'gallery-modern-suburban', title: 'Colonial & Modern Glass', caption: 'Safe for divided-light colonial panes and transoms.' },
+        { mediaId: 'process-step-2', title: 'Same DI Tank Rig', caption: 'Zero harsh ammonia or runoff near flowerbeds.' }
+      ],
+      details: 'Our multi-stage deionized tanks strip hard-water calcium and magnesium ions before water travels up lightweight carbon-fiber brushes—making pure-water window washing an ideal, chemical-free companion to residential solar panel cleaning.',
+      faqIdx: [3, 4, 7, 11]
+    },
+  };
+
+  const b = svcBundles[service.slug] || svcBundles['residential-cleaning'];
+  const svcFaqs = b.faqIdx.map((i) => siteConfig.faqs[i]).filter(Boolean);
+%>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+  <%- include('../partials/breadcrumbs') %>
+
+  <main>
+    <!-- 1. Full-Screen Service Hero -->
+    <%- include('../partials/hero-full', {
+      heroMedia: heroMediaId,
+      heroKicker: b.kicker,
+      heroHeadline: b.headline,
+      heroSubline: b.subline,
+      heroPrimaryCta: 'Request Free Quote'
+    }) %>
+
+    <!-- 2. Factual Standards Counter Band -->
+    <%- include('../partials/sections/counters-band', { bgId: 'bg-virginia-trees' }) %>
+
+    <!-- 3. Two-Up Visual Problem / Solution Pair -->
+    <section class="section" data-section="service-pair" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Why It Matters in McLean</p>
+          <h2>Local Roof Conditions &amp; Pure-Water Care</h2>
+        </div>
+
+        <div class="photo-grid-2">
+          <% b.pair.forEach(function(item, idx) { %>
+            <article class="photo-card">
+              <div class="photo-card-media">
+                <%- include('../partials/picture', { media: item.mediaId, sizes: '(max-width: 720px) 100vw, 50vw', zoomable: true }) %>
+              </div>
+              <div class="photo-card-body">
+                <div class="editorial-num">0<%= idx + 1 %></div>
+                <h3><%= item.title %></h3>
+                <ul class="short-bullets">
+                  <% item.bullets.forEach(function(bul) { %><li><%= bul %></li><% }); %>
+                </ul>
+              </div>
+            </article>
+          <% }); %>
+        </div>
+
+        <details class="seo-details">
+          <summary>Detailed McLean technical notes for <%= service.short_title %></summary>
+          <div class="seo-details-body"><%= b.details %></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 4. Included Scope Visual Grid (3 Photos) -->
+    <section class="section section-surface" data-section="service-scope" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">What Is Included</p>
+          <h2>Every <%= service.short_title %> Visit Covers</h2>
+        </div>
+
+        <div class="photo-grid-3">
+          <% b.scope.forEach(function(item, idx) { %>
+            <figure class="photo-card" style="margin:0;">
+              <div class="photo-card-media">
+                <%- include('../partials/picture', { media: item.mediaId, sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+              </div>
+              <figcaption class="photo-card-body">
+                <div class="editorial-num">0<%= idx + 1 %></div>
+                <h3><%= item.title %></h3>
+                <p class="muted" style="font-size:0.875rem;margin:0 0 8px 0;"><%= item.caption %></p>
+                <% if (service.features[idx]) { %>
+                  <span style="font-size:0.8125rem;color:var(--color-navy);font-weight:600;">✓ <%= service.features[idx] %></span>
+                <% } %>
+              </figcaption>
+            </figure>
+          <% }); %>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Before / After Slider -->
+    <%- include('../partials/sections/before-after-band', { sliderId: 'svc-ba-range' }) %>
+
+    <!-- 6. 4-Step Workflow Photo Timeline -->
+    <%- include('../partials/sections/process-timeline') %>
+
+    <!-- 7. Service-Specific Questions -->
+    <%- include('../partials/sections/image-faq', { faqList: svcFaqs, faqLimit: 4 }) %>
+
+    <!-- Closing Block: Call Now + The ONE Form + Service-Area Map -->
+    <%- include('../partials/closing-block') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+  <script type="module" src="/js/slider.js"></script>
+</body>
+</html>

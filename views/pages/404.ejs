@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+
+  <main class="section">
+    <div class="container" style="max-width:680px;">
+      <p class="kicker">HTTP 404</p>
+      <h1>Page Not Found</h1>
+      <p class="muted">
+        The page you requested could not be found. Browse our McLean solar cleaning services or call us directly at <strong><%= phoneDisplay %></strong>.
+      </p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px;">
+        <a href="/" class="btn btn-primary">Return Home</a>
+        <a href="/pricing" class="btn btn-secondary">Pricing &amp; Calculator</a>
+        <a href="/contact" class="btn btn-gold">Call / Request Call-Back</a>
+      </div>
+    </div>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/footer') %>
+</body>
+</html>

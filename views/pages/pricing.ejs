@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+  <%- include('../partials/breadcrumbs') %>
+
+  <main>
+    <!-- 1. Full-Screen Pricing Hero -->
+    <%- include('../partials/hero-full', {
+      heroMedia: 'process-step-2',
+      heroKicker: 'McLean Pricing · Estimate Factors',
+      heroHeadline: 'Solar Cleaning Pricing in McLean, VA',
+      heroSubline: 'Transparent estimate factors confirmed by phone—zero hidden surcharges across 22101 and 22102.',
+      heroPrimaryCta: 'Request Free Estimate'
+    }) %>
+
+    <!-- 2. Owner-Gated Instant Quote Calculator Band -->
+    <section class="section section-surface" data-section="calculator-band" data-reveal>
+      <div class="container">
+        <% if (calculatorPublished) { %>
+          <div class="calc-layout" data-calculator-root data-pricing-rules="<%- publicPricingJson.replace(/"/g, '&quot;') %>">
+            <div class="card">
+              <div class="meta-line"><span>Live Calculator</span><span aria-hidden="true">·</span><span>McLean ZIP 22101 &amp; 22102</span></div>
+              <h2>Instant Quote Calculator</h2>
+              <div class="form-grid" style="margin-top:16px;">
+                <div class="field">
+                  <div style="display:flex;justify-content:space-between;align-items:baseline;">
+                    <label for="calc-panels">Number of Solar Panels</label>
+                    <strong class="tabular" data-calc-panels-val>20 Panels</strong>
+                  </div>
+                  <input id="calc-panels" type="range" min="4" max="160" value="20" data-calc-panels style="accent-color:#0f172a;" />
+                </div>
+
+                <div class="field">
+                  <label>Roof Story Height</label>
+                  <div class="segmented" role="group" aria-label="Roof height">
+                    <button type="button" class="seg-btn" data-calc-story="1">1 Story</button>
+                    <button type="button" class="seg-btn is-active" data-calc-story="2">2 Stories</button>
+                    <button type="button" class="seg-btn" data-calc-story="3">3 Stories</button>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label>Roof Accessibility</label>
+                  <div class="segmented" role="group" aria-label="Roof accessibility">
+                    <button type="button" class="seg-btn is-active" data-calc-access="standard">Standard</button>
+                    <button type="button" class="seg-btn" data-calc-access="moderate">Moderate Slope</button>
+                    <button type="button" class="seg-btn" data-calc-access="steep">Steep / Complex</button>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label>Optional Add-Ons</label>
+                  <div class="form-grid" style="gap:10px;">
+                    <label class="checkbox-row">
+                      <input type="checkbox" data-calc-addon="critter" />
+                      <span>Critter &amp; Squirrel Guard Perimeter Mesh</span>
+                    </label>
+                    <label class="checkbox-row">
+                      <input type="checkbox" data-calc-addon="gutter" />
+                      <span>Full Gutter &amp; Downspout Clearing</span>
+                    </label>
+                    <label class="checkbox-row">
+                      <input type="checkbox" data-calc-addon="window" />
+                      <span>Pure-Water Exterior Window Wash</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="meta-line"><span>Estimated Range (Confirmed by Phone)</span></div>
+              <div class="calc-total" data-calc-range>$0 – $0</div>
+              <p class="field-hint" style="margin-top:6px;">
+                Calculated live from our published McLean schedule. Exact quotes are confirmed verbally after roof access review.
+              </p>
+              <ul data-calc-items style="list-style:none;padding:0;margin:18px 0;"></ul>
+              <button type="button" class="btn btn-gold" style="width:100%;" data-calc-lock>Lock In This Estimate</button>
+            </div>
+          </div>
+        <% } else { %>
+          <div class="split-band">
+            <div>
+              <%- include('../partials/picture', { media: 'res-racking-closeup', sizes: '(max-width: 900px) 100vw, 50vw', withCaption: true }) %>
+            </div>
+            <div class="card" data-calculator-pending-notice>
+              <div class="meta-line">
+                <span>Live Calculator Paused</span>
+                <span aria-hidden="true">·</span>
+                <span>Owner Pricing Confirmation Pending</span>
+              </div>
+              <h2>Request a Custom Phone Estimate for Your McLean Roof</h2>
+              <p class="muted" style="margin-bottom:14px;">
+                We never publish placeholder dollar rates online. Call <strong><%= phoneDisplay %></strong> (<%= callHours %>) or submit your panel count below.
+              </p>
+              <div style="display:flex;gap:12px;flex-wrap:wrap;">
+                <a href="<%= phoneHref %>" class="btn btn-gold" data-call-location="pricing-notice">Call Now</a>
+                <a href="#the-one-form" class="btn btn-primary">Request Estimate</a>
+              </div>
+            </div>
+          </div>
+        <% } %>
+      </div>
+    </section>
+
+    <!-- 3. 3-Up Visual Estimate Factors -->
+    <section class="section" data-section="pricing-factors" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">What Drives Every Quote</p>
+          <h2>Three Real Factors Behind McLean Solar Pricing</h2>
+        </div>
+
+        <div class="photo-grid-3">
+          <figure class="photo-card" style="margin:0;">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'hero-aerial-home', sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+            </div>
+            <figcaption class="photo-card-body">
+              <div class="editorial-num">Factor 01</div>
+              <h3>Total Panel Count</h3>
+              <p class="muted" style="font-size:0.875rem;margin:0;">Determines water-fed brush runtime and deionized resin filter usage.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card" style="margin:0;">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'bg-roof-eaves-detail', sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+            </div>
+            <figcaption class="photo-card-body">
+              <div class="editorial-num">Factor 02</div>
+              <h3>Roof Stories &amp; Pitch</h3>
+              <p class="muted" style="font-size:0.875rem;margin:0;">Two- and three-story gables require fall-anchor gear and telescopic poles.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card" style="margin:0;">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'service-critter-card', sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+            </div>
+            <figcaption class="photo-card-body">
+              <div class="editorial-num">Factor 03</div>
+              <h3>Optional Add-Ons</h3>
+              <p class="muted" style="font-size:0.875rem;margin:0;">Bundle critter mesh, gutter clearing, or windows in one setup.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <details class="seo-details">
+          <summary>Why phone-confirmed estimates prevent surprise onsite price increases</summary>
+          <div class="seo-details-body">
+            Unlike generic square-foot quotes, a 3-minute phone review lets our technician verify dormer clearances, slate or standing-seam roof surfaces, and driveway access around McLean estates before committing to an exact figure.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 4. Maintenance Plan Comparison with Photos -->
+    <%- include('../partials/sections/plans-visual') %>
+
+    <!-- 5. Equipment & DI Water Value Band -->
+    <%- include('../partials/sections/equipment-showcase') %>
+
+    <!-- Closing Block: Call Now + The ONE Form + Service-Area Map -->
+    <%- include('../partials/closing-block') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+  <% if (calculatorPublished) { %>
+  <script type="module" src="/js/calculator.js"></script>
+  <% } %>
+</body>
+</html>

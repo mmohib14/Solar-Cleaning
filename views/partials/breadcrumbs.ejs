@@ -1,0 +1,16 @@
+<% if (meta.breadcrumbs && meta.breadcrumbs.length > 1) { %>
+<nav class="breadcrumbs container" aria-label="Breadcrumb">
+  <ol>
+    <% meta.breadcrumbs.forEach(function(crumb, idx) { %>
+      <li>
+        <% if (idx < meta.breadcrumbs.length - 1) { %>
+          <a href="<%= crumb.path %>"><%= crumb.name %></a>
+          <span aria-hidden="true"> /</span>
+        <% } else { %>
+          <span aria-current="page"><%= crumb.name %></span>
+        <% } %>
+      </li>
+    <% }); %>
+  </ol>
+</nav>
+<% } %>

@@ -1,0 +1,6 @@
+{
+  "name": "McLean Solar Wash",
+  "description": "Professional deionized pure-water solar panel cleaning, critter guard installation, and exterior maintenance serving McLean, VA (22101 & 22102).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

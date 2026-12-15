@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+  <%- include('../partials/breadcrumbs') %>
+
+  <main>
+    <section class="section" style="padding-top:40px;" data-section="legal-content">
+      <div class="container" style="max-width:820px;">
+        <div class="alert alert-info" style="margin-bottom:24px;">
+          <strong>Draft Legal Notice — Have a Lawyer Review:</strong> Please have qualified Virginia counsel review these terms and privacy disclosures for your final business entity and operating procedures before commercial launch.
+        </div>
+
+        <% if (legalMode === 'privacy') { %>
+          <h1>Privacy Policy</h1>
+          <p class="muted">Effective Date: 2026 · Entity: <%= settings.business_name || siteConfig.businessName %> (McLean, VA)</p>
+
+          <h2>1. Information We Collect</h2>
+          <p>When you submit our request form, we collect your name, telephone number, email address, McLean property street address, ZIP code (22101 or 22102), array details, and optional photos you choose to attach.</p>
+
+          <h2>2. Phone-Call Consent (TCPA Notice)</h2>
+          <p>By checking the required consent checkbox ("<%= siteConfig.tcpaConsentText %>") and submitting your request, you expressly consent to receive phone calls, text messages, or automated status emails regarding your solar service inquiry. Consent timestamps and wording are logged alongside your request.</p>
+
+          <h2>3. Photo Privacy &amp; EXIF Metadata Removal</h2>
+          <p>Customer-uploaded images are automatically re-encoded to strip EXIF, camera serial, and GPS location coordinates before storage in access-controlled object storage.</p>
+
+          <h2>4. Cookies &amp; Analytics</h2>
+          <p>Essential security cookies support CSRF protection and authenticated admin access only. Optional analytics scripts load only when configured and consented to, and personal identifiers are never sent in analytics events.</p>
+
+          <h2>5. Contacting Us About Privacy</h2>
+          <p>Our customer communication channel is telephone only. Reach us at <strong><%= phoneDisplay %></strong> during <%= callHours %>.</p>
+        <% } else { %>
+          <h1>Terms and Conditions</h1>
+          <p class="muted">Effective Date: 2026 · Entity: <%= settings.business_name || siteConfig.businessName %> (McLean, VA)</p>
+
+          <h2>1. Service Area Scope</h2>
+          <p>Online quote requests and standard bookings are limited to properties located in McLean, Virginia (ZIP codes 22101 and 22102).</p>
+
+          <h2>2. Estimates &amp; Appointment Preferences</h2>
+          <p>Calculator ranges and online estimates are non-binding ballparks until verified against roof access, pitch, and array condition. Preferred appointment dates and times submitted online are preferences only—all appointments are finalized by telephone.</p>
+
+          <h2>3. Manufacturer Warranties &amp; Methods</h2>
+          <p>We clean with deionized pure water and soft non-abrasive nylon bristles without pressure washers. Solar panel warranty terms vary by brand; homeowners remain responsible for checking manufacturer maintenance guidelines prior to service.</p>
+
+          <h2>4. Reviews &amp; Payment Policy</h2>
+          <p>Maintenance plan reminders involve no recurring automatic charges. Payments are due upon satisfactory completion of each scheduled visit. Customer reviews require verification before publication.</p>
+        <% } %>
+      </div>
+    </section>
+
+    <!-- Closing Block: Call Now + The ONE Form + Service-Area Map -->
+    <%- include('../partials/closing-block') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+</body>
+</html>

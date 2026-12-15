@@ -1,0 +1,179 @@
+<section id="the-one-form" class="section section-surface">
+  <div class="container">
+    <div class="grid-2" style="align-items:start;">
+      <div>
+        <p class="kicker">Phone-First Service · McLean 22101 &amp; 22102</p>
+        <h2><%= formDefaults.heading || 'Request a Free Call Back & Quote' %></h2>
+        <p class="muted">Share a few details and we’ll call to discuss your property and estimate.</p>
+
+        <div class="card" style="margin-top:20px;">
+          <div class="meta-line">
+            <span>Direct McLean Line</span>
+            <span aria-hidden="true">·</span>
+            <span><%= callHours %></span>
+          </div>
+          <div class="phone-large" style="margin-bottom:10px;"><%= phoneDisplay %></div>
+          <a href="<%= phoneHref %>" class="btn btn-gold" data-call-location="form-sidebar">Call Now</a>
+          <p class="field-hint" style="margin-top:12px;margin-bottom:0;">
+            <%= afterHoursMessage %>
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="alert alert-info hidden" data-locked-estimate-banner style="margin-bottom:16px;"></div>
+
+        <form class="form-grid" data-the-one-form enctype="multipart/form-data" novalidate>
+          <input type="hidden" name="estimatedMin" value="" />
+          <input type="hidden" name="estimatedMax" value="" />
+          <input type="hidden" name="accessibility" value="" />
+          <input type="hidden" name="source" value="web_form" />
+
+          <!-- Honeypot field -->
+          <div class="sr-only" aria-hidden="true">
+            <label for="msw-hp">Leave this field empty</label>
+            <input id="msw-hp" type="text" name="_hp" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <div class="field">
+            <label for="msw-purpose">How can we help?</label>
+            <select id="msw-purpose" name="purpose" class="select">
+              <% formPurposes.forEach(function(p) { %>
+                <option value="<%= p %>" <%= formDefaults.purpose === p ? 'selected' : '' %>><%= p %></option>
+              <% }); %>
+            </select>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="msw-name">Full Name *</label>
+              <input id="msw-name" name="name" type="text" class="input" required placeholder="Alex Morgan" autocomplete="name" />
+              <span class="field-error" data-error-for="name"></span>
+            </div>
+            <div class="field">
+              <label for="msw-phone">Phone Number (Call-Back Line) *</label>
+              <input id="msw-phone" name="phone" type="tel" class="input" required placeholder="(703) 555-0192" autocomplete="tel" />
+              <span class="field-error" data-error-for="phone"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="msw-email">Email Address (Automated Confirmations Only) *</label>
+            <input id="msw-email" name="email" type="email" class="input" required placeholder="alex@example.com" autocomplete="email" />
+            <span class="field-error" data-error-for="email"></span>
+          </div>
+
+          <!-- Property Details (Quote / Call-Back & Booking) -->
+          <div class="form-grid" data-group-property>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="msw-address">McLean Street Address *</label>
+                <input id="msw-address" name="streetAddress" type="text" class="input" placeholder="1420 Kirby Rd" autocomplete="street-address" />
+                <span class="field-error" data-error-for="streetAddress"></span>
+              </div>
+              <div class="field">
+                <label for="msw-zip">McLean ZIP Code *</label>
+                <select id="msw-zip" name="zip" class="select">
+                  <option value="">Select McLean ZIP...</option>
+                  <option value="22101">22101 (Central McLean / Langley / Chesterbrook)</option>
+                  <option value="22102">22102 (Woodside / West McLean / Tysons Border)</option>
+                </select>
+                <span class="field-error" data-error-for="zip"></span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="msw-panels">Estimated Solar Panel Count *</label>
+                <input id="msw-panels" name="panelCount" type="number" min="1" max="500" class="input tabular" value="20" />
+                <span class="field-error" data-error-for="panelCount"></span>
+              </div>
+              <div class="field">
+                <label for="msw-height">Roof Stories</label>
+                <select id="msw-height" name="roofHeight" class="select">
+                  <option value="1">1 Story</option>
+                  <option value="2" selected>2 Stories</option>
+                  <option value="3">3 Stories / High Estate</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="msw-service">Primary Service Requested</label>
+              <select id="msw-service" name="serviceSlug" class="select">
+                <% services.forEach(function(s) { %>
+                  <option value="<%= s.slug %>" <%= formDefaults.serviceSlug === s.slug ? 'selected' : '' %>><%= s.title %></option>
+                <% }); %>
+              </select>
+            </div>
+          </div>
+
+          <!-- Booking Window Preferences -->
+          <div class="form-grid hidden" data-group-booking>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="msw-date">Preferred Date *</label>
+                <input id="msw-date" name="preferredDate" type="date" class="input" />
+                <span class="field-error" data-error-for="preferredDate"></span>
+              </div>
+              <div class="field">
+                <label for="msw-time">Preferred Window (ET)</label>
+                <select id="msw-time" name="preferredTime" class="select">
+                  <option value="Morning (8:00 AM - 11:30 AM ET)">Morning (8:00 AM – 11:30 AM ET)</option>
+                  <option value="Midday (11:30 AM - 2:30 PM ET)">Midday (11:30 AM – 2:30 PM ET)</option>
+                  <option value="Afternoon (2:30 PM - 5:30 PM ET)">Afternoon (2:30 PM – 5:30 PM ET)</option>
+                </select>
+              </div>
+            </div>
+            <p class="field-hint" style="margin:0;">
+              Selected dates and times are preferences only. The owner confirms your exact window by phone.
+            </p>
+          </div>
+
+          <!-- Review Rating -->
+          <div class="field hidden" data-group-review>
+            <label for="msw-rating">Your Rating (1–5 Stars) *</label>
+            <select id="msw-rating" name="rating" class="select">
+              <option value="5">5 Stars — Spotless &amp; Thorough</option>
+              <option value="4">4 Stars — Very Good</option>
+              <option value="3">3 Stars — Satisfactory</option>
+              <option value="2">2 Stars — Needs Improvement</option>
+              <option value="1">1 Star — Unsatisfied</option>
+            </select>
+            <p class="field-hint" style="margin:0;">Submitted reviews require admin verification before appearing publicly.</p>
+            <span class="field-error" data-error-for="rating"></span>
+          </div>
+
+          <div class="field">
+            <label for="msw-message">Notes, Roof Details, or Message</label>
+            <textarea id="msw-message" name="message" class="textarea" placeholder="Tell us about tree overhang, pollen, critter activity, or preferred call-back times..."></textarea>
+            <span class="field-error" data-error-for="message"></span>
+          </div>
+
+          <div class="field">
+            <label for="msw-photos">Optional Roof / Panel Photos (JPG, PNG, or WebP · EXIF/GPS Stripped)</label>
+            <input id="msw-photos" name="photos" type="file" multiple accept="image/jpeg,image/png,image/webp" class="input" />
+            <span class="field-hint">Up to 3 photos, max 5 MB each. Location metadata is automatically stripped before storage.</span>
+            <span class="field-error" data-error-for="photos"></span>
+          </div>
+
+          <div class="field">
+            <label class="checkbox-row">
+              <input type="checkbox" name="tcpaConsent" required />
+              <span><%= siteConfig.tcpaConsentText %> *</span>
+            </label>
+            <span class="field-error" data-error-for="tcpaConsent"></span>
+          </div>
+
+          <% if (turnstileEnabled && turnstileSiteKey) { %>
+            <div class="cf-turnstile" data-sitekey="<%= turnstileSiteKey %>"></div>
+          <% } %>
+
+          <div class="alert hidden" data-form-status role="status" aria-live="polite"></div>
+
+          <button type="submit" class="btn btn-primary" data-form-submit>Submit Call-Back Request</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+
+  <main class="section">
+    <div class="container" style="max-width:680px;">
+      <p class="kicker">HTTP 500</p>
+      <h1>Temporary Server Error</h1>
+      <p class="muted">
+        Something unexpected went wrong while loading this page. Please try refreshing in a moment or call our McLean office directly at <strong><%= phoneDisplay %></strong> (<%= callHours %>).
+      </p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:20px;">
+        <a href="/" class="btn btn-primary">Return Home</a>
+        <a href="<%= phoneHref %>" class="btn btn-gold">Call Now</a>
+      </div>
+    </div>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/footer') %>
+</body>
+</html>

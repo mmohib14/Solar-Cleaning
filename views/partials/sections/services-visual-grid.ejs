@@ -1,0 +1,42 @@
+<%
+  const svcImageMap = {
+    'residential-cleaning': 'service-residential-card',
+    'commercial-cleaning': 'service-commercial-card',
+    'critter-guards': 'service-critter-card',
+    'gutter-cleaning': 'service-gutter-card',
+    'window-washing': 'service-window-card',
+  };
+  const svcDescriptionMap = {
+    'residential-cleaning': 'Spot-free care for home solar arrays.',
+    'commercial-cleaning': 'Scheduled cleaning for commercial solar systems.',
+    'critter-guards': 'Non-penetrating mesh to deter nesting wildlife.',
+    'gutter-cleaning': 'Clear leaves and downspouts in one visit.',
+    'window-washing': 'Pure-water cleaning for exterior glass.',
+  };
+%>
+<section class="section services-section" data-section="services-grid" data-reveal>
+  <div class="container">
+    <div class="section-header">
+      <p class="kicker">Our services</p>
+      <h2>Care for panels, rooflines, and glass</h2>
+      <p class="muted">Residential and commercial service, tailored to McLean properties.</p>
+    </div>
+
+    <div class="bento-grid">
+      <% services.forEach(function(s, idx) { %>
+        <% const mediaKey = svcImageMap[s.slug] || 'service-residential-card'; %>
+        <article class="service-item">
+          <a href="/<%= s.slug %>" class="service-item-media" aria-label="Learn about <%= s.title %>">
+            <%- include('../picture', { media: mediaKey, sizes: idx < 2 ? '(max-width: 900px) 100vw, 55vw' : '(max-width: 900px) 100vw, 33vw', zoomable: true }) %>
+          </a>
+          <div class="service-item-body">
+            <span class="editorial-num">0<%= idx + 1 %></span>
+            <h3><a href="/<%= s.slug %>"><%= s.title %></a></h3>
+            <p class="muted"><%= svcDescriptionMap[s.slug] || s.summary %></p>
+            <a href="/<%= s.slug %>" class="text-link">Learn more <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      <% }); %>
+    </div>
+  </div>
+</section>

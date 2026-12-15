@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body>
+  <div class="admin-shell" data-admin-dashboard>
+    <aside class="admin-sidebar">
+      <div style="font-size:1.05rem;font-weight:700;padding:4px 10px 16px;border-bottom:1px solid rgba(255,255,255,0.12);">
+        <%= siteConfig.businessName %>
+        <div style="font-size:0.75rem;font-weight:500;color:#94a3b8;margin-top:4px;"><%= adminUser.email %> · <%= dialect.toUpperCase() %></div>
+      </div>
+
+      <button type="button" class="admin-tab-btn is-active" data-admin-tab="leads">Leads &amp; Overview</button>
+      <button type="button" class="admin-tab-btn" data-admin-tab="calls">Log a Phone Call</button>
+      <button type="button" class="admin-tab-btn" data-admin-tab="pricing">Calculator &amp; Pricing</button>
+      <button type="button" class="admin-tab-btn" data-admin-tab="services">Services &amp; Plans</button>
+      <button type="button" class="admin-tab-btn" data-admin-tab="reviews">Reviews (<%= reviews.filter(r => r.status === 'pending').length %> Pending)</button>
+      <button type="button" class="admin-tab-btn" data-admin-tab="settings">Settings &amp; Security</button>
+      <button type="button" class="admin-tab-btn" data-admin-tab="jobs">Worker &amp; Sync Queue</button>
+
+      <div style="margin-top:auto;padding-top:16px;border-top:1px solid rgba(255,255,255,0.12);display:grid;gap:8px;">
+        <a href="/" class="btn btn-ghost-light btn-sm" style="justify-content:flex-start;">View Public Site</a>
+        <button type="button" class="btn btn-secondary btn-sm" data-admin-logout>Sign Out</button>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <div class="alert hidden" data-admin-toast role="status" style="margin-bottom:18px;"></div>
+
+      <!-- TAB 1: Overview & Leads -->
+      <section data-admin-panel="leads">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:20px;">
+          <div>
+            <h1 style="font-size:1.75rem;margin-bottom:4px;">Operations Overview &amp; Leads</h1>
+            <p class="muted" style="margin:0;">Manage web requests, bookings, LeadSmart sync, and CSV exports.</p>
+          </div>
+          <a href="/api/admin/leads/export.csv" class="btn btn-secondary btn-sm">Export CSV</a>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card"><div class="muted" style="font-size:0.8125rem;">Total Leads</div><div class="kpi-value" data-kpi="totalLeads">0</div></div>
+          <div class="kpi-card"><div class="muted" style="font-size:0.8125rem;">New</div><div class="kpi-value" data-kpi="newCount">0</div></div>
+          <div class="kpi-card"><div class="muted" style="font-size:0.8125rem;">Contacted</div><div class="kpi-value" data-kpi="contactedCount">0</div></div>
+          <div class="kpi-card"><div class="muted" style="font-size:0.8125rem;">Booked</div><div class="kpi-value" data-kpi="bookedCount">0</div></div>
+          <div class="kpi-card"><div class="muted" style="font-size:0.8125rem;">Completed</div><div class="kpi-value" data-kpi="completedCount">0</div></div>
+          <div class="kpi-card"><div class="muted" style="font-size:0.8125rem;">Monthly Booked/Rev</div><div class="kpi-value" data-kpi="monthlyRevenue">$0</div></div>
+          <div class="kpi-card"><div class="muted" style="font-size:0.8125rem;">Conversion Rate</div><div class="kpi-value" data-kpi="conversionRate">0%</div></div>
+          <div class="kpi-card"><div class="muted" style="font-size:0.8125rem;">Missed Call Follow-Ups</div><div class="kpi-value" data-kpi="missedCallFollowups">0</div></div>
+        </div>
+
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+          <input type="search" class="input" style="max-width:300px;" placeholder="Search name, phone, ZIP, request ID..." data-lead-search />
+          <select class="select" style="max-width:190px;" data-lead-status-filter>
+            <option value="All">All Statuses</option>
+            <option value="New">New</option>
+            <option value="Contacted">Contacted</option>
+            <option value="Quoted">Quoted</option>
+            <option value="Booked">Booked</option>
+            <option value="Completed">Completed</option>
+            <option value="Cancelled">Cancelled</option>
+          </select>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Request ID</th>
+                <th>Customer</th>
+                <th>Purpose</th>
+                <th>Status</th>
+                <th>Quoted ($)</th>
+                <th>LeadSmart</th>
+                <th>Notes</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody data-leads-tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 2: Log a Phone Call & Missed Call Follow-ups -->
+      <section class="hidden" data-admin-panel="calls">
+        <h2 style="margin-bottom:16px;">Log an Inbound or Missed Phone Call</h2>
+        <div class="grid-2" style="align-items:start;">
+          <div class="card">
+            <form class="form-grid" data-log-call-form>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="call-name">Caller Name *</label>
+                  <input id="call-name" name="callerName" type="text" class="input" required placeholder="Marcus Reed" />
+                </div>
+                <div class="field">
+                  <label for="call-phone">Caller Phone *</label>
+                  <input id="call-phone" name="callerPhone" type="tel" class="input" required placeholder="(703) 555-0182" />
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="call-zip">McLean ZIP</label>
+                  <select id="call-zip" name="zip" class="select">
+                    <option value="">Unspecified</option>
+                    <option value="22101">22101</option>
+                    <option value="22102">22102</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="call-outcome">Call Outcome</label>
+                  <select id="call-outcome" name="outcome" class="select">
+                    <option value="Quoted Over Phone">Quoted Over Phone</option>
+                    <option value="Booked Appointment">Booked Appointment</option>
+                    <option value="Missed Call / Voicemail">Missed Call / Voicemail</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="call-price">Quoted Price (USD)</label>
+                  <input id="call-price" name="quotedPrice" type="number" class="input tabular" placeholder="325" />
+                </div>
+                <div class="field">
+                  <label for="call-mins">Duration (min)</label>
+                  <input id="call-mins" name="durationMinutes" type="number" class="input tabular" value="5" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="call-notes">Call Notes</label>
+                <textarea id="call-notes" name="notes" class="textarea" placeholder="28 panels on 2-story shingle roof..."></textarea>
+              </div>
+              <label class="checkbox-row">
+                <input type="checkbox" name="followupNeeded" />
+                <span>Flag for Missed-Call / Follow-Up Callback Queue</span>
+              </label>
+              <button type="submit" class="btn btn-primary">Save Phone Call &amp; Create Lead</button>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3>Recent Phone Logs &amp; Follow-Ups</h3>
+            <div class="table-wrap" style="margin-top:12px;">
+              <table>
+                <thead>
+                  <tr><th>Caller</th><th>Outcome</th><th>Follow-Up</th></tr>
+                </thead>
+                <tbody>
+                  <% if (!calls.length) { %>
+                    <tr><td colspan="3" class="muted">No phone calls logged yet.</td></tr>
+                  <% } %>
+                  <% calls.forEach(function(c) { %>
+                    <tr>
+                      <td>
+                        <strong><%= c.caller_name %></strong>
+                        <div class="muted" style="font-size:0.8rem;"><%= c.caller_phone %> · <%= c.request_id || '' %></div>
+                      </td>
+                      <td><%= c.outcome %></td>
+                      <td>
+                        <% if (c.followup_needed && !c.followup_completed) { %>
+                          <button type="button" class="btn btn-gold btn-sm" data-resolve-call="<%= c.id %>">Mark Called Back</button>
+                        <% } else if (c.followup_completed) { %>
+                          <span>Resolved</span>
+                        <% } else { %>
+                          <span class="muted">None</span>
+                        <% } %>
+                      </td>
+                    </tr>
+                  <% }); %>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: Calculator Pricing Matrix & Owner Publish Gate -->
+      <section class="hidden" data-admin-panel="pricing">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:18px;">
+          <div>
+            <h2>Pricing Rules &amp; Public Calculator Gate</h2>
+            <p class="muted" style="margin:0;">
+              Public calculator status: <strong><%= settings.calculator_published === '1' ? 'PUBLISHED (Live on /pricing)' : 'HIDDEN (Placeholder rates never shown publicly)' %></strong>
+            </p>
+          </div>
+          <button
+            type="button"
+            class="btn <%= settings.calculator_published === '1' ? 'btn-secondary' : 'btn-gold' %>"
+            data-toggle-calc-publish
+            data-next-state="<%= settings.calculator_published === '1' ? '0' : '1' %>"
+          >
+            <%= settings.calculator_published === '1' ? 'Hide Public Calculator' : 'Publish Real Prices & Enable Calculator' %>
+          </button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Rule Label</th><th>Unit Price ($)</th><th>Minimum ($)</th><th>Multiplier</th><th>Save</th></tr>
+            </thead>
+            <tbody>
+              <% pricingRules.forEach(function(r) { %>
+                <tr>
+                  <td>
+                    <input type="text" name="label" class="input" value="<%= r.label %>" />
+                    <input type="hidden" name="description" value="<%= r.description || '' %>" />
+                  </td>
+                  <td><input type="number" step="0.01" name="unit_price" class="input tabular" style="width:110px;" value="<%= r.unit_price %>" /></td>
+                  <td><input type="number" step="0.01" name="min_price" class="input tabular" style="width:110px;" value="<%= r.min_price %>" /></td>
+                  <td><input type="number" step="0.01" name="multiplier" class="input tabular" style="width:100px;" value="<%= r.multiplier %>" /></td>
+                  <td><button type="button" class="btn btn-primary btn-sm" data-save-pricing="<%= r.id %>">Save</button></td>
+                </tr>
+              <% }); %>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 4: Services & Maintenance Plans -->
+      <section class="hidden" data-admin-panel="services">
+        <h2 style="margin-bottom:16px;">Services Catalog</h2>
+        <div class="grid-2" style="margin-bottom:32px;">
+          <% services.forEach(function(s) { %>
+            <div class="card" data-service-card>
+              <div class="form-grid">
+                <div class="field"><label>Title</label><input name="title" class="input" value="<%= s.title %>" /></div>
+                <div class="field"><label>Starting Price ($)</label><input name="starting_price" type="number" class="input tabular" value="<%= s.starting_price %>" /></div>
+                <div class="field"><label>Summary</label><textarea name="summary" class="textarea"><%= s.summary %></textarea></div>
+                <label class="checkbox-row"><input name="is_active" type="checkbox" <%= s.is_active ? 'checked' : '' %> /><span>Active on public site</span></label>
+                <button type="button" class="btn btn-primary btn-sm" data-save-service="<%= s.id %>">Save Service</button>
+              </div>
+            </div>
+          <% }); %>
+        </div>
+
+        <h2 style="margin-bottom:16px;">Maintenance Plans (No Recurring Billing)</h2>
+        <div class="grid-3">
+          <% plans.forEach(function(p) { %>
+            <div class="card" data-plan-card>
+              <div class="form-grid">
+                <div class="field"><label>Plan Name</label><input name="name" class="input" value="<%= p.name %>" /></div>
+                <div class="field"><label>Cadence</label><input name="cadence" class="input" value="<%= p.cadence %>" /></div>
+                <div class="field"><label>Display Label</label><input name="price_label" class="input" value="<%= p.price_label %>" /></div>
+                <div class="field"><label>Base Price ($)</label><input name="base_price" type="number" class="input tabular" value="<%= p.base_price %>" /></div>
+                <div class="field"><label>Description</label><textarea name="description" class="textarea"><%= p.description %></textarea></div>
+                <button type="button" class="btn btn-primary btn-sm" data-save-plan="<%= p.id %>">Save Plan</button>
+              </div>
+            </div>
+          <% }); %>
+        </div>
+      </section>
+
+      <!-- TAB 5: Reviews Moderation -->
+      <section class="hidden" data-admin-panel="reviews">
+        <h2 style="margin-bottom:16px;">Customer Review Approval Queue</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Author</th><th>Rating</th><th>Comment</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+              <% if (!reviews.length) { %>
+                <tr><td colspan="5" class="muted">No customer reviews submitted yet.</td></tr>
+              <% } %>
+              <% reviews.forEach(function(r) { %>
+                <tr>
+                  <td><strong><%= r.author_name %></strong><div class="muted" style="font-size:0.8rem;"><%= r.neighborhood || 'McLean' %></div></td>
+                  <td class="tabular"><%= r.rating %> / 5</td>
+                  <td><%= r.comment %></td>
+                  <td><%= r.status %></td>
+                  <td style="display:flex;gap:8px;">
+                    <button type="button" class="btn btn-primary btn-sm" data-moderate-review="<%= r.id %>" data-review-status="approved">Approve</button>
+                    <button type="button" class="btn btn-danger btn-sm" data-moderate-review="<%= r.id %>" data-review-status="rejected">Reject</button>
+                  </td>
+                </tr>
+              <% }); %>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 6: Website Settings & 2FA Security -->
+      <section class="hidden" data-admin-panel="settings">
+        <div class="grid-2" style="align-items:start;">
+          <div class="card">
+            <h2>NAP, Call Hours, Badges &amp; Review Template</h2>
+            <form class="form-grid" data-settings-form style="margin-top:14px;">
+              <div class="field"><label>Business Name</label><input name="business_name" class="input" value="<%= settings.business_name || siteConfig.businessName %>" /></div>
+              <div class="form-row-2">
+                <div class="field"><label>Display Phone</label><input name="phone_display" class="input" value="<%= settings.phone_display || siteConfig.phoneDisplay %>" /></div>
+                <div class="field"><label>tel: Href</label><input name="phone_href" class="input" value="<%= settings.phone_href || siteConfig.phoneHref %>" /></div>
+              </div>
+              <div class="field"><label>Call Hours</label><input name="call_hours" class="input" value="<%= settings.call_hours || siteConfig.hours.callHours %>" /></div>
+              <div class="field"><label>Service Hours</label><input name="service_hours" class="input" value="<%= settings.service_hours || siteConfig.hours.serviceHours %>" /></div>
+              <div class="field"><label>Verified Street Address (blank until verified)</label><input name="verified_address" class="input" value="<%= settings.verified_address || '' %>" /></div>
+              <label class="checkbox-row"><input type="checkbox" name="badge_licensed" <%= settings.badge_licensed === 'true' ? 'checked' : '' %> /><span>Show Verified Licensed Notice</span></label>
+              <label class="checkbox-row"><input type="checkbox" name="badge_insured" <%= settings.badge_insured === 'true' ? 'checked' : '' %> /><span>Show Verified Insured Notice</span></label>
+              <div class="field"><label>Review Request SMS Template</label><textarea name="review_request_sms_template" class="textarea"><%= settings.review_request_sms_template || '' %></textarea></div>
+              <button type="submit" class="btn btn-primary">Save Settings</button>
+            </form>
+          </div>
+
+          <div class="card">
+            <h2>Two-Factor Authentication (TOTP)</h2>
+            <p class="muted">Protect admin logins with any 6-digit authenticator app (Google Authenticator, 1Password, Authy).</p>
+            <% if (totpEnabled) { %>
+              <div class="alert alert-success" style="margin-bottom:14px;">2FA is currently ENABLED for this account.</div>
+              <button type="button" class="btn btn-danger btn-sm" data-2fa-disable-btn>Disable 2FA</button>
+            <% } else { %>
+              <button type="button" class="btn btn-secondary" data-2fa-setup-btn>Generate 2FA Secret</button>
+              <div class="hidden" data-2fa-setup-box style="margin-top:16px;">
+                <p style="font-size:0.875rem;margin-bottom:6px;"><strong>Secret Key:</strong> <code class="mono" data-2fa-secret></code></p>
+                <p style="font-size:0.75rem;word-break:break-all;color:#64748b;" data-2fa-uri></p>
+                <form class="form-grid" data-2fa-enable-form style="margin-top:12px;">
+                  <div class="field"><label>Enter 6-Digit Code to Verify &amp; Enable</label><input name="code" class="input mono" maxlength="6" required /></div>
+                  <button type="submit" class="btn btn-primary btn-sm">Verify &amp; Enable 2FA</button>
+                </form>
+              </div>
+            <% } %>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 7: Background Worker Queue -->
+      <section class="hidden" data-admin-panel="jobs">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px;">
+          <div>
+            <h2>Background Job Queue</h2>
+            <p class="muted" style="margin:0;">Processed continuously by standalone <code>npm run worker</code> (never cron inside web server).</p>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" data-run-worker-btn>Run One Worker Pass Now</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>Job Type</th><th>Status</th><th>Attempts</th><th>Last Error</th><th>Created</th></tr></thead>
+            <tbody>
+              <% if (!jobs.length) { %>
+                <tr><td colspan="6" class="muted">Queue is empty.</td></tr>
+              <% } %>
+              <% jobs.forEach(function(j) { %>
+                <tr>
+                  <td class="mono"><%= j.id %></td>
+                  <td class="mono"><%= j.job_type %></td>
+                  <td><%= j.status %></td>
+                  <td class="tabular"><%= j.attempts %> / <%= j.max_attempts %></td>
+                  <td style="font-size:0.8rem;color:#b91c1c;"><%= j.last_error || '' %></td>
+                  <td class="mono" style="font-size:0.8rem;"><%= j.created_at %></td>
+                </tr>
+              <% }); %>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Review Invite Modal -->
+  <div class="modal-backdrop hidden" data-review-invite-modal>
+    <div class="modal-box">
+      <h3>Request a Customer Review</h3>
+      <p class="muted" data-email-invite-note></p>
+      <div class="field">
+        <label>Copyable SMS Text Message</label>
+        <textarea class="textarea" data-sms-template-preview readonly></textarea>
+      </div>
+      <div style="margin-top:16px;text-align:right;">
+        <button type="button" class="btn btn-primary btn-sm" data-close-review-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/js/admin.js"></script>
+</body>
+</html>

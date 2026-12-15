@@ -1,0 +1,42 @@
+<%
+  const tiles = typeof iconTiles !== 'undefined' && iconTiles.length > 0 ? iconTiles : [];
+%>
+<section class="section section-surface" data-section="dirty-checklist" data-reveal>
+  <div class="container">
+    <div class="section-header">
+      <p class="kicker">Ground-Level Visual Inspection</p>
+      <h2>Is Your Solar Panel Dirty?</h2>
+      <p class="muted">Spot these six Northern Virginia roof conditions from the yard or an upper window.</p>
+    </div>
+
+    <div class="photo-grid-3">
+      <% tiles.forEach(function(tile, idx) { %>
+        <figure class="photo-card" style="margin:0;">
+          <div class="photo-card-media">
+            <img
+              src="<%= tile.publicPath %>"
+              width="<%= tile.width %>"
+              height="<%= tile.height %>"
+              alt="<%= tile.alt %>"
+              loading="lazy"
+              decoding="async"
+              style="background-image:url('<%= tile.blurDataUrl %>');background-size:cover;"
+            />
+          </div>
+          <figcaption class="photo-card-body">
+            <div class="editorial-num">0<%= idx + 1 %></div>
+            <strong><%= tile.caption %></strong>
+            <span class="muted" style="font-size:0.8125rem;">Illustrative diagnostic cue</span>
+          </figcaption>
+        </figure>
+      <% }); %>
+    </div>
+
+    <details class="seo-details">
+      <summary>Why visual haze lowers McLean solar efficiency before storms clear it</summary>
+      <div class="seo-details-body">
+        Light Virginia rainfall turns loose atmospheric dust and spring oak pollen into muddy bands along the lower anodized frame rail. Bird droppings and tulip poplar sap bake onto tempered solar glass under summer sun, creating localized hot spots until washed off with soft brushes and mineral-free deionized water.
+      </div>
+    </details>
+  </div>
+</section>

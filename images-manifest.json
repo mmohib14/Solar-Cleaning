@@ -1,0 +1,2155 @@
+{
+  "version": "1.0.0",
+  "project": "McLean Solar Wash",
+  "targetFolders": [
+    "hero",
+    "services",
+    "residential",
+    "commercial",
+    "critter-guards",
+    "gutters",
+    "windows",
+    "process",
+    "gallery",
+    "before-after",
+    "seasons",
+    "neighborhoods",
+    "team",
+    "icons",
+    "backgrounds",
+    "og"
+  ],
+  "images": [
+    {
+      "id": "hero-main",
+      "filename": "solar-panel-cleaning-mclean-va-hero.webp",
+      "folder": "hero",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "public/images/solar-panel-cleaning-mclean-va-hero.webp",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "Clean residential solar panel array gleaming in morning sun on a McLean VA estate roof",
+      "caption": "Spot-free pure-water solar care for McLean homes.",
+      "pages": [
+        "home",
+        "about"
+      ],
+      "width": 1376,
+      "height": 768,
+      "maxKb": 250,
+      "isHero": true,
+      "illustrative": true,
+      "publicPath": "/images/hero/solar-panel-cleaning-mclean-va-hero.webp",
+      "bytes": 245982,
+      "kb": 240.2,
+      "blurDataUrl": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoUAAwAPvVmq06qpaQiMAgBUB6JQAAKiPaOJM246CkhYAAA9E6dZyfI2HnxF3NEbVz/40X/7sMvqlWgzX7czb/Zm0LUhyc18MrB9YQA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/hero/solar-panel-cleaning-mclean-va-hero-480.webp",
+          "bytes": 39586,
+          "kb": 38.7
+        },
+        "768": {
+          "src": "/images/hero/solar-panel-cleaning-mclean-va-hero-768.webp",
+          "bytes": 93870,
+          "kb": 91.7
+        },
+        "1200": {
+          "src": "/images/hero/solar-panel-cleaning-mclean-va-hero-1200.webp",
+          "bytes": 192884,
+          "kb": 188.4
+        },
+        "1920": {
+          "src": "/images/hero/solar-panel-cleaning-mclean-va-hero-1920.webp",
+          "bytes": 233090,
+          "kb": 227.6
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/hero/solar-panel-cleaning-mclean-va-hero-480.avif",
+        "768": "/images/hero/solar-panel-cleaning-mclean-va-hero-768.avif",
+        "1200": "/images/hero/solar-panel-cleaning-mclean-va-hero-1200.avif"
+      }
+    },
+    {
+      "id": "hero-aerial-home",
+      "filename": "mclean-residential-solar-roof-aerial.webp",
+      "folder": "hero",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1655300256335-beef51a914fe?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Watt A Lot",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Aerial view of a single-family home roof equipped with dark monocrystalline solar panels",
+      "caption": "Full-roof solar layouts across 22101 and 22102.",
+      "pages": [
+        "home",
+        "residential-cleaning",
+        "service-areas"
+      ],
+      "width": 1200,
+      "height": 676,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/hero/mclean-residential-solar-roof-aerial.webp",
+      "bytes": 108104,
+      "kb": 105.6,
+      "blurDataUrl": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoUAAwAPvVoq04qpiQiMAgBUB6JQBOmUABpE3REilkn2+ewAP7elZm0jft45biUQjNGhobF8Qe/QwwxcjmXTE6A+hE0FZmnpZgL7n2QAAA=",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/hero/mclean-residential-solar-roof-aerial-480.webp",
+          "bytes": 20862,
+          "kb": 20.4
+        },
+        "768": {
+          "src": "/images/hero/mclean-residential-solar-roof-aerial-768.webp",
+          "bytes": 51614,
+          "kb": 50.4
+        },
+        "1200": {
+          "src": "/images/hero/mclean-residential-solar-roof-aerial-1200.webp",
+          "bytes": 108104,
+          "kb": 105.6
+        },
+        "1920": {
+          "src": "/images/hero/mclean-residential-solar-roof-aerial-1920.webp",
+          "bytes": 152960,
+          "kb": 149.4
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/hero/mclean-residential-solar-roof-aerial-480.avif",
+        "768": "/images/hero/mclean-residential-solar-roof-aerial-768.avif",
+        "1200": "/images/hero/mclean-residential-solar-roof-aerial-1200.avif"
+      }
+    },
+    {
+      "id": "service-residential-card",
+      "filename": "residential-solar-cleaning-service-mclean.webp",
+      "folder": "services",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1780445392694-c95056ed12e2?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1780445392694)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Residential pitched roof solar panel array gleaming after pure-water maintenance in Virginia",
+      "caption": "Gentle deionized washing for single-family roofs.",
+      "pages": [
+        "home",
+        "residential-cleaning",
+        "maintenance-plans"
+      ],
+      "width": 1200,
+      "height": 675,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/services/residential-solar-cleaning-service-mclean.webp",
+      "bytes": 135998,
+      "kb": 132.8,
+      "blurDataUrl": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoUAAwAPvVoq06qpiOiMAgBUB6JZACdABR5yuH3mDQGAAD43QF8RVr9RdbSjzY8pCxY0S9Rl9bXnVDi5ju4MBPtSFfOsFwA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/services/residential-solar-cleaning-service-mclean-480.webp",
+          "bytes": 32320,
+          "kb": 31.6
+        },
+        "768": {
+          "src": "/images/services/residential-solar-cleaning-service-mclean-768.webp",
+          "bytes": 74862,
+          "kb": 73.1
+        },
+        "1200": {
+          "src": "/images/services/residential-solar-cleaning-service-mclean-1200.webp",
+          "bytes": 135998,
+          "kb": 132.8
+        },
+        "1920": {
+          "src": "/images/services/residential-solar-cleaning-service-mclean-1920.webp",
+          "bytes": 139322,
+          "kb": 136.1
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/services/residential-solar-cleaning-service-mclean-480.avif",
+        "768": "/images/services/residential-solar-cleaning-service-mclean-768.avif",
+        "1200": "/images/services/residential-solar-cleaning-service-mclean-1200.avif"
+      }
+    },
+    {
+      "id": "service-commercial-card",
+      "filename": "commercial-solar-cleaning-service-tysons.webp",
+      "folder": "services",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "public/images/commercial-solar-panel-cleaning-mclean-va.webp",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "Commercial flat-roof photovoltaic solar rows on a McLean VA office building",
+      "caption": "Multi-row flat-roof solar washing along Route 123.",
+      "pages": [
+        "home",
+        "commercial-cleaning",
+        "service-areas"
+      ],
+      "width": 1376,
+      "height": 768,
+      "maxKb": 250,
+      "isHero": true,
+      "illustrative": true,
+      "publicPath": "/images/services/commercial-solar-cleaning-service-tysons.webp",
+      "bytes": 162850,
+      "kb": 159,
+      "blurDataUrl": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABQBACdASoUAAwAPvVmq04qpaQiMAgBUB6JZQC1GoADT5f9l9rDvQgQ30mQAN5kmPW4O7EwJHCv8IZRV2mi8iFXj84DEi3vCbAcWt1ZpQam645moAA=",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/services/commercial-solar-cleaning-service-tysons-480.webp",
+          "bytes": 27690,
+          "kb": 27
+        },
+        "768": {
+          "src": "/images/services/commercial-solar-cleaning-service-tysons-768.webp",
+          "bytes": 56828,
+          "kb": 55.5
+        },
+        "1200": {
+          "src": "/images/services/commercial-solar-cleaning-service-tysons-1200.webp",
+          "bytes": 105858,
+          "kb": 103.4
+        },
+        "1920": {
+          "src": "/images/services/commercial-solar-cleaning-service-tysons-1920.webp",
+          "bytes": 198834,
+          "kb": 194.2
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/services/commercial-solar-cleaning-service-tysons-480.avif",
+        "768": "/images/services/commercial-solar-cleaning-service-tysons-768.avif",
+        "1200": "/images/services/commercial-solar-cleaning-service-tysons-1200.avif"
+      }
+    },
+    {
+      "id": "service-critter-card",
+      "filename": "critter-guard-installation-service-mclean.webp",
+      "folder": "services",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "public/images/solar-panel-critter-guard-mclean-va.webp",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "PVC-coated galvanized steel critter guard mesh clipped neatly along rooftop solar panel frames",
+      "caption": "Non-penetrating steel mesh stops nesting squirrels.",
+      "pages": [
+        "home",
+        "critter-guards",
+        "gallery"
+      ],
+      "width": 1200,
+      "height": 896,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/services/critter-guard-installation-service-mclean.webp",
+      "bytes": 128462,
+      "kb": 125.5,
+      "blurDataUrl": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAwCdASoUAA8APvVoq06qpiOiMAgBUB6JZwDImBVP6rQ1T48AAP6gvsXYQ3Q2HYVhSFdO2qrK5Nu2kWO+hBbCP48EYmLeKAA=",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/services/critter-guard-installation-service-mclean-480.webp",
+          "bytes": 34426,
+          "kb": 33.6
+        },
+        "768": {
+          "src": "/images/services/critter-guard-installation-service-mclean-768.webp",
+          "bytes": 70776,
+          "kb": 69.1
+        },
+        "1200": {
+          "src": "/images/services/critter-guard-installation-service-mclean-1200.webp",
+          "bytes": 128462,
+          "kb": 125.5
+        },
+        "1920": {
+          "src": "/images/services/critter-guard-installation-service-mclean-1920.webp",
+          "bytes": 150962,
+          "kb": 147.4
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/services/critter-guard-installation-service-mclean-480.avif",
+        "768": "/images/services/critter-guard-installation-service-mclean-768.avif",
+        "1200": "/images/services/critter-guard-installation-service-mclean-1200.avif"
+      }
+    },
+    {
+      "id": "service-gutter-card",
+      "filename": "gutter-cleaning-oak-leaves-service.webp",
+      "folder": "services",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "src/assets/images/gutter_cleaning_leaves_1797305976256.jpg",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "Dark bronze residential roof gutter packed with autumn oak leaves beneath solar array rail",
+      "caption": "Clear oak leaves protecting roof valleys and gutters.",
+      "pages": [
+        "home",
+        "gutter-cleaning",
+        "chesterbrook"
+      ],
+      "width": 1200,
+      "height": 896,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/services/gutter-cleaning-oak-leaves-service.webp",
+      "bytes": 153140,
+      "kb": 149.6,
+      "blurDataUrl": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoUAA8APvVkq04qpaQiMAgBUB6JQBOmUABVXNiy0mCwcwAAydcb5nhDVliv1Jn5jP6eiGdGod74vPqzx+hESFkh+0fz+QAA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/services/gutter-cleaning-oak-leaves-service-480.webp",
+          "bytes": 45766,
+          "kb": 44.7
+        },
+        "768": {
+          "src": "/images/services/gutter-cleaning-oak-leaves-service-768.webp",
+          "bytes": 96314,
+          "kb": 94.1
+        },
+        "1200": {
+          "src": "/images/services/gutter-cleaning-oak-leaves-service-1200.webp",
+          "bytes": 153140,
+          "kb": 149.6
+        },
+        "1920": {
+          "src": "/images/services/gutter-cleaning-oak-leaves-service-1920.webp",
+          "bytes": 140974,
+          "kb": 137.7
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/services/gutter-cleaning-oak-leaves-service-480.avif",
+        "768": "/images/services/gutter-cleaning-oak-leaves-service-768.avif",
+        "1200": "/images/services/gutter-cleaning-oak-leaves-service-1200.avif"
+      }
+    },
+    {
+      "id": "service-window-card",
+      "filename": "window-washing-pure-water-service.webp",
+      "folder": "services",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "src/assets/images/window_washing_water_fed_1797305977200.jpg",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "Carbon-fiber water-fed pole soft brush rinsing upper-story brick colonial window in sunlight",
+      "caption": "Spot-free pure-water window washing up to three stories.",
+      "pages": [
+        "home",
+        "window-washing",
+        "salona-village"
+      ],
+      "width": 1200,
+      "height": 896,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/services/window-washing-pure-water-service.webp",
+      "bytes": 144584,
+      "kb": 141.2,
+      "blurDataUrl": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoUAA8APvVkqk4qpaOiMAgBUB6JZAAALcObsn3c8AnnAADg2PD13rr9ckcRZvTgollzP/nypJyD8ftor6T7jeKw6iOdNpH76cWw5vwqMAAAAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/services/window-washing-pure-water-service-480.webp",
+          "bytes": 51288,
+          "kb": 50.1
+        },
+        "768": {
+          "src": "/images/services/window-washing-pure-water-service-768.webp",
+          "bytes": 89390,
+          "kb": 87.3
+        },
+        "1200": {
+          "src": "/images/services/window-washing-pure-water-service-1200.webp",
+          "bytes": 144584,
+          "kb": 141.2
+        },
+        "1920": {
+          "src": "/images/services/window-washing-pure-water-service-1920.webp",
+          "bytes": 159082,
+          "kb": 155.4
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/services/window-washing-pure-water-service-480.avif",
+        "768": "/images/services/window-washing-pure-water-service-768.avif",
+        "1200": "/images/services/window-washing-pure-water-service-1200.avif"
+      }
+    },
+    {
+      "id": "res-safety-harness",
+      "filename": "residential-solar-safety-gear-roof-mclean.webp",
+      "folder": "residential",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1624397640148-949b1732bb0a?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1624397640148)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Solar technician in safety gear inspecting shingled roof array mounting frames",
+      "caption": "Low-profile roof work with harness anchors and care.",
+      "pages": [
+        "home",
+        "residential-cleaning",
+        "about"
+      ],
+      "width": 1200,
+      "height": 900,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/residential/residential-solar-safety-gear-roof-mclean.webp",
+      "bytes": 93554,
+      "kb": 91.4,
+      "blurDataUrl": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAwCdASoUAA8APvVkqk4qpaQiMAgBUB6JbACdABdGtBe/MxkyBPgA+ejcixoVnXl6Bt/SaHg4/n0OyNffNf73h7x5HoWtFCCW2o9Lm8i74wS8lFAR4AAA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/residential/residential-solar-safety-gear-roof-mclean-480.webp",
+          "bytes": 19496,
+          "kb": 19
+        },
+        "768": {
+          "src": "/images/residential/residential-solar-safety-gear-roof-mclean-768.webp",
+          "bytes": 44094,
+          "kb": 43.1
+        },
+        "1200": {
+          "src": "/images/residential/residential-solar-safety-gear-roof-mclean-1200.webp",
+          "bytes": 93554,
+          "kb": 91.4
+        },
+        "1920": {
+          "src": "/images/residential/residential-solar-safety-gear-roof-mclean-1920.webp",
+          "bytes": 152696,
+          "kb": 149.1
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/residential/residential-solar-safety-gear-roof-mclean-480.avif",
+        "768": "/images/residential/residential-solar-safety-gear-roof-mclean-768.avif",
+        "1200": "/images/residential/residential-solar-safety-gear-roof-mclean-1200.avif"
+      }
+    },
+    {
+      "id": "res-racking-closeup",
+      "filename": "residential-solar-racking-conduit-mclean.webp",
+      "folder": "residential",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1559302504)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Close-up of clean residential photovoltaic solar panels and aluminum frame edges",
+      "caption": "Inspecting module frame seals and glass clarity.",
+      "pages": [
+        "residential-cleaning",
+        "pricing",
+        "faq"
+      ],
+      "width": 1200,
+      "height": 672,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/residential/residential-solar-racking-conduit-mclean.webp",
+      "bytes": 131742,
+      "kb": 128.7,
+      "blurDataUrl": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoUAAwAPvVsrk4qpqSiMAgBUB6JaACdMoFWZg4MLjeGKCx0mIAA/aYqrtRPDK0+j1UqHBJnse7eq4wuaMQ3parLtXN84VaiL1IrENd4xPJAPNmOugNOvp5yo6I6NQqORNniYAAA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/residential/residential-solar-racking-conduit-mclean-480.webp",
+          "bytes": 26222,
+          "kb": 25.6
+        },
+        "768": {
+          "src": "/images/residential/residential-solar-racking-conduit-mclean-768.webp",
+          "bytes": 59388,
+          "kb": 58
+        },
+        "1200": {
+          "src": "/images/residential/residential-solar-racking-conduit-mclean-1200.webp",
+          "bytes": 131742,
+          "kb": 128.7
+        },
+        "1920": {
+          "src": "/images/residential/residential-solar-racking-conduit-mclean-1920.webp",
+          "bytes": 151596,
+          "kb": 148
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/residential/residential-solar-racking-conduit-mclean-480.avif",
+        "768": "/images/residential/residential-solar-racking-conduit-mclean-768.avif",
+        "1200": "/images/residential/residential-solar-racking-conduit-mclean-1200.avif"
+      }
+    },
+    {
+      "id": "res-panel-grid",
+      "filename": "residential-monocrystalline-grid-clean.webp",
+      "folder": "residential",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1552197892-f2ad2f75e7c8?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1552197892)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Clean geometric grid of deep blue residential solar modules reflecting morning sky",
+      "caption": "Uniform light transmission across every clean glass cell.",
+      "pages": [
+        "home",
+        "residential-cleaning",
+        "maintenance-plans",
+        "gallery"
+      ],
+      "width": 1200,
+      "height": 800,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/residential/residential-monocrystalline-grid-clean.webp",
+      "bytes": 145578,
+      "kb": 142.2,
+      "blurDataUrl": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoUAA0APvVmrE6qpaQiMAgBUB6JYgCdMoACtTQmjzpB4Z0gAN+yeDKYCg8RoIr58ktUkRMZXDvnVJrklIjBIpA0T+1Cinqg/+oaAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/residential/residential-monocrystalline-grid-clean-480.webp",
+          "bytes": 49112,
+          "kb": 48
+        },
+        "768": {
+          "src": "/images/residential/residential-monocrystalline-grid-clean-768.webp",
+          "bytes": 96860,
+          "kb": 94.6
+        },
+        "1200": {
+          "src": "/images/residential/residential-monocrystalline-grid-clean-1200.webp",
+          "bytes": 145578,
+          "kb": 142.2
+        },
+        "1920": {
+          "src": "/images/residential/residential-monocrystalline-grid-clean-1920.webp",
+          "bytes": 280938,
+          "kb": 274.4
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/residential/residential-monocrystalline-grid-clean-480.avif",
+        "768": "/images/residential/residential-monocrystalline-grid-clean-768.avif",
+        "1200": "/images/residential/residential-monocrystalline-grid-clean-1200.avif"
+      }
+    },
+    {
+      "id": "com-rooftop-tilted",
+      "filename": "commercial-tilted-solar-panels-tysons.webp",
+      "folder": "commercial",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1509391366360)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Sunlit rows of commercial photovoltaic panels angled toward clear blue Virginia sky",
+      "caption": "Scheduled row-by-row cleaning for commercial solar portfolios.",
+      "pages": [
+        "home",
+        "commercial-cleaning",
+        "tysons-border",
+        "blog"
+      ],
+      "width": 1200,
+      "height": 799,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/commercial/commercial-tilted-solar-panels-tysons.webp",
+      "bytes": 120780,
+      "kb": 117.9,
+      "blurDataUrl": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoUAA0APvVoq06qpiOiMAgBUB6JQBOgA3EiMcdPfc3nB8AA/qM0CQ32N+xXP6iAjSUZ+Bu9nThwQcJCShRd4gtxuqN+AnOAmYyWe94T9cAAAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/commercial/commercial-tilted-solar-panels-tysons-480.webp",
+          "bytes": 22474,
+          "kb": 21.9
+        },
+        "768": {
+          "src": "/images/commercial/commercial-tilted-solar-panels-tysons-768.webp",
+          "bytes": 53638,
+          "kb": 52.4
+        },
+        "1200": {
+          "src": "/images/commercial/commercial-tilted-solar-panels-tysons-1200.webp",
+          "bytes": 120780,
+          "kb": 117.9
+        },
+        "1920": {
+          "src": "/images/commercial/commercial-tilted-solar-panels-tysons-1920.webp",
+          "bytes": 145908,
+          "kb": 142.5
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/commercial/commercial-tilted-solar-panels-tysons-480.avif",
+        "768": "/images/commercial/commercial-tilted-solar-panels-tysons-768.avif",
+        "1200": "/images/commercial/commercial-tilted-solar-panels-tysons-1200.avif"
+      }
+    },
+    {
+      "id": "com-large-rows",
+      "filename": "commercial-multi-row-solar-maintenance-va.webp",
+      "folder": "commercial",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1508514177221)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Multi-row tilted photovoltaic solar array stretching across a bright commercial site",
+      "caption": "Efficient pure-water brush reaches for large arrays.",
+      "pages": [
+        "commercial-cleaning",
+        "pricing",
+        "gallery"
+      ],
+      "width": 1200,
+      "height": 799,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/commercial/commercial-multi-row-solar-maintenance-va.webp",
+      "bytes": 103128,
+      "kb": 100.7,
+      "blurDataUrl": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwBACdASoUAA0APvVoq06qpiOiMAgBUB6JagCdMoMYAEKg3g+8N3gekiQA/R0VT3Snl4XTAzfqdnxdaESPoVktHIp/YX6m8/4Vcy7kmXZJnaag7gAAAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/commercial/commercial-multi-row-solar-maintenance-va-480.webp",
+          "bytes": 21858,
+          "kb": 21.3
+        },
+        "768": {
+          "src": "/images/commercial/commercial-multi-row-solar-maintenance-va-768.webp",
+          "bytes": 49086,
+          "kb": 47.9
+        },
+        "1200": {
+          "src": "/images/commercial/commercial-multi-row-solar-maintenance-va-1200.webp",
+          "bytes": 103128,
+          "kb": 100.7
+        },
+        "1920": {
+          "src": "/images/commercial/commercial-multi-row-solar-maintenance-va-1920.webp",
+          "bytes": 141270,
+          "kb": 138
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/commercial/commercial-multi-row-solar-maintenance-va-480.avif",
+        "768": "/images/commercial/commercial-multi-row-solar-maintenance-va-768.avif",
+        "1200": "/images/commercial/commercial-multi-row-solar-maintenance-va-1200.avif"
+      }
+    },
+    {
+      "id": "critter-squirrel",
+      "filename": "eastern-gray-squirrel-mclean-canopy.webp",
+      "folder": "critter-guards",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1791893920899-c211c5bba562?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1791893920899)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Eastern gray squirrel perched along an oak branch near suburban McLean rooftops",
+      "caption": "Oak-dwelling squirrels seek warm shelter under unguarded arrays.",
+      "pages": [
+        "home",
+        "critter-guards",
+        "langley",
+        "woodside-estates",
+        "blog"
+      ],
+      "width": 1200,
+      "height": 900,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/critter-guards/eastern-gray-squirrel-mclean-canopy.webp",
+      "bytes": 69866,
+      "kb": 68.2,
+      "blurDataUrl": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoUAA8APvVmq04qpaOiMAgBUB6JagC7ABivQmOXQAUxdQJZAAD+5nYY76witgd6TphvGRXZDUayUR5Le1vng4oJl1kfOCZqnHn/19TGZitGXHjZbujQAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/critter-guards/eastern-gray-squirrel-mclean-canopy-480.webp",
+          "bytes": 15834,
+          "kb": 15.5
+        },
+        "768": {
+          "src": "/images/critter-guards/eastern-gray-squirrel-mclean-canopy-768.webp",
+          "bytes": 33296,
+          "kb": 32.5
+        },
+        "1200": {
+          "src": "/images/critter-guards/eastern-gray-squirrel-mclean-canopy-1200.webp",
+          "bytes": 69866,
+          "kb": 68.2
+        },
+        "1920": {
+          "src": "/images/critter-guards/eastern-gray-squirrel-mclean-canopy-1920.webp",
+          "bytes": 117144,
+          "kb": 114.4
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/critter-guards/eastern-gray-squirrel-mclean-canopy-480.avif",
+        "768": "/images/critter-guards/eastern-gray-squirrel-mclean-canopy-768.avif",
+        "1200": "/images/critter-guards/eastern-gray-squirrel-mclean-canopy-1200.avif"
+      }
+    },
+    {
+      "id": "critter-mesh-edge",
+      "filename": "solar-perimeter-frame-clearance-protection.webp",
+      "folder": "critter-guards",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1548337138-e87d889cc369?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1548337138)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Clean solar installation under bright sky demonstrating unobstructed frame drainage edges",
+      "caption": "Sealed perimeter mesh preserves airflow and drains rainwater.",
+      "pages": [
+        "critter-guards",
+        "residential-cleaning",
+        "woodside-estates"
+      ],
+      "width": 1200,
+      "height": 778,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/critter-guards/solar-perimeter-frame-clearance-protection.webp",
+      "bytes": 39816,
+      "kb": 38.9,
+      "blurDataUrl": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoUAA0APvVmq06qpaQiMAgBUB6JZACdABuyNeCMIfIgAPpm6UKVuwSYRpu/3k3sTBF59k6mQSkVf5f6ySHs/OuEs5X+TKMbUU8MAAAA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/critter-guards/solar-perimeter-frame-clearance-protection-480.webp",
+          "bytes": 9472,
+          "kb": 9.3
+        },
+        "768": {
+          "src": "/images/critter-guards/solar-perimeter-frame-clearance-protection-768.webp",
+          "bytes": 20190,
+          "kb": 19.7
+        },
+        "1200": {
+          "src": "/images/critter-guards/solar-perimeter-frame-clearance-protection-1200.webp",
+          "bytes": 39816,
+          "kb": 38.9
+        },
+        "1920": {
+          "src": "/images/critter-guards/solar-perimeter-frame-clearance-protection-1920.webp",
+          "bytes": 82880,
+          "kb": 80.9
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/critter-guards/solar-perimeter-frame-clearance-protection-480.avif",
+        "768": "/images/critter-guards/solar-perimeter-frame-clearance-protection-768.avif",
+        "1200": "/images/critter-guards/solar-perimeter-frame-clearance-protection-1200.avif"
+      }
+    },
+    {
+      "id": "gutter-autumn-canopy",
+      "filename": "autumn-oak-foliage-above-mclean-roofs.webp",
+      "folder": "gutters",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1759691397916-abc3fe1dbb43?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1759691397916)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Golden autumn oak leaves glowing above Fairfax County rooftops in late October sun",
+      "caption": "Fall oak leaf drop fills gutters and lower array gaps.",
+      "pages": [
+        "home",
+        "gutter-cleaning",
+        "seasons",
+        "chesterbrook",
+        "faq"
+      ],
+      "width": 1200,
+      "height": 1800,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/gutters/autumn-oak-foliage-above-mclean-roofs.webp",
+      "bytes": 128782,
+      "kb": 125.8,
+      "blurDataUrl": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACQBQCdASoUAB4APvVqrE+qpiQiKA1RUB6JbACdMoR00BTkQd33kGk4hxHc/E/cMOxppXhAYAD+7oWkAqOLvFG63NR7DsUwE79om3+B4aKSZVjLWfvShdbV87Sb4JcY8J11yGqXNxL03yXMN10gs/Bd7DMJ81GkLiWQeeLEdyi/NfJzgWPgAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/gutters/autumn-oak-foliage-above-mclean-roofs-480.webp",
+          "bytes": 35414,
+          "kb": 34.6
+        },
+        "768": {
+          "src": "/images/gutters/autumn-oak-foliage-above-mclean-roofs-768.webp",
+          "bytes": 67108,
+          "kb": 65.5
+        },
+        "1200": {
+          "src": "/images/gutters/autumn-oak-foliage-above-mclean-roofs-1200.webp",
+          "bytes": 128782,
+          "kb": 125.8
+        },
+        "1920": {
+          "src": "/images/gutters/autumn-oak-foliage-above-mclean-roofs-1920.webp",
+          "bytes": 148734,
+          "kb": 145.2
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/gutters/autumn-oak-foliage-above-mclean-roofs-480.avif",
+        "768": "/images/gutters/autumn-oak-foliage-above-mclean-roofs-768.avif",
+        "1200": "/images/gutters/autumn-oak-foliage-above-mclean-roofs-1200.avif"
+      }
+    },
+    {
+      "id": "window-exterior-pros",
+      "filename": "exterior-window-glass-cleaning-mclean.webp",
+      "folder": "windows",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1774271101773-8e7cacedf12b?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1774271101773)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Exterior window washing work leaving multi-story glass panes bright and streak-free",
+      "caption": "Multi-story exterior window care paired with solar visits.",
+      "pages": [
+        "home",
+        "window-washing",
+        "commercial-cleaning",
+        "salona-village"
+      ],
+      "width": 1200,
+      "height": 800,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/windows/exterior-window-glass-cleaning-mclean.webp",
+      "bytes": 115750,
+      "kb": 113,
+      "blurDataUrl": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwBACdASoUAA0APvVmqk4qpaOiMAgBUB6JbACdMoR4Lf/gNb5ji9qlZilwAADNTXc9e9kbf19ufAWmRrt2k2hisucoxGf2Kad0bnUpBj0EuVzcJOGgkC2hmGoAAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/windows/exterior-window-glass-cleaning-mclean-480.webp",
+          "bytes": 31538,
+          "kb": 30.8
+        },
+        "768": {
+          "src": "/images/windows/exterior-window-glass-cleaning-mclean-768.webp",
+          "bytes": 64536,
+          "kb": 63
+        },
+        "1200": {
+          "src": "/images/windows/exterior-window-glass-cleaning-mclean-1200.webp",
+          "bytes": 115750,
+          "kb": 113
+        },
+        "1920": {
+          "src": "/images/windows/exterior-window-glass-cleaning-mclean-1920.webp",
+          "bytes": 148546,
+          "kb": 145.1
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/windows/exterior-window-glass-cleaning-mclean-480.avif",
+        "768": "/images/windows/exterior-window-glass-cleaning-mclean-768.avif",
+        "1200": "/images/windows/exterior-window-glass-cleaning-mclean-1200.avif"
+      }
+    },
+    {
+      "id": "window-pure-droplets",
+      "filename": "pure-deionized-water-droplets-clean-glass.webp",
+      "folder": "windows",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1493134880781-a491be4b894b?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1493134880781)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Crystal-clear pure water droplets beading evenly across freshly rinsed architectural glass",
+      "caption": "Mineral-free rinse water evaporates without hard-water spots.",
+      "pages": [
+        "home",
+        "window-washing",
+        "residential-cleaning",
+        "about",
+        "blog"
+      ],
+      "width": 1200,
+      "height": 675,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/windows/pure-deionized-water-droplets-clean-glass.webp",
+      "bytes": 78588,
+      "kb": 76.7,
+      "blurDataUrl": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoUAAwAPvVkqk4qpaOiMAgBUB6JZQCsACEtOUcni38x8xAA/oPNTT/f+ib+E9Ba23mX5khWx6iK6K8YswJ5YJC2U2DMwAAA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/windows/pure-deionized-water-droplets-clean-glass-480.webp",
+          "bytes": 23186,
+          "kb": 22.6
+        },
+        "768": {
+          "src": "/images/windows/pure-deionized-water-droplets-clean-glass-768.webp",
+          "bytes": 43488,
+          "kb": 42.5
+        },
+        "1200": {
+          "src": "/images/windows/pure-deionized-water-droplets-clean-glass-1200.webp",
+          "bytes": 78588,
+          "kb": 76.7
+        },
+        "1920": {
+          "src": "/images/windows/pure-deionized-water-droplets-clean-glass-1920.webp",
+          "bytes": 119770,
+          "kb": 117
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/windows/pure-deionized-water-droplets-clean-glass-480.avif",
+        "768": "/images/windows/pure-deionized-water-droplets-clean-glass-768.avif",
+        "1200": "/images/windows/pure-deionized-water-droplets-clean-glass-1200.avif"
+      }
+    },
+    {
+      "id": "process-step-1",
+      "filename": "step-01-tablet-roof-solar-inspection.webp",
+      "folder": "process",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "src/assets/images/tablet_roof_inspection_1797305979721.jpg",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "Gloved technician hands holding a rugged inspection tablet next to rooftop solar conduit",
+      "caption": "Step 01: Inspect glass, conduit, and nesting gaps first.",
+      "pages": [
+        "home",
+        "residential-cleaning",
+        "commercial-cleaning",
+        "about",
+        "gallery"
+      ],
+      "width": 1200,
+      "height": 896,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/process/step-01-tablet-roof-solar-inspection.webp",
+      "bytes": 136762,
+      "kb": 133.6,
+      "blurDataUrl": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoUAA8APvVsrk4qpqSiMAgBUB6JYwCw7GmjDnS4fq4XqiLAAP71Qe8/PZH+9Dl1Flmkj2fX0eZ1NtHlWU3wg50xDj57TglkRbIEldRMENyhoYAA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/process/step-01-tablet-roof-solar-inspection-480.webp",
+          "bytes": 38878,
+          "kb": 38
+        },
+        "768": {
+          "src": "/images/process/step-01-tablet-roof-solar-inspection-768.webp",
+          "bytes": 72892,
+          "kb": 71.2
+        },
+        "1200": {
+          "src": "/images/process/step-01-tablet-roof-solar-inspection-1200.webp",
+          "bytes": 136762,
+          "kb": 133.6
+        },
+        "1920": {
+          "src": "/images/process/step-01-tablet-roof-solar-inspection-1920.webp",
+          "bytes": 146028,
+          "kb": 142.6
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/process/step-01-tablet-roof-solar-inspection-480.avif",
+        "768": "/images/process/step-01-tablet-roof-solar-inspection-768.avif",
+        "1200": "/images/process/step-01-tablet-roof-solar-inspection-1200.avif"
+      }
+    },
+    {
+      "id": "process-step-2",
+      "filename": "step-02-deionized-pure-water-tanks.webp",
+      "folder": "process",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "src/assets/images/water_tank_service_equipment_1797305978599.jpg",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "Deionized pure water resin filtration tanks with digital TDS meter reading 000 inside van",
+      "caption": "Step 02: Filter Fairfax tap water below 10 ppm TDS.",
+      "pages": [
+        "home",
+        "residential-cleaning",
+        "commercial-cleaning",
+        "window-washing",
+        "about",
+        "pricing"
+      ],
+      "width": 1200,
+      "height": 896,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/process/step-02-deionized-pure-water-tanks.webp",
+      "bytes": 92998,
+      "kb": 90.8,
+      "blurDataUrl": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASoUAA8APvVmqk4qpaQiMAgBUB6JZQAAVEgZzNo7BAAU1ClIAP5sFPlWPVDkVxNkHLNBP6fM9PDB5UTZFwZL/Gk7l7GUcAuZ++hPjAAA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/process/step-02-deionized-pure-water-tanks-480.webp",
+          "bytes": 25942,
+          "kb": 25.3
+        },
+        "768": {
+          "src": "/images/process/step-02-deionized-pure-water-tanks-768.webp",
+          "bytes": 50162,
+          "kb": 49
+        },
+        "1200": {
+          "src": "/images/process/step-02-deionized-pure-water-tanks-1200.webp",
+          "bytes": 92998,
+          "kb": 90.8
+        },
+        "1920": {
+          "src": "/images/process/step-02-deionized-pure-water-tanks-1920.webp",
+          "bytes": 142578,
+          "kb": 139.2
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/process/step-02-deionized-pure-water-tanks-480.avif",
+        "768": "/images/process/step-02-deionized-pure-water-tanks-768.avif",
+        "1200": "/images/process/step-02-deionized-pure-water-tanks-1200.avif"
+      }
+    },
+    {
+      "id": "process-step-3",
+      "filename": "step-03-soft-brush-water-fed-pole.webp",
+      "folder": "process",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "public/images/deionized-pure-water-solar-wash-mclean.webp",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "Solar-safe soft-bristle water-fed pole gently agitating tree pollen on McLean rooftop modules",
+      "caption": "Step 03: Agitate pollen and droppings with soft nylon.",
+      "pages": [
+        "home",
+        "residential-cleaning",
+        "commercial-cleaning",
+        "gallery",
+        "faq"
+      ],
+      "width": 1200,
+      "height": 896,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/process/step-03-soft-brush-water-fed-pole.webp",
+      "bytes": 131040,
+      "kb": 128,
+      "blurDataUrl": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoUAA8APvVkqk4qpaOiMAgBUB6JQBOgBDVm6dqyzfFpjgqAAP7ekl2O2G1DNcLiCLwZLjpTMux0JuDWYaGgB5cEswv1ZfMilnJUQRnTROuJPpZ3s3d1qBBtiAAAAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/process/step-03-soft-brush-water-fed-pole-480.webp",
+          "bytes": 28628,
+          "kb": 28
+        },
+        "768": {
+          "src": "/images/process/step-03-soft-brush-water-fed-pole-768.webp",
+          "bytes": 56726,
+          "kb": 55.4
+        },
+        "1200": {
+          "src": "/images/process/step-03-soft-brush-water-fed-pole-1200.webp",
+          "bytes": 131040,
+          "kb": 128
+        },
+        "1920": {
+          "src": "/images/process/step-03-soft-brush-water-fed-pole-1920.webp",
+          "bytes": 139754,
+          "kb": 136.5
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/process/step-03-soft-brush-water-fed-pole-480.avif",
+        "768": "/images/process/step-03-soft-brush-water-fed-pole-768.avif",
+        "1200": "/images/process/step-03-soft-brush-water-fed-pole-1200.avif"
+      }
+    },
+    {
+      "id": "process-step-4",
+      "filename": "step-04-spot-free-solar-photo-finish.webp",
+      "folder": "process",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1655300256335-beef51a914fe?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Watt A Lot",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Spot-free residential solar array drying bright and clear after final pure-water rinse",
+      "caption": "Step 04: Spot-free rinse and emailed before-after photos.",
+      "pages": [
+        "home",
+        "residential-cleaning",
+        "maintenance-plans"
+      ],
+      "width": 1200,
+      "height": 676,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/process/step-04-spot-free-solar-photo-finish.webp",
+      "bytes": 108104,
+      "kb": 105.6,
+      "blurDataUrl": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoUAAwAPvVoq04qpiQiMAgBUB6JQBOmUABpE3REilkn2+ewAP7elZm0jft45biUQjNGhobF8Qe/QwwxcjmXTE6A+hE0FZmnpZgL7n2QAAA=",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/process/step-04-spot-free-solar-photo-finish-480.webp",
+          "bytes": 20862,
+          "kb": 20.4
+        },
+        "768": {
+          "src": "/images/process/step-04-spot-free-solar-photo-finish-768.webp",
+          "bytes": 51614,
+          "kb": 50.4
+        },
+        "1200": {
+          "src": "/images/process/step-04-spot-free-solar-photo-finish-1200.webp",
+          "bytes": 108104,
+          "kb": 105.6
+        },
+        "1920": {
+          "src": "/images/process/step-04-spot-free-solar-photo-finish-1920.webp",
+          "bytes": 152960,
+          "kb": 149.4
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/process/step-04-spot-free-solar-photo-finish-480.avif",
+        "768": "/images/process/step-04-spot-free-solar-photo-finish-768.avif",
+        "1200": "/images/process/step-04-spot-free-solar-photo-finish-1200.avif"
+      }
+    },
+    {
+      "id": "ba-before",
+      "filename": "solar-panel-cleaning-mclean-va-before.webp",
+      "folder": "before-after",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "public/images/solar-panel-cleaning-mclean-va-before.webp",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "Illustrative close-up of residential solar panel coated in Virginia tree pollen and bird droppings",
+      "caption": "Illustrative before example: spring pollen and bird residue.",
+      "pages": [
+        "home",
+        "residential-cleaning",
+        "gallery",
+        "maintenance-plans"
+      ],
+      "width": 1200,
+      "height": 896,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/before-after/solar-panel-cleaning-mclean-va-before.webp",
+      "bytes": 149826,
+      "kb": 146.3,
+      "blurDataUrl": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAwCdASoUAA8APvVmrE4qpaQiMAgBUB6JaQAAW7Uwyx/hMrnmAADKdkIQIsW0SMRZg4xyNcUfCeH0F3quY3gAAAA=",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/before-after/solar-panel-cleaning-mclean-va-before-480.webp",
+          "bytes": 48574,
+          "kb": 47.4
+        },
+        "768": {
+          "src": "/images/before-after/solar-panel-cleaning-mclean-va-before-768.webp",
+          "bytes": 90732,
+          "kb": 88.6
+        },
+        "1200": {
+          "src": "/images/before-after/solar-panel-cleaning-mclean-va-before-1200.webp",
+          "bytes": 149826,
+          "kb": 146.3
+        },
+        "1920": {
+          "src": "/images/before-after/solar-panel-cleaning-mclean-va-before-1920.webp",
+          "bytes": 151044,
+          "kb": 147.5
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/before-after/solar-panel-cleaning-mclean-va-before-480.avif",
+        "768": "/images/before-after/solar-panel-cleaning-mclean-va-before-768.avif",
+        "1200": "/images/before-after/solar-panel-cleaning-mclean-va-before-1200.avif"
+      }
+    },
+    {
+      "id": "ba-after",
+      "filename": "solar-panel-cleaning-mclean-va-after.webp",
+      "folder": "before-after",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "public/images/solar-panel-cleaning-mclean-va-after.webp",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "Illustrative close-up of clean streak-free solar panel glass after deionized pure-water wash",
+      "caption": "Illustrative after example: crystal-clear spot-free solar glass.",
+      "pages": [
+        "home",
+        "residential-cleaning",
+        "gallery",
+        "maintenance-plans"
+      ],
+      "width": 1200,
+      "height": 896,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/before-after/solar-panel-cleaning-mclean-va-after.webp",
+      "bytes": 150742,
+      "kb": 147.2,
+      "blurDataUrl": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQBACdASoUAA8APvVorE6qpiQiMAgBUB6JZQCdAB8wZcW/oF3OiYWVQADeE5tWPKjys1YraPzXqjrj+6EVfBp48oL9cG5cDtfoDHeUWP+gc0AA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/before-after/solar-panel-cleaning-mclean-va-after-480.webp",
+          "bytes": 34996,
+          "kb": 34.2
+        },
+        "768": {
+          "src": "/images/before-after/solar-panel-cleaning-mclean-va-after-768.webp",
+          "bytes": 75522,
+          "kb": 73.8
+        },
+        "1200": {
+          "src": "/images/before-after/solar-panel-cleaning-mclean-va-after-1200.webp",
+          "bytes": 150742,
+          "kb": 147.2
+        },
+        "1920": {
+          "src": "/images/before-after/solar-panel-cleaning-mclean-va-after-1920.webp",
+          "bytes": 152280,
+          "kb": 148.7
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/before-after/solar-panel-cleaning-mclean-va-after-480.avif",
+        "768": "/images/before-after/solar-panel-cleaning-mclean-va-after-768.avif",
+        "1200": "/images/before-after/solar-panel-cleaning-mclean-va-after-1200.avif"
+      }
+    },
+    {
+      "id": "season-spring",
+      "filename": "spring-oak-pollen-solar-panels-mclean.webp",
+      "folder": "seasons",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "src/assets/images/spring_pollen_oak_solar_1797305977299.jpg",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "Rooftop monocrystalline solar glass dusted with yellow spring oak pollen beneath blooming branches",
+      "caption": "Spring: heavy April–May oak and pine pollen drop.",
+      "pages": [
+        "home",
+        "residential-cleaning",
+        "maintenance-plans",
+        "faq",
+        "blog"
+      ],
+      "width": 1200,
+      "height": 896,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/seasons/spring-oak-pollen-solar-panels-mclean.webp",
+      "bytes": 152482,
+      "kb": 148.9,
+      "blurDataUrl": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoUAA8APvVkq04qpaQiMAgBUB6JYgC/OA53PxbV4RLmAP7nJUFv7hie+uMDSyYVw/VdXAXoeQsDA20ZVuxJUMt5KSwilUUAAAA=",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/seasons/spring-oak-pollen-solar-panels-mclean-480.webp",
+          "bytes": 45872,
+          "kb": 44.8
+        },
+        "768": {
+          "src": "/images/seasons/spring-oak-pollen-solar-panels-mclean-768.webp",
+          "bytes": 79648,
+          "kb": 77.8
+        },
+        "1200": {
+          "src": "/images/seasons/spring-oak-pollen-solar-panels-mclean-1200.webp",
+          "bytes": 152482,
+          "kb": 148.9
+        },
+        "1920": {
+          "src": "/images/seasons/spring-oak-pollen-solar-panels-mclean-1920.webp",
+          "bytes": 149486,
+          "kb": 146
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/seasons/spring-oak-pollen-solar-panels-mclean-480.avif",
+        "768": "/images/seasons/spring-oak-pollen-solar-panels-mclean-768.avif",
+        "1200": "/images/seasons/spring-oak-pollen-solar-panels-mclean-1200.avif"
+      }
+    },
+    {
+      "id": "season-summer",
+      "filename": "summer-dust-baked-solar-mclean-roof.webp",
+      "folder": "seasons",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1780445392694-c95056ed12e2?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1780445392694)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Sun-baked summer residential roof solar panels exposed to intense UV and tree sap",
+      "caption": "Summer: clear baked droppings and sap before peak sun.",
+      "pages": [
+        "home",
+        "maintenance-plans",
+        "commercial-cleaning",
+        "blog"
+      ],
+      "width": 1200,
+      "height": 675,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/seasons/summer-dust-baked-solar-mclean-roof.webp",
+      "bytes": 135998,
+      "kb": 132.8,
+      "blurDataUrl": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoUAAwAPvVoq06qpiOiMAgBUB6JZACdABR5yuH3mDQGAAD43QF8RVr9RdbSjzY8pCxY0S9Rl9bXnVDi5ju4MBPtSFfOsFwA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/seasons/summer-dust-baked-solar-mclean-roof-480.webp",
+          "bytes": 32320,
+          "kb": 31.6
+        },
+        "768": {
+          "src": "/images/seasons/summer-dust-baked-solar-mclean-roof-768.webp",
+          "bytes": 74862,
+          "kb": 73.1
+        },
+        "1200": {
+          "src": "/images/seasons/summer-dust-baked-solar-mclean-roof-1200.webp",
+          "bytes": 135998,
+          "kb": 132.8
+        },
+        "1920": {
+          "src": "/images/seasons/summer-dust-baked-solar-mclean-roof-1920.webp",
+          "bytes": 139322,
+          "kb": 136.1
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/seasons/summer-dust-baked-solar-mclean-roof-480.avif",
+        "768": "/images/seasons/summer-dust-baked-solar-mclean-roof-768.avif",
+        "1200": "/images/seasons/summer-dust-baked-solar-mclean-roof-1200.avif"
+      }
+    },
+    {
+      "id": "season-autumn",
+      "filename": "autumn-leaves-gutters-solar-mclean.webp",
+      "folder": "seasons",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1759691397916-abc3fe1dbb43?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1759691397916)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Warm golden autumn oak canopy dropping foliage above Northern Virginia roof arrays",
+      "caption": "Autumn: flush fallen oak leaves from under rails.",
+      "pages": [
+        "home",
+        "gutter-cleaning",
+        "maintenance-plans",
+        "critter-guards",
+        "blog"
+      ],
+      "width": 1200,
+      "height": 1800,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/seasons/autumn-leaves-gutters-solar-mclean.webp",
+      "bytes": 128782,
+      "kb": 125.8,
+      "blurDataUrl": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACQBQCdASoUAB4APvVqrE+qpiQiKA1RUB6JbACdMoR00BTkQd33kGk4hxHc/E/cMOxppXhAYAD+7oWkAqOLvFG63NR7DsUwE79om3+B4aKSZVjLWfvShdbV87Sb4JcY8J11yGqXNxL03yXMN10gs/Bd7DMJ81GkLiWQeeLEdyi/NfJzgWPgAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/seasons/autumn-leaves-gutters-solar-mclean-480.webp",
+          "bytes": 35414,
+          "kb": 34.6
+        },
+        "768": {
+          "src": "/images/seasons/autumn-leaves-gutters-solar-mclean-768.webp",
+          "bytes": 67108,
+          "kb": 65.5
+        },
+        "1200": {
+          "src": "/images/seasons/autumn-leaves-gutters-solar-mclean-1200.webp",
+          "bytes": 128782,
+          "kb": 125.8
+        },
+        "1920": {
+          "src": "/images/seasons/autumn-leaves-gutters-solar-mclean-1920.webp",
+          "bytes": 148734,
+          "kb": 145.2
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/seasons/autumn-leaves-gutters-solar-mclean-480.avif",
+        "768": "/images/seasons/autumn-leaves-gutters-solar-mclean-768.avif",
+        "1200": "/images/seasons/autumn-leaves-gutters-solar-mclean-1200.avif"
+      }
+    },
+    {
+      "id": "season-winter",
+      "filename": "winter-frost-solar-panels-mclean-home.webp",
+      "folder": "seasons",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "src/assets/images/winter_snow_solar_panels_1797305978205.jpg",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "Black rooftop solar panels on a Northern Virginia brick house during sunny winter frost melt",
+      "caption": "Winter: safe non-abrasive inspection on mild 40°F+ days.",
+      "pages": [
+        "home",
+        "maintenance-plans",
+        "residential-cleaning",
+        "faq",
+        "blog"
+      ],
+      "width": 1200,
+      "height": 896,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/seasons/winter-frost-solar-panels-mclean-home.webp",
+      "bytes": 153346,
+      "kb": 149.8,
+      "blurDataUrl": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQBACdASoUAA8APvVmq04qpaQiMAgBUB6JZQCdACIG+vERsqmDRx8COADeUY2frIzSTk6AwQBKqdgEzEpu7xOjgd2XdrVqS3+knTYXtArAAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/seasons/winter-frost-solar-panels-mclean-home-480.webp",
+          "bytes": 45158,
+          "kb": 44.1
+        },
+        "768": {
+          "src": "/images/seasons/winter-frost-solar-panels-mclean-home-768.webp",
+          "bytes": 91376,
+          "kb": 89.2
+        },
+        "1200": {
+          "src": "/images/seasons/winter-frost-solar-panels-mclean-home-1200.webp",
+          "bytes": 153346,
+          "kb": 149.8
+        },
+        "1920": {
+          "src": "/images/seasons/winter-frost-solar-panels-mclean-home-1920.webp",
+          "bytes": 153156,
+          "kb": 149.6
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/seasons/winter-frost-solar-panels-mclean-home-480.avif",
+        "768": "/images/seasons/winter-frost-solar-panels-mclean-home-768.avif",
+        "1200": "/images/seasons/winter-frost-solar-panels-mclean-home-1200.avif"
+      }
+    },
+    {
+      "id": "neigh-langley",
+      "filename": "langley-estate-home-oak-canopy-22101.webp",
+      "folder": "neighborhoods",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Frames For Your Heart",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Estate residence framed by mature green trees representing Langley McLean VA 22101 architecture",
+      "caption": "Langley 22101: estate rooflines beneath dense hardwood canopy.",
+      "pages": [
+        "home",
+        "service-areas",
+        "langley",
+        "critter-guards"
+      ],
+      "width": 1200,
+      "height": 796,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/neighborhoods/langley-estate-home-oak-canopy-22101.webp",
+      "bytes": 83690,
+      "kb": 81.7,
+      "blurDataUrl": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoUAA0APvVkqk4qpaQiMAgBUB6JZACdIIjCY2GiCCFJRnrAAP3ucQVwTUuVXQEXWl0nHDC2+M71o+pfLBUdHIAX+kYOO1bmcSQAAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/neighborhoods/langley-estate-home-oak-canopy-22101-480.webp",
+          "bytes": 19724,
+          "kb": 19.3
+        },
+        "768": {
+          "src": "/images/neighborhoods/langley-estate-home-oak-canopy-22101-768.webp",
+          "bytes": 41486,
+          "kb": 40.5
+        },
+        "1200": {
+          "src": "/images/neighborhoods/langley-estate-home-oak-canopy-22101-1200.webp",
+          "bytes": 83690,
+          "kb": 81.7
+        },
+        "1920": {
+          "src": "/images/neighborhoods/langley-estate-home-oak-canopy-22101-1920.webp",
+          "bytes": 131832,
+          "kb": 128.7
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/neighborhoods/langley-estate-home-oak-canopy-22101-480.avif",
+        "768": "/images/neighborhoods/langley-estate-home-oak-canopy-22101-768.avif",
+        "1200": "/images/neighborhoods/langley-estate-home-oak-canopy-22101-1200.avif"
+      }
+    },
+    {
+      "id": "neigh-chesterbrook",
+      "filename": "chesterbrook-suburban-home-22101.webp",
+      "folder": "neighborhoods",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1568605114967)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Single-family two-story home with mature trees typical of Chesterbrook in McLean VA 22101",
+      "caption": "Chesterbrook 22101: shaded two-story shingle roofs and gutters.",
+      "pages": [
+        "home",
+        "service-areas",
+        "chesterbrook",
+        "gutter-cleaning"
+      ],
+      "width": 1200,
+      "height": 800,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/neighborhoods/chesterbrook-suburban-home-22101.webp",
+      "bytes": 113192,
+      "kb": 110.5,
+      "blurDataUrl": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoUAA0APvVmqk4qpaOiMAgBUB6JYgCdABucZRDLF8SIAP7MxeJCc7O3Q9FPDfP9KQ0itaiTy2osgpiBLihc9oQFoCjAP34AAAA=",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/neighborhoods/chesterbrook-suburban-home-22101-480.webp",
+          "bytes": 26626,
+          "kb": 26
+        },
+        "768": {
+          "src": "/images/neighborhoods/chesterbrook-suburban-home-22101-768.webp",
+          "bytes": 58070,
+          "kb": 56.7
+        },
+        "1200": {
+          "src": "/images/neighborhoods/chesterbrook-suburban-home-22101-1200.webp",
+          "bytes": 113192,
+          "kb": 110.5
+        },
+        "1920": {
+          "src": "/images/neighborhoods/chesterbrook-suburban-home-22101-1920.webp",
+          "bytes": 151556,
+          "kb": 148
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/neighborhoods/chesterbrook-suburban-home-22101-480.avif",
+        "768": "/images/neighborhoods/chesterbrook-suburban-home-22101-768.avif",
+        "1200": "/images/neighborhoods/chesterbrook-suburban-home-22101-1200.avif"
+      }
+    },
+    {
+      "id": "neigh-woodside",
+      "filename": "woodside-estates-pine-home-22102.webp",
+      "folder": "neighborhoods",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1580587771525)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Expansive multi-gable residential home surrounded by lawns and pines typical of Woodside Estates 22102",
+      "caption": "Woodside Estates 22102: multi-plane arrays near tall pines.",
+      "pages": [
+        "home",
+        "service-areas",
+        "woodside-estates",
+        "residential-cleaning"
+      ],
+      "width": 1200,
+      "height": 900,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/neighborhoods/woodside-estates-pine-home-22102.webp",
+      "bytes": 134624,
+      "kb": 131.5,
+      "blurDataUrl": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoUAA8APvVmrE6qpaQiMAgBUB6JQBOl0Apf4CcZ/mU7ZEESAAD+r0f/cmJEb+aXe562NuN8s5vb89oX1LrR4NTUKtM6VyVTUJxCLpf6+GlMbEoBfwAAAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/neighborhoods/woodside-estates-pine-home-22102-480.webp",
+          "bytes": 27040,
+          "kb": 26.4
+        },
+        "768": {
+          "src": "/images/neighborhoods/woodside-estates-pine-home-22102-768.webp",
+          "bytes": 61344,
+          "kb": 59.9
+        },
+        "1200": {
+          "src": "/images/neighborhoods/woodside-estates-pine-home-22102-1200.webp",
+          "bytes": 134624,
+          "kb": 131.5
+        },
+        "1920": {
+          "src": "/images/neighborhoods/woodside-estates-pine-home-22102-1920.webp",
+          "bytes": 135846,
+          "kb": 132.7
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/neighborhoods/woodside-estates-pine-home-22102-480.avif",
+        "768": "/images/neighborhoods/woodside-estates-pine-home-22102-768.avif",
+        "1200": "/images/neighborhoods/woodside-estates-pine-home-22102-1200.avif"
+      }
+    },
+    {
+      "id": "neigh-salona",
+      "filename": "salona-village-brick-home-22101.webp",
+      "folder": "neighborhoods",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1570129477492)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Classic residential home exterior nestled among street trees typical of Salona Village 22101",
+      "caption": "Salona Village 22101: central McLean solar and window care.",
+      "pages": [
+        "home",
+        "service-areas",
+        "salona-village",
+        "window-washing"
+      ],
+      "width": 1200,
+      "height": 800,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/neighborhoods/salona-village-brick-home-22101.webp",
+      "bytes": 141560,
+      "kb": 138.2,
+      "blurDataUrl": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoUAA0APvVmq04qpaQiMAgBUB6JagC7ACHwp1s+ehlcAAD+w6SVOlzokvLZVP+P9nyKZZp4rg4x0FHGtgy7YuD1uTbFjNv0Qq/gAA==",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/neighborhoods/salona-village-brick-home-22101-480.webp",
+          "bytes": 40142,
+          "kb": 39.2
+        },
+        "768": {
+          "src": "/images/neighborhoods/salona-village-brick-home-22101-768.webp",
+          "bytes": 82478,
+          "kb": 80.5
+        },
+        "1200": {
+          "src": "/images/neighborhoods/salona-village-brick-home-22101-1200.webp",
+          "bytes": 141560,
+          "kb": 138.2
+        },
+        "1920": {
+          "src": "/images/neighborhoods/salona-village-brick-home-22101-1920.webp",
+          "bytes": 159062,
+          "kb": 155.3
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/neighborhoods/salona-village-brick-home-22101-480.avif",
+        "768": "/images/neighborhoods/salona-village-brick-home-22101-768.avif",
+        "1200": "/images/neighborhoods/salona-village-brick-home-22101-1200.avif"
+      }
+    },
+    {
+      "id": "neigh-tysons",
+      "filename": "tysons-border-modern-roof-22102.webp",
+      "folder": "neighborhoods",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1600585154340)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Modern architectural property facade with wide glass panes representing McLean–Tysons border 22102",
+      "caption": "Tysons Border 22102: modern roofs facing corridor dust.",
+      "pages": [
+        "home",
+        "service-areas",
+        "tysons-border",
+        "commercial-cleaning"
+      ],
+      "width": 1200,
+      "height": 800,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/neighborhoods/tysons-border-modern-roof-22102.webp",
+      "bytes": 132522,
+      "kb": 129.4,
+      "blurDataUrl": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAwCdASoUAA0APvVmq04qpaQiMAgBUB6JQBOgA2r0RPgFgrWMNAAA+xkkGB9vanBDeF4nepGYcQbAGv4kuxP67/BPzedfOqMQZ+Xi8DFz/LgAAAA=",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/neighborhoods/tysons-border-modern-roof-22102-480.webp",
+          "bytes": 33448,
+          "kb": 32.7
+        },
+        "768": {
+          "src": "/images/neighborhoods/tysons-border-modern-roof-22102-768.webp",
+          "bytes": 78134,
+          "kb": 76.3
+        },
+        "1200": {
+          "src": "/images/neighborhoods/tysons-border-modern-roof-22102-1200.webp",
+          "bytes": 132522,
+          "kb": 129.4
+        },
+        "1920": {
+          "src": "/images/neighborhoods/tysons-border-modern-roof-22102-1920.webp",
+          "bytes": 141072,
+          "kb": 137.8
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/neighborhoods/tysons-border-modern-roof-22102-480.avif",
+        "768": "/images/neighborhoods/tysons-border-modern-roof-22102-768.avif",
+        "1200": "/images/neighborhoods/tysons-border-modern-roof-22102-1200.avif"
+      }
+    },
+    {
+      "id": "gallery-modern-suburban",
+      "filename": "mclean-suburban-glass-home-exterior.webp",
+      "folder": "gallery",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1564013799919)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Two-story white suburban house framed by green canopy and crisp upper windows",
+      "caption": "Illustrative exterior glass and roofline maintenance view.",
+      "pages": [
+        "home",
+        "gallery",
+        "window-washing",
+        "about"
+      ],
+      "width": 1200,
+      "height": 800,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/gallery/mclean-suburban-glass-home-exterior.webp",
+      "bytes": 132062,
+      "kb": 129,
+      "blurDataUrl": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABwAwCdASoUAA0APvVmqk4qpaQiMAgBUB6JbACdMoAATEICpQAA/l2tK7LRoCtmiNENm7i6Xl7/HhveeFQmO8dsVvnzEkC+lcKDXGXGuR7xbgAA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/gallery/mclean-suburban-glass-home-exterior-480.webp",
+          "bytes": 29890,
+          "kb": 29.2
+        },
+        "768": {
+          "src": "/images/gallery/mclean-suburban-glass-home-exterior-768.webp",
+          "bytes": 70486,
+          "kb": 68.8
+        },
+        "1200": {
+          "src": "/images/gallery/mclean-suburban-glass-home-exterior-1200.webp",
+          "bytes": 132062,
+          "kb": 129
+        },
+        "1920": {
+          "src": "/images/gallery/mclean-suburban-glass-home-exterior-1920.webp",
+          "bytes": 145800,
+          "kb": 142.4
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/gallery/mclean-suburban-glass-home-exterior-480.avif",
+        "768": "/images/gallery/mclean-suburban-glass-home-exterior-768.avif",
+        "1200": "/images/gallery/mclean-suburban-glass-home-exterior-1200.avif"
+      }
+    },
+    {
+      "id": "gallery-patio-roofline",
+      "filename": "mclean-contemporary-roofline-trees.webp",
+      "folder": "gallery",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1600047509807)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Contemporary architectural home roofline flanked by tall Northern Virginia backyard trees",
+      "caption": "Illustrative roofline inspection near dense yard canopy.",
+      "pages": [
+        "gallery",
+        "gutter-cleaning",
+        "chesterbrook",
+        "contact"
+      ],
+      "width": 1200,
+      "height": 1006,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/gallery/mclean-contemporary-roofline-trees.webp",
+      "bytes": 129516,
+      "kb": 126.5,
+      "blurDataUrl": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoUABEAPvVurE+qpqQiMBgIAVAeiUAXYAENnvoJ+RAo+MqaJ19gAPGH8FvrDYeeMGYlSQ6hPwRatZ/8BrIzcW63MF0aYvE4Ac0ljFZksv6gJ7OjMaZYP84iH0bl6UpTNAHwAAAA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/gallery/mclean-contemporary-roofline-trees-480.webp",
+          "bytes": 25980,
+          "kb": 25.4
+        },
+        "768": {
+          "src": "/images/gallery/mclean-contemporary-roofline-trees-768.webp",
+          "bytes": 67194,
+          "kb": 65.6
+        },
+        "1200": {
+          "src": "/images/gallery/mclean-contemporary-roofline-trees-1200.webp",
+          "bytes": 129516,
+          "kb": 126.5
+        },
+        "1920": {
+          "src": "/images/gallery/mclean-contemporary-roofline-trees-1920.webp",
+          "bytes": 149894,
+          "kb": 146.4
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/gallery/mclean-contemporary-roofline-trees-480.avif",
+        "768": "/images/gallery/mclean-contemporary-roofline-trees-768.avif",
+        "1200": "/images/gallery/mclean-contemporary-roofline-trees-1200.avif"
+      }
+    },
+    {
+      "id": "gallery-winter-roof",
+      "filename": "winter-snow-shingle-roofline-mclean.webp",
+      "folder": "gallery",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1736766006797-fbbb60414230?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1736766006797)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Residential pitched roof coated in fresh winter frost and crisp snow cover",
+      "caption": "Illustrative winter inspection guidance: never scrape frosted glass.",
+      "pages": [
+        "gallery",
+        "faq",
+        "maintenance-plans",
+        "blog"
+      ],
+      "width": 1200,
+      "height": 900,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/gallery/winter-snow-shingle-roofline-mclean.webp",
+      "bytes": 131462,
+      "kb": 128.4,
+      "blurDataUrl": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABwAwCdASoUAA8APvVqrE6qpiQiMAgBUB6JaQAASfN2JdOo6AAA/sOl6vqnO4AzxfJlUzV6A8Es6Q6XfGVI5rmACAA=",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/gallery/winter-snow-shingle-roofline-mclean-480.webp",
+          "bytes": 23000,
+          "kb": 22.5
+        },
+        "768": {
+          "src": "/images/gallery/winter-snow-shingle-roofline-mclean-768.webp",
+          "bytes": 66202,
+          "kb": 64.7
+        },
+        "1200": {
+          "src": "/images/gallery/winter-snow-shingle-roofline-mclean-1200.webp",
+          "bytes": 131462,
+          "kb": 128.4
+        },
+        "1920": {
+          "src": "/images/gallery/winter-snow-shingle-roofline-mclean-1920.webp",
+          "bytes": 139396,
+          "kb": 136.1
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/gallery/winter-snow-shingle-roofline-mclean-480.avif",
+        "768": "/images/gallery/winter-snow-shingle-roofline-mclean-768.avif",
+        "1200": "/images/gallery/winter-snow-shingle-roofline-mclean-1200.avif"
+      }
+    },
+    {
+      "id": "team-equipment-bay",
+      "filename": "di-water-rig-service-equipment-mclean.webp",
+      "folder": "team",
+      "sourceSite": "AI-Generated Studio Asset",
+      "sourceUrl": "",
+      "localSource": "src/assets/images/water_tank_service_equipment_1797305978599.jpg",
+      "photographer": "McLean Solar Wash Studio Asset (AI-Generated)",
+      "license": "Owned Commercial Asset",
+      "alt": "Dedicated deionized pure-water filtration tanks and hose reels inside service van bay",
+      "caption": "Honest equipment showcase — no fabricated staff portraits.",
+      "pages": [
+        "about",
+        "contact",
+        "pricing"
+      ],
+      "width": 1200,
+      "height": 896,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/team/di-water-rig-service-equipment-mclean.webp",
+      "bytes": 92998,
+      "kb": 90.8,
+      "blurDataUrl": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASoUAA8APvVmqk4qpaQiMAgBUB6JZQAAVEgZzNo7BAAU1ClIAP5sFPlWPVDkVxNkHLNBP6fM9PDB5UTZFwZL/Gk7l7GUcAuZ++hPjAAA",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/team/di-water-rig-service-equipment-mclean-480.webp",
+          "bytes": 25942,
+          "kb": 25.3
+        },
+        "768": {
+          "src": "/images/team/di-water-rig-service-equipment-mclean-768.webp",
+          "bytes": 50162,
+          "kb": 49
+        },
+        "1200": {
+          "src": "/images/team/di-water-rig-service-equipment-mclean-1200.webp",
+          "bytes": 92998,
+          "kb": 90.8
+        },
+        "1920": {
+          "src": "/images/team/di-water-rig-service-equipment-mclean-1920.webp",
+          "bytes": 142578,
+          "kb": 139.2
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/team/di-water-rig-service-equipment-mclean-480.avif",
+        "768": "/images/team/di-water-rig-service-equipment-mclean-768.avif",
+        "1200": "/images/team/di-water-rig-service-equipment-mclean-1200.avif"
+      }
+    },
+    {
+      "id": "bg-virginia-trees",
+      "filename": "northern-virginia-sunlit-woodland-bg.webp",
+      "folder": "backgrounds",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1767791289113-43e9568f807b?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1767791289113)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Bright sunlight streaming through tall Northern Virginia winter woodland trees",
+      "caption": "Year-round Virginia canopy requires scheduled array care.",
+      "pages": [
+        "home",
+        "about",
+        "service-areas",
+        "pricing",
+        "contact"
+      ],
+      "width": 1200,
+      "height": 900,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/backgrounds/northern-virginia-sunlit-woodland-bg.webp",
+      "bytes": 142424,
+      "kb": 139.1,
+      "blurDataUrl": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAwCdASoUAA8APvVorE6qpiQiMAgBUB6JZwAAYX3Wx6PDYkdT9qAA4lfBW2VaSJj+iuu5wBKVFq7LFNtcMRj/BdPBiW3jgAA=",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/backgrounds/northern-virginia-sunlit-woodland-bg-480.webp",
+          "bytes": 45884,
+          "kb": 44.8
+        },
+        "768": {
+          "src": "/images/backgrounds/northern-virginia-sunlit-woodland-bg-768.webp",
+          "bytes": 94422,
+          "kb": 92.2
+        },
+        "1200": {
+          "src": "/images/backgrounds/northern-virginia-sunlit-woodland-bg-1200.webp",
+          "bytes": 142424,
+          "kb": 139.1
+        },
+        "1920": {
+          "src": "/images/backgrounds/northern-virginia-sunlit-woodland-bg-1920.webp",
+          "bytes": 175438,
+          "kb": 171.3
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/backgrounds/northern-virginia-sunlit-woodland-bg-480.avif",
+        "768": "/images/backgrounds/northern-virginia-sunlit-woodland-bg-768.avif",
+        "1200": "/images/backgrounds/northern-virginia-sunlit-woodland-bg-1200.avif"
+      }
+    },
+    {
+      "id": "bg-steep-roof-snow",
+      "filename": "steep-roofline-winter-canopy-bg.webp",
+      "folder": "backgrounds",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1640810052842-f43c5ba5344b?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1640810052842)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Steep pitched house roof framed by bare winter oak limbs under overcast light",
+      "caption": "Safety-first seasonal scheduling across 22101 and 22102.",
+      "pages": [
+        "home",
+        "residential-cleaning",
+        "gutter-cleaning",
+        "faq"
+      ],
+      "width": 1200,
+      "height": 1600,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/backgrounds/steep-roofline-winter-canopy-bg.webp",
+      "bytes": 147766,
+      "kb": 144.3,
+      "blurDataUrl": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACQBQCdASoUABsAPvVqq06qpiOiMAgBUB6JYwDCgCHe+z4Bx/3oxKUaoghrIQjlP4FCy2YUAAD+02to4gyZ8UXfXfSjiYWjtFclHXeNZXwoQC2CghJNP1+ebNUzfIRkWlRk6q/Cj2EobeUy4nvzGS4kjBKw4dgAAAA=",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/backgrounds/steep-roofline-winter-canopy-bg-480.webp",
+          "bytes": 48950,
+          "kb": 47.8
+        },
+        "768": {
+          "src": "/images/backgrounds/steep-roofline-winter-canopy-bg-768.webp",
+          "bytes": 97212,
+          "kb": 94.9
+        },
+        "1200": {
+          "src": "/images/backgrounds/steep-roofline-winter-canopy-bg-1200.webp",
+          "bytes": 147766,
+          "kb": 144.3
+        },
+        "1920": {
+          "src": "/images/backgrounds/steep-roofline-winter-canopy-bg-1920.webp",
+          "bytes": 190686,
+          "kb": 186.2
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/backgrounds/steep-roofline-winter-canopy-bg-480.avif",
+        "768": "/images/backgrounds/steep-roofline-winter-canopy-bg-768.avif",
+        "1200": "/images/backgrounds/steep-roofline-winter-canopy-bg-1200.avif"
+      }
+    },
+    {
+      "id": "bg-roof-eaves-detail",
+      "filename": "pitched-roof-eave-shingles-detail-bg.webp",
+      "folder": "backgrounds",
+      "sourceSite": "Unsplash",
+      "sourceUrl": "https://images.unsplash.com/photo-1707721943974-4f9ebad1fd32?auto=format&fit=crop&w=1920&q=85",
+      "photographer": "Unsplash Contributor (Photo 1707721943974)",
+      "license": "Unsplash License (Free Commercial Use)",
+      "alt": "Close architectural view of steep house roof slopes and eaves in cold weather",
+      "caption": "Inspecting roof valleys, flashing, and solar drainage paths.",
+      "pages": [
+        "gutter-cleaning",
+        "critter-guards",
+        "pricing",
+        "neighborhoods"
+      ],
+      "width": 1200,
+      "height": 800,
+      "maxKb": 150,
+      "illustrative": true,
+      "publicPath": "/images/backgrounds/pitched-roof-eave-shingles-detail-bg.webp",
+      "bytes": 103568,
+      "kb": 101.1,
+      "blurDataUrl": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAwCdASoUAA0APvVkqk4qpaOiMAgBUB6JZwDKABSqD3mZIFx1AADygfTUECyo9mldDRisu7A9mO5l81h0rWp3YAA=",
+      "srcsetWebp": {
+        "480": {
+          "src": "/images/backgrounds/pitched-roof-eave-shingles-detail-bg-480.webp",
+          "bytes": 23030,
+          "kb": 22.5
+        },
+        "768": {
+          "src": "/images/backgrounds/pitched-roof-eave-shingles-detail-bg-768.webp",
+          "bytes": 50320,
+          "kb": 49.1
+        },
+        "1200": {
+          "src": "/images/backgrounds/pitched-roof-eave-shingles-detail-bg-1200.webp",
+          "bytes": 103568,
+          "kb": 101.1
+        },
+        "1920": {
+          "src": "/images/backgrounds/pitched-roof-eave-shingles-detail-bg-1920.webp",
+          "bytes": 145156,
+          "kb": 141.8
+        }
+      },
+      "srcsetAvif": {
+        "480": "/images/backgrounds/pitched-roof-eave-shingles-detail-bg-480.avif",
+        "768": "/images/backgrounds/pitched-roof-eave-shingles-detail-bg-768.avif",
+        "1200": "/images/backgrounds/pitched-roof-eave-shingles-detail-bg-1200.avif"
+      }
+    }
+  ],
+  "ogImages": {
+    "home": "/images/og/og-home.webp",
+    "residential-cleaning": "/images/og/og-residential-cleaning.webp",
+    "commercial-cleaning": "/images/og/og-commercial-cleaning.webp",
+    "critter-guards": "/images/og/og-critter-guards.webp",
+    "gutter-cleaning": "/images/og/og-gutter-cleaning.webp",
+    "window-washing": "/images/og/og-window-washing.webp",
+    "pricing": "/images/og/og-pricing.webp",
+    "maintenance-plans": "/images/og/og-maintenance-plans.webp",
+    "about": "/images/og/og-about.webp",
+    "gallery": "/images/og/og-gallery.webp",
+    "service-areas": "/images/og/og-service-areas.webp",
+    "faq": "/images/og/og-faq.webp",
+    "contact": "/images/og/og-contact.webp",
+    "blog": "/images/og/og-blog.webp"
+  },
+  "iconTiles": [
+    {
+      "id": "pollen-haze-tile",
+      "filename": "pollen-haze-tile.webp",
+      "folder": "icons",
+      "publicPath": "/images/icons/pollen-haze-tile.webp",
+      "width": 480,
+      "height": 360,
+      "alt": "Icon and photo cue for spring tree pollen film on McLean solar panels",
+      "caption": "Yellow oak & pine pollen film",
+      "blurDataUrl": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoSAA4APu1iqU2ppaQiMAgBMB2JQBhQAqtunRylike0v1QAAOGW27sdkMvVL0nw/UKaHD5UtxMuwdL2nUl3vCHxKUe676iXgWJva/9Tl4hC/oyI1gAAAA==",
+      "bytes": 30702
+    },
+    {
+      "id": "bird-droppings-tile",
+      "filename": "bird-droppings-tile.webp",
+      "folder": "icons",
+      "publicPath": "/images/icons/bird-droppings-tile.webp",
+      "width": 480,
+      "height": 360,
+      "alt": "Icon and photo cue for bird droppings and stubborn organic shading spots",
+      "caption": "Opaque bird droppings & sap spots",
+      "blurDataUrl": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwBACdASoSAA4APu1iqU2ppaOiMAgBMB2JZwDG9CFpraFMURjpGCQDqQAA/qhu+rXz3o+9nsoYjUWetu1UMuAJoHDUkWUUE1XEdVuXArWXvXqPpXOc7nGAAAA=",
+      "bytes": 28618
+    },
+    {
+      "id": "pine-needle-debris-tile",
+      "filename": "pine-needle-debris-tile.webp",
+      "folder": "icons",
+      "publicPath": "/images/icons/pine-needle-debris-tile.webp",
+      "width": 480,
+      "height": 360,
+      "alt": "Icon and photo cue for wet oak leaves and pine needles trapping roof moisture",
+      "caption": "Trapped leaves & gutter dams",
+      "blurDataUrl": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAwCdASoSAA4APu1iqU2ppaOiMAgBMB2JZwAAUaI+T2oAAP6pMMzfceLCM0D5rHq3VpnSfMM4ZkcG8beticWf7+RPCWBUa3w4UXqGW7AlWXhmAAA=",
+      "bytes": 29426
+    },
+    {
+      "id": "squirrel-nesting-tile",
+      "filename": "squirrel-nesting-tile.webp",
+      "folder": "icons",
+      "publicPath": "/images/icons/squirrel-nesting-tile.webp",
+      "width": 480,
+      "height": 360,
+      "alt": "Icon and photo cue for Eastern gray squirrels nesting beneath unprotected solar arrays",
+      "caption": "Squirrel & bird nesting clearance",
+      "blurDataUrl": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQBACdASoSAA4APu1iqU2ppaOiMAgBMB2JQBWECYhmQMwmFA3I8MW0bHAAAP7c5yi7gTd5QAiZ9Zo1WSOS0HZ0rNEAWXH/F9VIyVEYnngB/xar/JYTPJTzRkWYFBpG1IurqDiYDAAAAA==",
+      "bytes": 10704
+    },
+    {
+      "id": "hard-water-spots-tile",
+      "filename": "hard-water-spots-tile.webp",
+      "folder": "icons",
+      "publicPath": "/images/icons/hard-water-spots-tile.webp",
+      "width": 480,
+      "height": 360,
+      "alt": "Icon and photo cue comparing Fairfax hard tap minerals with spot-free DI pure water",
+      "caption": "Hard-water mineral scaling haze",
+      "blurDataUrl": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoSAA4APu1iqk2ppaQiMAgBMB2JZQCw7A8NHVANlPTEAAD+wDLkzzaOqmwZo7hj7w5eATkZglL2OncgKE8vpHrKOsJmvPCAB4sALhSAAAA=",
+      "bytes": 16794
+    },
+    {
+      "id": "winter-frost-tile",
+      "filename": "winter-frost-tile.webp",
+      "folder": "icons",
+      "publicPath": "/images/icons/winter-frost-tile.webp",
+      "width": 480,
+      "height": 360,
+      "alt": "Icon and photo cue showing safe above-freezing winter solar array maintenance",
+      "caption": "Winter frost & road-dust film",
+      "blurDataUrl": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoSAA4APu1iqk2ppaQiMAgBMB2JZQCdAB9O4T1R0ZSNAAD+g/yh1bT82xmU/yz/wqk8LUxp+mn09u30ZyAV7kgCHAuNovVQ/vkdVGu7AAA=",
+      "bytes": 27248
+    }
+  ],
+  "generatedAt": "2026-12-15T03:47:35.945Z"
+}

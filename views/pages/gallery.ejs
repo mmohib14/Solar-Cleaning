@@ -1,0 +1,54 @@
+<%
+  const fullGallery = [
+    { id: 'ba-after', cat: 'residential', caption: 'Spot-free solar glass rinsed cleanly with deionized pure water.' },
+    { id: 'ba-before', cat: 'residential', caption: 'Heavy Virginia spring tree pollen before pure-water wash.' },
+    { id: 'service-critter-card', cat: 'critter-guards', caption: 'PVC-coated galvanized steel mesh attached via non-penetrating J-clips.' },
+    { id: 'critter-squirrel', cat: 'critter-guards', caption: 'Gray squirrel nesting threat along wooded McLean roof ridges.' },
+    { id: 'critter-mesh-edge', cat: 'critter-guards', caption: 'Contour-trimmed critter guard preserving airflow and water runoff.' },
+    { id: 'service-commercial-card', cat: 'commercial', caption: 'Flat-roof multi-row commercial solar array near Route 123.' },
+    { id: 'com-rooftop-tilted', cat: 'commercial', caption: 'Tilted commercial racking cleaned aisle by aisle safely.' },
+    { id: 'process-step-1', cat: 'commercial', caption: 'Tablet inspection logging array frames and conduit integrity.' },
+    { id: 'process-step-3', cat: 'residential', caption: 'Soft-bristle water-fed pole agitating baked grime safely.' },
+    { id: 'service-gutter-card', cat: 'gutters', caption: 'Oak leaf buildup cleared from residential roof valleys and gutters.' },
+    { id: 'gutter-autumn-canopy', cat: 'gutters', caption: 'Autumn leaf drop around solar arrays prior to gutter flush.' },
+    { id: 'service-window-card', cat: 'windows', caption: 'Pure-water window brushing reaching upper residential panes cleanly.' },
+  ];
+%>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+  <%- include('../partials/breadcrumbs') %>
+
+  <main>
+    <!-- 1. Full-Screen Gallery Hero -->
+    <%- include('../partials/hero-full', {
+      heroMedia: 'ba-after',
+      heroKicker: 'Illustrative Showcase · Zero Stock Tricks',
+      heroHeadline: 'Solar Cleaning & Critter Guard Gallery',
+      heroSubline: 'Illustrative equipment and wash examples—verified homeowner photos added only with consent.',
+      heroPrimaryCta: 'Request Free Quote'
+    }) %>
+
+    <!-- 2. Interactive Before / After Slider -->
+    <%- include('../partials/sections/before-after-band', { sliderId: 'gallery-ba-range' }) %>
+
+    <!-- 3. Filterable 12-Image Masonry & Lightbox Archive -->
+    <%- include('../partials/sections/gallery-lightbox', { galleryItems: fullGallery }) %>
+
+    <!-- 4. 4-Step Method Timeline -->
+    <%- include('../partials/sections/process-timeline') %>
+
+    <!-- Closing Block: Call Now + The ONE Form + Service-Area Map -->
+    <%- include('../partials/closing-block') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+  <script type="module" src="/js/slider.js"></script>
+</body>
+</html>

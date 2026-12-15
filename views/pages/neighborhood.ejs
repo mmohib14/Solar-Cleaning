@@ -1,0 +1,178 @@
+<%
+  const neighVisuals = {
+    langley: {
+      subline: 'Oak canopy pollen care and slate-safe solar washing along Georgetown Pike (22101).',
+      cards: [
+        { mediaId: 'season-spring', kicker: 'Tree Canopy & Pollen', title: 'White Oak & Poplar Sap', copy: profile.canopyAndPollen },
+        { mediaId: 'res-safety-harness', kicker: 'Estate Roofline', title: 'Steep Slate & Standing Seam', copy: profile.roofArchitecture },
+        { mediaId: 'critter-squirrel', kicker: 'Local Priority', title: 'Squirrel & Sap Prevention', copy: profile.cleaningGuidance },
+      ],
+      galleryPair: [
+        { mediaId: 'res-racking-closeup', caption: 'Inspecting standing-seam solar clamps along Langley estates.' },
+        { mediaId: 'critter-mesh-edge', caption: 'Non-penetrating steel mesh along wooded 22101 ridges.' },
+      ],
+      faqThumbs: ['res-panel-grid', 'service-critter-card'],
+      parallaxBg: 'bg-virginia-trees',
+      parallaxHeadline: 'Quiet Estate Service Across Langley 22101',
+    },
+    chesterbrook: {
+      subline: 'Spring oak-tassel gutter clearing and spot-free pure-water solar care (22101).',
+      cards: [
+        { mediaId: 'service-gutter-card', kicker: 'Tree Canopy & Pollen', title: 'Maple & Oak Tassel Runoff', copy: profile.canopyAndPollen },
+        { mediaId: 'gallery-patio-roofline', kicker: 'Suburban Roofline', title: 'Two-Story Shingle & Valleys', copy: profile.roofArchitecture },
+        { mediaId: 'process-step-2', kicker: 'Local Priority', title: 'Spot-Free Bundled Care', copy: profile.cleaningGuidance },
+      ],
+      galleryPair: [
+        { mediaId: 'gutter-autumn-canopy', caption: 'Clearing maple and oak debris from Chesterbrook valleys.' },
+        { mediaId: 'ba-after', caption: 'Spot-free two-story shingle array rinse in 22101.' },
+      ],
+      faqThumbs: ['gutter-autumn-canopy', 'process-step-2'],
+      parallaxBg: 'bg-roof-eaves-detail',
+      parallaxHeadline: 'Bundled Solar & Gutter Care in Chesterbrook',
+    },
+    'woodside-estates': {
+      subline: 'Multi-plane solar maintenance and pine-needle removal in Woodside Estates (22102).',
+      cards: [
+        { mediaId: 'season-autumn', kicker: 'Pine & Canopy', title: 'Pine Needles Under Rails', copy: profile.canopyAndPollen },
+        { mediaId: 'hero-aerial-home', kicker: 'Multi-Gable Homes', title: '30 to 60+ Panel Layouts', copy: profile.roofArchitecture },
+        { mediaId: 'service-critter-card', kicker: 'Local Priority', title: 'Multi-Plane Mesh Protection', copy: profile.cleaningGuidance },
+      ],
+      galleryPair: [
+        { mediaId: 'process-step-1', caption: 'Plane-by-plane roof inspection on large Woodside homes.' },
+        { mediaId: 'res-panel-grid', caption: 'Uniform light transmission across clean rear & front arrays.' },
+      ],
+      faqThumbs: ['hero-aerial-home', 'res-safety-harness'],
+      parallaxBg: 'bg-steep-roof-snow',
+      parallaxHeadline: 'Multi-Plane Solar Care in Woodside Estates',
+    },
+    'salona-village': {
+      subline: 'Pure-water solar washing and exterior brick-trim window cleaning in central McLean (22101).',
+      cards: [
+        { mediaId: 'service-window-card', kicker: 'Urban Tree & Road Film', title: 'Dolley Madison Dust & Pollen', copy: profile.canopyAndPollen },
+        { mediaId: 'gallery-modern-suburban', kicker: 'Central McLean Homes', title: 'Brick Colonials & Skylights', copy: profile.roofArchitecture },
+        { mediaId: 'window-pure-droplets', kicker: 'Local Priority', title: 'Windows + Solar Together', copy: profile.cleaningGuidance },
+      ],
+      galleryPair: [
+        { mediaId: 'window-exterior-pros', caption: 'Pure-water exterior glass cleaning paired with solar wash.' },
+        { mediaId: 'process-step-4', caption: 'GPS-stripped completion photos sent straight after rinsing.' },
+      ],
+      faqThumbs: ['window-exterior-pros', 'service-residential-card'],
+      parallaxBg: 'bg-virginia-trees',
+      parallaxHeadline: 'Fast Mid-Week Scheduling in Salona Village',
+    },
+    'tysons-border': {
+      subline: 'Pre-flushed pure-water washing for 22102 homes and flat-roof commercial arrays.',
+      cards: [
+        { mediaId: 'com-rooftop-tilted', kicker: 'Corridor Particulates', title: 'Concrete Dust & Exhaust Film', copy: profile.canopyAndPollen },
+        { mediaId: 'service-commercial-card', kicker: 'Mixed Roof Profiles', title: 'Residential & TPO Flat Roofs', copy: profile.roofArchitecture },
+        { mediaId: 'com-large-rows', kicker: 'Local Priority', title: 'High-Flow Pre-Flush Rinse', copy: profile.cleaningGuidance },
+      ],
+      galleryPair: [
+        { mediaId: 'team-equipment-bay', caption: 'High-capacity deionized water filtration for 22102 corridors.' },
+        { mediaId: 'process-step-3', caption: 'Gentle pre-flush lifting fine masonry grit without scratches.' },
+      ],
+      faqThumbs: ['com-large-rows', 'service-commercial-card'],
+      parallaxBg: 'bg-roof-eaves-detail',
+      parallaxHeadline: 'Residential & Commercial Care Along Tysons 22102',
+    },
+  };
+
+  const nv = neighVisuals[profile.slug] || neighVisuals.langley;
+%>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+  <%- include('../partials/breadcrumbs') %>
+
+  <main>
+    <!-- 1. Full-Screen Unique Neighborhood Hero -->
+    <%- include('../partials/hero-full', {
+      heroMedia: heroMediaId,
+      heroKicker: 'McLean ZIP ' + profile.zip + ' · ' + profile.name,
+      heroHeadline: profile.headline,
+      heroSubline: nv.subline,
+      heroPrimaryCta: 'Request ' + profile.name + ' Estimate'
+    }) %>
+
+    <!-- 2. Three-Up Neighborhood Canopy, Roofline & Care Cards -->
+    <section class="section section-surface" data-section="neighborhood-profile" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Local Micro-Climate · ZIP <%= profile.zip %></p>
+          <h2>How <%= profile.name %> Roofs Collect Soiling</h2>
+          <p class="muted"><%= profile.summary %></p>
+        </div>
+
+        <div class="photo-grid-3">
+          <% nv.cards.forEach(function(card, idx) { %>
+            <article class="photo-card">
+              <div class="photo-card-media">
+                <%- include('../partials/picture', { media: card.mediaId, sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+              </div>
+              <div class="photo-card-body">
+                <div class="meta-line"><span>0<%= idx + 1 %></span><span aria-hidden="true">·</span><span><%= card.kicker %></span></div>
+                <h3><%= card.title %></h3>
+                <p class="muted" style="font-size:0.875rem;margin:0;"><%= card.copy %></p>
+              </div>
+            </article>
+          <% }); %>
+        </div>
+
+        <div style="margin-top:20px;">
+          <a href="/<%= profile.primaryServiceSlug %>" class="btn btn-secondary">
+            Explore Recommended Service: <%= profile.primaryServiceLabel %> →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Neighborhood Two-Up Field Inspection Showcase -->
+    <section class="section" data-section="neighborhood-field" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Neighborhood Documentation</p>
+          <h2>Local Field Observations in <%= profile.name %></h2>
+        </div>
+
+        <div class="photo-grid-2">
+          <% nv.galleryPair.forEach(function(gp) { %>
+            <figure class="photo-card" style="margin:0;">
+              <div class="photo-card-media">
+                <%- include('../partials/picture', { media: gp.mediaId, sizes: '(max-width: 720px) 100vw, 50vw', zoomable: true }) %>
+              </div>
+              <figcaption class="photo-card-body">
+                <p style="margin:0;font-weight:500;"><%= gp.caption %> <span class="muted">(Illustrative)</span></p>
+              </figcaption>
+            </figure>
+          <% }); %>
+        </div>
+
+        <details class="seo-details">
+          <summary><%= profile.name %> project archive &amp; photo-consent policy</summary>
+          <div class="seo-details-body">
+            <%= profile.projectNote %> Real homeowner images in <%= profile.name %> (ZIP <%= profile.zip %>) are published only with signed release approval and stripped of EXIF coordinates.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 4. Interactive Before / After Comparison Slider -->
+    <%- include('../partials/sections/before-after-band', { sliderId: 'neigh-ba-range' }) %>
+
+    <!-- 5. Neighborhood-Specific Image FAQ -->
+    <%- include('../partials/sections/image-faq', { faqList: profile.localQuestions, faqLimit: 4, faqThumbList: nv.faqThumbs }) %>
+
+    <!-- Closing Block: Call Now + The ONE Form + Service-Area Map -->
+    <%- include('../partials/closing-block') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+  <script type="module" src="/js/slider.js"></script>
+</body>
+</html>

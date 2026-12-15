@@ -1,0 +1,38 @@
+<%
+  const planMedia = ['season-spring', 'season-autumn', 'process-step-4'];
+  const activePlansList = typeof plans !== 'undefined' ? plans : [];
+%>
+<section class="section section-surface" data-section="plans-visual" data-reveal>
+  <div class="container">
+    <div class="section-header">
+      <p class="kicker">Pay-Per-Visit Options</p>
+      <h2>Recurring Solar Maintenance Plans</h2>
+      <p class="muted">No auto-billing surprises—pay only when our technician completes your scheduled wash.</p>
+    </div>
+
+    <div class="photo-grid-3">
+      <% activePlansList.forEach(function(plan, idx) { %>
+        <article class="photo-card">
+          <div class="photo-card-media">
+            <%- include('../picture', { media: planMedia[idx % planMedia.length], sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+          </div>
+          <div class="photo-card-body">
+            <div class="meta-line">
+              <span><%= plan.cadence %></span>
+              <span aria-hidden="true">·</span>
+              <span><%= plan.price_label %></span>
+            </div>
+            <h3><%= plan.name %></h3>
+            <p class="muted" style="font-size:0.875rem;margin-bottom:8px;"><%= plan.description %></p>
+            <ul class="short-bullets" style="margin-bottom:14px;">
+              <% (plan.features || []).slice(0, 3).forEach(function(feat) { %>
+                <li><%= feat %></li>
+              <% }); %>
+            </ul>
+            <a href="/maintenance-plans" class="btn btn-secondary btn-sm" style="margin-top:auto;">Review Plan Details</a>
+          </div>
+        </article>
+      <% }); %>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,35 @@
+<%
+  const faqItems = (typeof faqList !== 'undefined' ? faqList : siteConfig.faqs).slice(0, typeof faqLimit !== 'undefined' ? faqLimit : 6);
+%>
+<section class="section section-surface faq-section" data-section="image-faq" data-reveal>
+  <div class="container">
+    <div class="section-header">
+      <p class="kicker">Good to know</p>
+      <h2>Frequently asked questions</h2>
+    </div>
+
+    <div class="faq-list">
+      <% faqItems.forEach(function(item, idx) { %>
+        <article class="faq-item">
+          <button
+            type="button"
+            class="faq-trigger"
+            aria-expanded="false"
+            aria-controls="mfaq-<%= idx %>"
+            data-faq-trigger
+          >
+            <span><%= item.q %></span>
+            <span class="faq-icon" data-faq-icon aria-hidden="true">+</span>
+          </button>
+          <div id="mfaq-<%= idx %>" class="faq-panel hidden">
+            <p><%= item.a %></p>
+          </div>
+        </article>
+      <% }); %>
+    </div>
+
+    <div class="faq-more">
+      <a href="/faq" class="text-link">Read all questions <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,30 @@
+<%
+  const ctaBg = typeof bgId !== 'undefined' ? bgId : 'bg-steep-roof-snow';
+  const ctaHeadline = typeof headline !== 'undefined' ? headline : 'Need Clean Solar Panels This Week?';
+  const ctaSub = typeof subline !== 'undefined' ? subline : 'Speak directly with our McLean crew for a phone-confirmed estimate.';
+%>
+<section class="parallax-band" data-section="parallax-cta" data-reveal>
+  <div class="parallax-bg" aria-hidden="true">
+    <%- include('../picture', { media: ctaBg, sizes: '100vw' }) %>
+  </div>
+  <div class="parallax-scrim" aria-hidden="true"></div>
+  <div class="parallax-inner">
+    <div class="container">
+      <div class="split-band">
+        <div>
+          <p class="kicker">Phone-Only Support · McLean 22101 &amp; 22102</p>
+          <h2 style="color:#ffffff;"><%= ctaHeadline %></h2>
+          <p style="color:#e2e8f0;margin-bottom:0;"><%= ctaSub %></p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start;">
+          <a href="<%= phoneHref %>" class="phone-large" style="color:var(--color-gold);font-size:1.75rem;" data-call-location="parallax-cta"><%= phoneDisplay %></a>
+          <span style="font-size:0.875rem;color:#cbd5e1;">Call Hours: <%= callHours %></span>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:4px;">
+            <a href="<%= phoneHref %>" class="btn btn-gold" data-call-location="parallax-btn">Call Now</a>
+            <a href="#the-one-form" class="btn btn-ghost-light">Request Call Back</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

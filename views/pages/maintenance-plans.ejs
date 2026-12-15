@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+  <%- include('../partials/breadcrumbs') %>
+
+  <main>
+    <!-- 1. Full-Screen Plans Hero -->
+    <%- include('../partials/hero-full', {
+      heroMedia: 'season-spring',
+      heroKicker: 'Pay-Per-Visit Care · Zero Auto-Billing',
+      heroHeadline: 'Solar Maintenance Plans in McLean, VA',
+      heroSubline: 'Seasonal reminders timed to Virginia pollen and leaf fall—pay only after service.',
+      heroPrimaryCta: 'Request a Plan'
+    }) %>
+
+    <!-- 2. Visual Maintenance Plan Tier Grid -->
+    <section class="section section-surface" data-section="plans-cards" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Flexible McLean Cadence</p>
+          <h2>Choose Your Reminder Rhythm</h2>
+          <p class="muted">Zero recurring automatic charges—confirm every visit by phone before we roll out.</p>
+        </div>
+
+        <% const planImages = ['service-residential-card', 'season-autumn', 'process-step-4']; %>
+        <div class="photo-grid-3">
+          <% plans.forEach(function(plan, idx) { %>
+            <article class="photo-card">
+              <div class="photo-card-media">
+                <%- include('../partials/picture', { media: planImages[idx % planImages.length], sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+              </div>
+              <div class="photo-card-body">
+                <div class="meta-line"><span><%= plan.cadence %></span></div>
+                <h3><%= plan.name %></h3>
+                <div style="font-weight:700;color:#047857;margin-bottom:8px;" class="tabular">
+                  <%= plan.base_price > 0 ? '$' + Number(plan.base_price).toLocaleString() + ' — ' + plan.price_label : plan.price_label %>
+                </div>
+                <p class="muted" style="font-size:0.875rem;margin-bottom:10px;"><%= plan.description %></p>
+                <ul class="short-bullets" style="margin-bottom:16px;">
+                  <% (plan.features || []).slice(0, 3).forEach(function(feat) { %>
+                    <li><%= feat %></li>
+                  <% }); %>
+                </ul>
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  style="margin-top:auto;"
+                  data-request-plan
+                  data-plan-name="<%= plan.name %>"
+                  data-plan-cadence="<%= plan.cadence %>"
+                >
+                  Request Plan
+                </button>
+              </div>
+            </article>
+          <% }); %>
+        </div>
+
+        <details class="seo-details">
+          <summary>Why Northern Virginia arrays benefit from May and November timing</summary>
+          <div class="seo-details-body">
+            McLean oaks and pines finish heavy pollination by mid-May, and autumn canopy drop completes by late November. Twice-yearly reminders clear organic debris before summer UV rays bake sap onto tempered glass and before winter rains push leaves under frame rails.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Seasonal Care Tabs -->
+    <%- include('../partials/sections/seasonal-tabs') %>
+
+    <!-- 4. 4-Step Pure-Water Wash Timeline -->
+    <%- include('../partials/sections/process-timeline') %>
+
+    <!-- Closing Block: Call Now + The ONE Form + Service-Area Map -->
+    <%- include('../partials/closing-block') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+</body>
+</html>

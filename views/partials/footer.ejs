@@ -1,0 +1,75 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="font-size:1.15rem;font-weight:700;margin-bottom:10px;"><%= settings.business_name || siteConfig.businessName %></div>
+        <p class="muted" style="font-size:0.9rem;">
+          Deionized pure-water solar panel cleaning, squirrel guard installation, and exterior roof care serving McLean, VA (<%= settings.service_zips || '22101 & 22102' %>).
+        </p>
+        <div style="margin-top:14px;">
+          <div style="font-size:0.8125rem;color:#94a3b8;">Direct Phone (Call-Only Support)</div>
+          <a href="<%= phoneHref %>" class="tabular" style="font-size:1.25rem;font-weight:700;color:#f59e0b;" data-call-location="footer"><%= phoneDisplay %></a>
+          <div style="font-size:0.8125rem;color:#cbd5e1;margin-top:4px;">Call Hours: <%= callHours %></div>
+          <% if (settings.verified_address) { %>
+            <div style="font-size:0.8125rem;color:#cbd5e1;margin-top:4px;"><%= settings.verified_address %></div>
+          <% } else { %>
+            <div style="font-size:0.8125rem;color:#cbd5e1;margin-top:4px;">Service Area Business — McLean, Fairfax County, VA</div>
+          <% } %>
+        </div>
+        <% if (settings.badge_licensed === 'true' || settings.badge_insured === 'true') { %>
+          <div style="margin-top:12px;font-size:0.8125rem;color:#10b981;font-weight:600;">
+            <%= settings.badge_licensed === 'true' ? 'Verified Licensed' : '' %>
+            <%= (settings.badge_licensed === 'true' && settings.badge_insured === 'true') ? ' · ' : '' %>
+            <%= settings.badge_insured === 'true' ? 'Verified Insured' : '' %>
+          </div>
+        <% } %>
+      </div>
+
+      <div>
+        <h3 style="font-size:0.95rem;color:#fff;margin-bottom:12px;">Services</h3>
+        <ul class="footer-links">
+          <li><a href="/residential-cleaning">Residential Solar Cleaning</a></li>
+          <li><a href="/commercial-cleaning">Commercial Solar Cleaning</a></li>
+          <li><a href="/critter-guards">Critter &amp; Squirrel Guards</a></li>
+          <li><a href="/gutter-cleaning">Gutter Cleaning</a></li>
+          <li><a href="/window-washing">Window Washing</a></li>
+          <li><a href="/maintenance-plans">Maintenance Plans</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 style="font-size:0.95rem;color:#fff;margin-bottom:12px;">McLean Areas &amp; Guides</h3>
+        <ul class="footer-links">
+          <li><a href="/service-areas">All McLean Areas (22101 &amp; 22102)</a></li>
+          <li><a href="/service-areas/langley">Langley (22101)</a></li>
+          <li><a href="/service-areas/chesterbrook">Chesterbrook (22101)</a></li>
+          <li><a href="/service-areas/woodside-estates">Woodside Estates (22102)</a></li>
+          <li><a href="/service-areas/salona-village">Salona Village (22101)</a></li>
+          <li><a href="/service-areas/tysons-border">Tysons Border (22102)</a></li>
+          <li><a href="/blog">Solar Care Blog</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 style="font-size:0.95rem;color:#fff;margin-bottom:12px;">Company &amp; Policies</h3>
+        <ul class="footer-links">
+          <li><a href="/pricing">Pricing &amp; Calculator</a></li>
+          <li><a href="/gallery">Project Gallery</a></li>
+          <li><a href="/about">About Our Process</a></li>
+          <li><a href="/faq">Frequently Asked Questions</a></li>
+          <li><a href="/contact">Contact / Call-Back</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms &amp; Conditions</a></li>
+          <li><a href="/admin/login">Owner Portal</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <%= new Date().getFullYear() %> <%= settings.business_name || siteConfig.businessName %> · McLean, Virginia</span>
+      <span>Phone-only scheduling · <%= serviceHours %></span>
+    </div>
+  </div>
+</footer>
+<script type="module" src="/js/main.js"></script>
+<script type="module" src="/js/the-one-form.js"></script>

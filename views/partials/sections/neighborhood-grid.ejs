@@ -1,0 +1,47 @@
+<%
+  const neighMediaMap = {
+    'langley': 'neigh-langley',
+    'chesterbrook': 'neigh-chesterbrook',
+    'woodside-estates': 'neigh-woodside',
+    'salona-village': 'neigh-salona',
+    'tysons-border': 'neigh-tysons',
+  };
+  const allNeigh = typeof neighborhoods !== 'undefined' ? neighborhoods : siteConfig.neighborhoods;
+%>
+<section class="section" data-section="neighborhoods" data-reveal>
+  <div class="container">
+    <div class="section-header">
+      <p class="kicker">Hyper-Local McLean Routes</p>
+      <h2>Neighborhoods We Serve in 22101 &amp; 22102</h2>
+      <p class="muted">Tap any neighborhood for local pollen, roof pitch, and squirrel notes.</p>
+    </div>
+
+    <div class="photo-grid-3">
+      <% allNeigh.forEach(function(n) { %>
+        <% const mId = neighMediaMap[n.slug] || 'neigh-langley'; %>
+        <a href="/service-areas/<%= n.slug %>" class="overlay-card">
+          <%- include('../picture', { media: mId, sizes: '(max-width: 720px) 100vw, 33vw' }) %>
+          <div class="overlay-card-caption">
+            <div class="meta-line" style="color:#fcd34d;margin-bottom:4px;">
+              <span>McLean, VA <%= n.zip %></span>
+              <span aria-hidden="true">·</span>
+              <span>Illustrative area photo</span>
+            </div>
+            <h3><%= n.name %></h3>
+            <span><%= n.primaryServiceLabel %> →</span>
+          </div>
+        </a>
+      <% }); %>
+      <a href="/service-areas" class="overlay-card">
+        <%- include('../picture', { media: 'hero-aerial-home', sizes: '(max-width: 720px) 100vw, 33vw' }) %>
+        <div class="overlay-card-caption">
+          <div class="meta-line" style="color:#fcd34d;margin-bottom:4px;">
+            <span>ZIP Checker &amp; Map</span>
+          </div>
+          <h3>All McLean Areas</h3>
+          <span>Check your 22101 / 22102 street →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+  <%- include('../partials/breadcrumbs') %>
+
+  <main>
+    <!-- 1. Full-Screen Contact Hero -->
+    <%- include('../partials/hero-full', {
+      heroMedia: 'hero-aerial-home',
+      heroKicker: 'Phone-Only Support · McLean, VA',
+      heroHeadline: 'Contact McLean Solar Wash',
+      heroSubline: 'Call our local number directly or submit a scheduled phone call-back request below.',
+      heroPrimaryCta: 'Request Call Back'
+    }) %>
+
+    <!-- 2. Direct Phone Cards & Dispatch Visuals -->
+    <section class="section section-surface" data-section="contact-cards" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Zero Support Email · Zero Live Chat</p>
+          <h2>Talk Directly With Our McLean Dispatch</h2>
+          <p class="muted">We keep customer support simple: one direct telephone line and one structured request form.</p>
+        </div>
+
+        <div class="photo-grid-2">
+          <article class="photo-card">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'process-step-1', sizes: '(max-width: 720px) 100vw, 50vw', zoomable: true }) %>
+            </div>
+            <div class="photo-card-body">
+              <div class="meta-line"><span>Direct Telephone Line</span></div>
+              <div class="phone-large" style="margin:6px 0 12px;"><%= phoneDisplay %></div>
+              <p class="muted" style="font-size:0.875rem;margin-bottom:16px;">Speak with a local technician about array size, roof stories, and scheduling windows.</p>
+              <a href="<%= phoneHref %>" class="btn btn-gold" data-call-location="contact-card">Call Now</a>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'team-equipment-bay', sizes: '(max-width: 720px) 100vw, 50vw', zoomable: true }) %>
+            </div>
+            <div class="photo-card-body">
+              <div class="meta-line"><span>Service Hours &amp; Territory</span></div>
+              <h3>ZIP 22101 &amp; 22102 Only</h3>
+              <ul class="short-bullets">
+                <li><strong>Call Hours:</strong> <%= callHours %></li>
+                <li><strong>Field Hours:</strong> <%= serviceHours %></li>
+                <li><%= afterHoursMessage %></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <details class="seo-details">
+          <summary>Need to submit a customer review or feedback about a completed wash?</summary>
+          <div class="seo-details-body">
+            Use the single form at the bottom of this page and select "Customer Review" or "Service Issue / Complaint" from the Purpose dropdown. All homeowner reviews are verified against completed McLean requests before publication.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Closing Block: Call Now + The ONE Form + Service-Area Map -->
+    <%- include('../partials/closing-block') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+</body>
+</html>

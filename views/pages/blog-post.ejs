@@ -1,0 +1,89 @@
+<%
+  const postHeroMap = {
+    'solar-panel-cleaning-cost-mclean-va': 'process-step-2',
+    'how-often-clean-solar-panels-northern-virginia': 'season-autumn',
+    'mclean-pollen-season-solar-panels': 'season-spring',
+    'squirrel-damage-prevention-solar-panels-mclean': 'critter-squirrel',
+    'deionized-pure-water-solar-cleaning-explained': 'window-pure-droplets',
+    'solar-panel-cleaning-manufacturer-warranty-guide': 'res-racking-closeup',
+    'signs-your-solar-panels-need-cleaning': 'ba-before',
+    'winter-snow-care-solar-panels-virginia': 'season-winter',
+    'commercial-solar-maintenance-checklist-mclean': 'com-rooftop-tilted',
+    'before-after-solar-cleaning-case-studies-mclean': 'ba-after',
+  };
+  const articleHeroId = postHeroMap[post.slug] || 'season-spring';
+%>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+  <%- include('../partials/breadcrumbs') %>
+
+  <main>
+    <!-- 1. Full-Screen Article Hero -->
+    <%- include('../partials/hero-full', {
+      heroMedia: articleHeroId,
+      heroKicker: post.category + ' · ' + post.readTime + ' · ' + post.publishedLabel,
+      heroHeadline: post.title,
+      heroSubline: post.excerpt,
+      heroPrimaryCta: 'Request Free Quote'
+    }) %>
+
+    <!-- 2. Structured Article Body With Inline Reference Photos -->
+    <article class="section section-surface" data-section="blog-article-body" data-reveal>
+      <div class="container" style="max-width:860px;">
+        <div style="display:grid;gap:28px;">
+          <% post.sections.forEach(function(sec, idx) { %>
+            <section class="card">
+              <h2><%= sec.heading %></h2>
+              <% if (idx === 0) { %>
+                <figure style="margin:0 0 18px 0;">
+                  <%- include('../partials/picture', { media: 'process-step-3', sizes: '(max-width: 860px) 100vw, 820px', withCaption: true, zoomable: true }) %>
+                </figure>
+              <% } %>
+              <% sec.paragraphs.forEach(function(p) { %>
+                <p><%= p %></p>
+              <% }); %>
+              <% if (sec.bullets && sec.bullets.length > 0) { %>
+                <ul class="short-bullets">
+                  <% sec.bullets.forEach(function(b) { %>
+                    <li><%= b %></li>
+                  <% }); %>
+                </ul>
+              <% } %>
+            </section>
+          <% }); %>
+        </div>
+
+        <div class="split-band" style="margin-top:32px;background:var(--color-white);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:24px;">
+          <div>
+            <%- include('../partials/picture', { media: 'process-step-4', sizes: '(max-width: 720px) 100vw, 400px', withCaption: true }) %>
+          </div>
+          <div>
+            <div class="meta-line"><span>Related McLean Service</span></div>
+            <h3>Need help with this on your roof?</h3>
+            <p class="muted">Explore our dedicated service guide or call <strong><%= phoneDisplay %></strong> during <%= callHours %>.</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="/<%= post.targetServiceSlug %>" class="btn btn-primary"><%= post.targetServiceLabel %></a>
+              <a href="/blog" class="btn btn-secondary">All Solar Guides</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Related Guides -->
+    <%- include('../partials/sections/blog-carousel') %>
+
+    <!-- Closing Block: Call Now + The ONE Form + Service-Area Map -->
+    <%- include('../partials/closing-block') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+</body>
+</html>

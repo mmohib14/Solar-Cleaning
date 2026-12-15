@@ -1,0 +1,38 @@
+<%
+  const timelineSteps = [
+    { num: '01', title: 'Inspect', desc: 'Review the array and roof access.', icon: 'M3 12c2-4 5-6 9-6s7 2 9 6c-2 4-5 6-9 6s-7-2-9-6Z M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z' },
+    { num: '02', title: 'Purify', desc: 'Filter water to remove minerals.', icon: 'M12 3c-2.2 3.2-6 7.3-6 11a6 6 0 0 0 12 0c0-3.7-3.8-7.8-6-11Z' },
+    { num: '03', title: 'Clean', desc: 'Lift buildup with soft brushes.', icon: 'm4 20 10-10m-3-3 6 6m-2-9 4 4M3 22h7' },
+    { num: '04', title: 'Review', desc: 'Check the finish and share photos.', icon: 'm5 12 4 4L19 6' },
+  ];
+%>
+<section class="section process-section" data-section="process-timeline" data-reveal>
+  <div class="container">
+    <div class="section-header">
+      <p class="kicker">A simple, careful process</p>
+      <h2>Four steps. No harsh methods.</h2>
+    </div>
+
+    <ol class="process-timeline">
+      <% timelineSteps.forEach(function(st) { %>
+        <li class="process-step">
+          <div class="process-step-top">
+            <span class="process-step-number"><%= st.num %></span>
+            <span class="process-step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="<%= st.icon %>"/></svg>
+            </span>
+          </div>
+          <h3><%= st.title %></h3>
+          <p><%= st.desc %></p>
+        </li>
+      <% }); %>
+    </ol>
+
+    <details class="seo-details">
+      <summary>More about our water and cleaning method</summary>
+      <div class="seo-details-body">
+        Solar glass carries thin anti-reflective micro-coatings that soap surfactants and hard tap minerals can dull over time. Always confirm your panel manufacturer’s exact care PDF, as most Tier-1 specs recommend demineralized or deionized water with soft non-abrasive brushes and low hose pressure.
+      </div>
+    </details>
+  </div>
+</section>

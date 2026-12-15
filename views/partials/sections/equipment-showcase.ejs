@@ -1,0 +1,46 @@
+<%
+  const equipCards = [
+    {
+      mediaId: 'process-step-2',
+      label: 'Mixed-Bed DI Tanks',
+      title: 'Zero-Mineral Pure Water (<10 TDS)',
+      caption: 'Fairfax tap minerals stripped before touching warm solar glass.',
+    },
+    {
+      mediaId: 'process-step-3',
+      label: 'Solar-Rated Nylon',
+      title: 'Soft-Bristle Water-Fed Brushes',
+      caption: 'Agitation designed specifically for anti-reflective tempered glass.',
+    },
+    {
+      mediaId: 'window-pure-droplets',
+      label: 'Spot-Free Evaporation',
+      title: 'Chemical-Free Safe Runoff',
+      caption: 'Zero soaps or bleach protecting McLean turf and gardens.',
+    },
+  ];
+%>
+<section class="section" data-section="equipment-showcase" data-reveal>
+  <div class="container">
+    <div class="section-header">
+      <p class="kicker">Equipment &amp; Eco-Safe Water</p>
+      <h2>Pure-Water Hardware Built for Solar Glass</h2>
+      <p class="muted">Every wash protects roof shingles, flowerbeds, and module coatings.</p>
+    </div>
+
+    <div class="photo-grid-3">
+      <% equipCards.forEach(function(item) { %>
+        <figure class="photo-card" style="margin:0;">
+          <div class="photo-card-media">
+            <%- include('../picture', { media: item.mediaId, sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+          </div>
+          <figcaption class="photo-card-body">
+            <div class="editorial-num"><%= item.label %></div>
+            <h3><%= item.title %></h3>
+            <p class="muted" style="font-size:0.875rem;margin:0;"><%= item.caption %></p>
+          </figcaption>
+        </figure>
+      <% }); %>
+    </div>
+  </div>
+</section>

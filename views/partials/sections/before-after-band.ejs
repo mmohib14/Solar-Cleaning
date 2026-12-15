@@ -1,0 +1,53 @@
+<section class="section comparison-section" data-section="before-after" data-reveal>
+  <div class="container">
+    <div class="split-band">
+      <div class="comparison-copy">
+        <p class="kicker">See the difference</p>
+        <h2>From pollen haze to clear glass</h2>
+        <p class="muted">Slide to compare an illustrative before-and-after cleaning.</p>
+        <a href="/gallery" class="text-link">Explore the project gallery <span aria-hidden="true">→</span></a>
+        <details class="seo-details">
+          <summary>How we document real McLean projects</summary>
+          <div class="seo-details-body">
+            Every completed service includes emailed before-and-after inspection photographs stripped of GPS location data. We publish homeowner project photos to our website gallery only after receiving explicit written permission.
+          </div>
+        </details>
+      </div>
+
+      <div>
+        <% const baAfter = getMedia('ba-after'); const baBefore = getMedia('ba-before'); %>
+        <div class="ba-slider" data-ba-slider>
+          <img
+            src="<%= baAfter.publicPath %>"
+            srcset="<%= buildWebpSrcset(baAfter) %>"
+            sizes="(max-width: 900px) 100vw, 50vw"
+            width="<%= baAfter.width %>"
+            height="<%= baAfter.height %>"
+            alt="<%= baAfter.alt %>"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="ba-before-wrap" data-ba-before>
+            <img
+              src="<%= baBefore.publicPath %>"
+              srcset="<%= buildWebpSrcset(baBefore) %>"
+              sizes="(max-width: 900px) 100vw, 50vw"
+              width="<%= baBefore.width %>"
+              height="<%= baBefore.height %>"
+              alt="<%= baBefore.alt %>"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <span class="ba-label ba-label-left">Before</span>
+          <span class="ba-label ba-label-right">After</span>
+          <div class="ba-handle" data-ba-handle aria-hidden="true">
+            <div class="ba-knob">↔</div>
+          </div>
+        </div>
+        <label for="<%= typeof sliderId !== 'undefined' ? sliderId : 'page-ba-range' %>" class="sr-only">Compare before and after solar panel cleaning</label>
+        <input id="<%= typeof sliderId !== 'undefined' ? sliderId : 'page-ba-range' %>" type="range" min="4" max="96" value="50" class="ba-range-input" data-ba-range />
+      </div>
+    </div>
+  </div>
+</section>

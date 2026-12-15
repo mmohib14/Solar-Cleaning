@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+  <%- include('../partials/breadcrumbs') %>
+
+  <main>
+    <!-- 1. Full-Screen Equipment Hero (No Fake Portraits) -->
+    <%- include('../partials/hero-full', {
+      heroMedia: 'team-equipment-bay',
+      heroKicker: 'Local Focus · Honest Equipment Showcase',
+      heroHeadline: 'About McLean Solar Wash',
+      heroSubline: 'Dedicated pure-water washing and wildlife exclusion serving only McLean 22101 & 22102.',
+      heroPrimaryCta: 'Request Call Back'
+    }) %>
+
+    <!-- 2. Factual Standards Counter Band -->
+    <%- include('../partials/sections/counters-band', { bgId: 'bg-virginia-trees' }) %>
+
+    <!-- 3. Honest Craft & Verified Credentials (3 Photos) -->
+    <section class="section" data-section="about-standards" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Built on Honesty</p>
+          <h2>Three Promises Behind Every Roof Visit</h2>
+          <p class="muted">Real deionized tanks, documented roof photos, and strictly verified trade disclosures.</p>
+        </div>
+
+        <div class="photo-grid-3">
+          <article class="photo-card">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'process-step-2', sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+            </div>
+            <div class="photo-card-body">
+              <div class="editorial-num">01</div>
+              <h3>Zero Soaps or High Pressure</h3>
+              <p class="muted" style="font-size:0.875rem;margin:0;">We wash solely with &lt;10 ppm deionized water and soft solar-rated nylon bristles.</p>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'process-step-4', sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+            </div>
+            <div class="photo-card-body">
+              <div class="editorial-num">02</div>
+              <h3>GPS-Stripped Photo Proof</h3>
+              <p class="muted" style="font-size:0.875rem;margin:0;">Emailed before-and-after inspection photos document your array cleanly without fake claims.</p>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'res-safety-harness', sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+            </div>
+            <div class="photo-card-body">
+              <div class="editorial-num">03</div>
+              <h3>Verified Credentials Only</h3>
+              <p class="muted" style="font-size:0.875rem;margin:0;">
+                <% if (settings.badge_licensed === 'true' && settings.badge_insured === 'true') { %>
+                  Active Virginia trade licensing and insurance details are shared openly on request.
+                <% } else { %>
+                  Credential badges appear publicly only once active license certificates are verified.
+                <% } %>
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <details class="seo-details">
+          <summary>Why we show our equipment instead of stock portraits</summary>
+          <div class="seo-details-body">
+            We believe McLean homeowners deserve full transparency rather than generic stock smiling faces. When our van arrives at your driveway in 22101 or 22102, you see the exact deionized water tanks, carbon-fiber water-fed poles, padded ladder standoffs, and non-penetrating stainless mesh shown across this website.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 4. Pure-Water Equipment Showcase (3 Photos) -->
+    <%- include('../partials/sections/equipment-showcase') %>
+
+    <!-- 5. McLean Property Types Protected (3 Photos) -->
+    <section class="section" data-section="about-properties" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">22101 &amp; 22102 Architecture</p>
+          <h2>Homes &amp; Commercial Roofs We Care For</h2>
+        </div>
+
+        <div class="photo-grid-3">
+          <figure class="photo-card" style="margin:0;">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'hero-aerial-home', sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+            </div>
+            <figcaption class="photo-card-body">
+              <h3>Single-Family Estates</h3>
+              <p class="muted" style="font-size:0.875rem;margin:0;">Two- and three-story McLean roofs surrounded by oak and pine canopy.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card" style="margin:0;">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'service-commercial-card', sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+            </div>
+            <figcaption class="photo-card-body">
+              <h3>Offices &amp; HOA Roofs</h3>
+              <p class="muted" style="font-size:0.875rem;margin:0;">Ballasted flat-roof commercial solar rows along Route 123 and Tysons.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-card" style="margin:0;">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'gallery-modern-suburban', sizes: '(max-width: 720px) 100vw, 33vw', zoomable: true }) %>
+            </div>
+            <figcaption class="photo-card-body">
+              <h3>Exterior Glass &amp; Gutters</h3>
+              <p class="muted" style="font-size:0.875rem;margin:0;">One-visit exterior window washing and roof valley clearing bundled cleanly.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Safety & Care Promise Split Band -->
+    <%- include('../partials/sections/safety-promise-band') %>
+
+    <!-- 7–9. Closing Block: Call Now + The ONE Form + Service-Area Map -->
+    <%- include('../partials/closing-block') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+</body>
+</html>

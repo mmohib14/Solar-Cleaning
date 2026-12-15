@@ -1,0 +1,28 @@
+<section class="closing-call-band" data-section="closing-call">
+  <div class="container">
+    <div class="closing-call-grid">
+      <div>
+        <p class="kicker" style="color:var(--color-gold);">Speak With McLean Solar Wash</p>
+        <h2 style="color:#ffffff;margin-bottom:6px;">Talk with a local solar care specialist</h2>
+        <div class="closing-hours-row">
+          <span><strong>Call Hours:</strong> <%= callHours %></span>
+          <span><strong>Field Hours:</strong> <%= serviceHours %></span>
+          <span><strong>Area:</strong> ZIP 22101 &amp; 22102 Only</span>
+        </div>
+        <p style="font-size:0.875rem;color:#cbd5e1;margin:8px 0 0 0;"><%= afterHoursMessage %></p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+        <a href="<%= phoneHref %>" class="phone-large" style="color:var(--color-gold);" data-call-location="closing-band"><%= phoneDisplay %></a>
+        <a href="<%= phoneHref %>" class="btn btn-gold" data-call-location="closing-cta">Call Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%- include('./the-one-form') %>
+
+<section class="section" data-section="closing-map" data-reveal>
+  <div class="container">
+    <%- include('./service-area-map') %>
+  </div>
+</section>

@@ -1,0 +1,65 @@
+<%
+  const galleryEntries = typeof galleryItems !== 'undefined' ? galleryItems : [
+    { id: 'ba-after', cat: 'residential', caption: 'Illustrative spot-free solar glass after pure-water wash.' },
+    { id: 'service-critter-card', cat: 'critter-guards', caption: 'Non-penetrating steel critter guard mesh around array perimeter.' },
+    { id: 'service-commercial-card', cat: 'commercial', caption: 'Multi-row commercial flat-roof array maintenance in McLean corridor.' },
+    { id: 'process-step-3', cat: 'residential', caption: 'Soft-bristle nylon water-fed pole reaching pitched panels.' },
+    { id: 'service-gutter-card', cat: 'gutters', caption: 'Clearing Virginia oak leaves from residential gutters and rails.' },
+    { id: 'service-window-card', cat: 'windows', caption: 'Pure-water exterior window brushing on two-story brick facade.' },
+    { id: 'process-step-1', cat: 'commercial', caption: 'Tablet field inspection documenting racking and conduit seals.' },
+    { id: 'season-spring', cat: 'residential', caption: 'Yellow spring oak pollen layer needing mid-May deionized wash.' },
+    { id: 'gallery-modern-suburban', cat: 'windows', caption: 'Two-story residential exterior glass and upper roofline view.' },
+  ];
+%>
+<section class="section" data-section="gallery-lightbox" data-reveal>
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:24px;">
+      <div class="section-header" style="margin-bottom:0;">
+        <p class="kicker">Illustrative Visual Archive</p>
+        <h2>Tap Any Image to Inspect Full Size</h2>
+        <p class="muted" style="margin-bottom:0;">Illustrative examples only—verified homeowner job photos require signed consent.</p>
+      </div>
+      <div class="season-tab-bar" style="margin-bottom:0;" role="group" aria-label="Filter gallery photos">
+        <button type="button" class="season-tab-btn is-active" aria-pressed="true" data-gallery-filter="all">All</button>
+        <button type="button" class="season-tab-btn" aria-pressed="false" data-gallery-filter="residential">Residential</button>
+        <button type="button" class="season-tab-btn" aria-pressed="false" data-gallery-filter="commercial">Commercial</button>
+        <button type="button" class="season-tab-btn" aria-pressed="false" data-gallery-filter="critter-guards">Critter Guards</button>
+        <button type="button" class="season-tab-btn" aria-pressed="false" data-gallery-filter="gutters">Gutters</button>
+        <button type="button" class="season-tab-btn" aria-pressed="false" data-gallery-filter="windows">Windows</button>
+      </div>
+    </div>
+
+    <div class="masonry-grid">
+      <% galleryEntries.forEach(function(item) { %>
+        <% const m = getMedia(item.id); %>
+        <figure class="masonry-item" data-gallery-card="<%= item.cat %>">
+          <button
+            type="button"
+            class="lightbox-open-btn"
+            data-lightbox-trigger
+            data-lb-src="<%= m.publicPath %>"
+            data-lb-alt="<%= m.alt %>"
+            data-lb-caption="<%= item.caption %> (Illustrative image)"
+          >
+            <%- include('../picture', { media: m, sizes: '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw' }) %>
+            <figcaption class="picture-caption"><%= item.caption %> · Illustrative</figcaption>
+          </button>
+        </figure>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<dialog class="lightbox-dialog" data-lightbox-dialog aria-label="Image inspection lightbox">
+  <div class="lightbox-body">
+    <img class="lightbox-media" data-lightbox-img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1200" height="800" alt="Full-size solar cleaning gallery preview" />
+    <div class="lightbox-bar">
+      <p data-lightbox-caption style="margin:0;font-size:0.9rem;color:#e2e8f0;"></p>
+      <div style="display:flex;gap:8px;">
+        <button type="button" class="btn btn-ghost-light btn-sm" data-lightbox-prev>← Prev</button>
+        <button type="button" class="btn btn-ghost-light btn-sm" data-lightbox-next>Next →</button>
+        <button type="button" class="btn btn-gold btn-sm" data-lightbox-close>Close</button>
+      </div>
+    </div>
+  </div>
+</dialog>

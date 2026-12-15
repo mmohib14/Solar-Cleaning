@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body style="background:var(--color-surface);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;">
+  <div class="card" style="width:100%;max-width:460px;">
+    <div class="meta-line">
+      <span><%= siteConfig.businessName %></span>
+      <span aria-hidden="true">·</span>
+      <span>Owner Portal</span>
+    </div>
+
+    <% if (needsSetup) { %>
+      <h1>Initial Admin Setup</h1>
+      <p class="muted" style="font-size:0.9375rem;">
+        Create your first owner account below (hashed via bcrypt). Alternatively, configure <code>ADMIN_PASSCODE</code> in your server environment.
+      </p>
+      <div class="alert hidden" data-auth-status role="status"></div>
+      <form class="form-grid" data-admin-bootstrap-form>
+        <div class="field">
+          <label for="boot-name">Owner Name</label>
+          <input id="boot-name" name="name" type="text" class="input" required placeholder="Owner Name" />
+        </div>
+        <div class="field">
+          <label for="boot-email">Admin Email</label>
+          <input id="boot-email" name="email" type="email" class="input" required placeholder="owner@mcleansolarwash.com" />
+        </div>
+        <div class="field">
+          <label for="boot-pw">Password (min 8 characters)</label>
+          <input id="boot-pw" name="password" type="password" class="input" required minlength="8" />
+        </div>
+        <button type="submit" class="btn btn-primary">Create Admin Account &amp; Sign In</button>
+      </form>
+    <% } else { %>
+      <h1>Admin Sign In</h1>
+      <p class="muted" style="font-size:0.9375rem;">
+        Sign in to manage McLean leads, phone call logs, pricing rules, and review approvals.
+      </p>
+      <div class="alert hidden" data-auth-status role="status"></div>
+      <form class="form-grid" data-admin-login-form>
+        <div class="field">
+          <label for="login-email">Email</label>
+          <input id="login-email" name="email" type="email" class="input" required autocomplete="username" />
+        </div>
+        <div class="field">
+          <label for="login-pw">Password <%= envPasscodeActive ? '(or ADMIN_PASSCODE)' : '' %></label>
+          <input id="login-pw" name="password" type="password" class="input" required autocomplete="current-password" />
+        </div>
+        <div class="field hidden" data-2fa-login-row>
+          <label for="login-2fa">6-Digit Authenticator Code (2FA)</label>
+          <input id="login-2fa" name="totpCode" type="text" inputmode="numeric" maxlength="6" class="input mono" placeholder="123456" />
+        </div>
+        <button type="submit" class="btn btn-primary">Sign In</button>
+      </form>
+
+      <div style="margin-top:16px;display:flex;justify-content:space-between;align-items:center;font-size:0.875rem;">
+        <button type="button" style="background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;color:#475569;" data-forgot-toggle>Forgot password?</button>
+        <a href="/" style="color:#475569;">← Back to public site</a>
+      </div>
+
+      <div class="hidden" data-forgot-box style="margin-top:18px;padding-top:16px;border-top:1px solid var(--color-border);">
+        <div class="alert hidden" data-forgot-status></div>
+        <form class="form-grid" data-forgot-form>
+          <div class="field">
+            <label for="forgot-email">Admin Email for Reset Link</label>
+            <input id="forgot-email" name="email" type="email" class="input" required />
+          </div>
+          <button type="submit" class="btn btn-secondary btn-sm">Send Reset Link</button>
+        </form>
+      </div>
+    <% } %>
+  </div>
+
+  <script type="module" src="/js/admin.js"></script>
+</body>
+</html>

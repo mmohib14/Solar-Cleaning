@@ -1,0 +1,221 @@
+-- McLean Solar Wash — MySQL 8.0 Reference Schema (14 tables)
+
+CREATE TABLE IF NOT EXISTS users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  email VARCHAR(190) NOT NULL UNIQUE,
+  name VARCHAR(120) NOT NULL,
+  password_hash VARCHAR(255) NOT NULL,
+  role VARCHAR(32) NOT NULL DEFAULT 'admin',
+  failed_attempts INT NOT NULL DEFAULT 0,
+  locked_until DATETIME NULL,
+  session_version INT NOT NULL DEFAULT 1,
+  totp_secret VARCHAR(128) NULL,
+  totp_enabled TINYINT(1) NOT NULL DEFAULT 0,
+  reset_token_hash VARCHAR(128) NULL,
+  reset_expires_at DATETIME NULL,
+  last_login_at DATETIME NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS customers (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(150) NOT NULL,
+  phone VARCHAR(40) NOT NULL,
+  email VARCHAR(190) NOT NULL,
+  street_address VARCHAR(255) NULL,
+  zip VARCHAR(10) NULL,
+  notes TEXT NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_customers_phone (phone),
+  INDEX idx_customers_email (email)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS services (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  slug VARCHAR(120) NOT NULL UNIQUE,
+  title VARCHAR(160) NOT NULL,
+  short_title VARCHAR(80) NOT NULL,
+  category VARCHAR(64) NOT NULL,
+  summary TEXT NOT NULL,
+  hero_description TEXT NOT NULL,
+  starting_price DECIMAL(10,2) NOT NULL DEFAULT 0.00,
+  features_json TEXT NOT NULL,
+  is_active TINYINT(1) NOT NULL DEFAULT 1,
+  sort_order INT NOT NULL DEFAULT 0,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS leads (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  request_id VARCHAR(32) NOT NULL UNIQUE,
+  customer_id INT NULL,
+  purpose VARCHAR(64) NOT NULL,
+  status VARCHAR(32) NOT NULL DEFAULT 'New',
+  name VARCHAR(150) NOT NULL,
+  phone VARCHAR(40) NOT NULL,
+  email VARCHAR(190) NOT NULL,
+  street_address VARCHAR(255) NULL,
+  zip VARCHAR(10) NULL,
+  panel_count INT NULL,
+  roof_height INT NULL,
+  accessibility VARCHAR(64) NULL,
+  service_slug VARCHAR(120) NULL,
+  preferred_date VARCHAR(32) NULL,
+  preferred_time VARCHAR(64) NULL,
+  estimated_min DECIMAL(10,2) NULL,
+  estimated_max DECIMAL(10,2) NULL,
+  quoted_price DECIMAL(10,2) NULL,
+  message TEXT NULL,
+  notes TEXT NULL,
+  leadsmart_status VARCHAR(32) NOT NULL DEFAULT 'pending',
+  leadsmart_external_id VARCHAR(120) NULL,
+  leadsmart_attempts INT NOT NULL DEFAULT 0,
+  leadsmart_last_error TEXT NULL,
+  submission_hash VARCHAR(64) NULL,
+  source VARCHAR(64) NOT NULL DEFAULT 'web_form',
+  callback_pending TINYINT(1) NOT NULL DEFAULT 1,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_leads_status (status),
+  INDEX idx_leads_hash (submission_hash),
+  CONSTRAINT fk_leads_customer FOREIGN KEY (customer_id) REFERENCES customers(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS bookings (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  lead_id INT NOT NULL,
+  customer_id INT NULL,
+  service_slug VARCHAR(120) NOT NULL,
+  scheduled_date VARCHAR(32) NULL,
+  scheduled_time VARCHAR(64) NULL,
+  timezone VARCHAR(64) NOT NULL DEFAULT 'America/New_York',
+  status VARCHAR(32) NOT NULL DEFAULT 'Pending',
+  quoted_price DECIMAL(10,2) NULL,
+  reminder_sent TINYINT(1) NOT NULL DEFAULT 0,
+  notes TEXT NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  CONSTRAINT fk_bookings_lead FOREIGN KEY (lead_id) REFERENCES leads(id) ON DELETE CASCADE,
+  CONSTRAINT fk_bookings_customer FOREIGN KEY (customer_id) REFERENCES customers(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS reviews (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  lead_id INT NULL,
+  author_name VARCHAR(120) NOT NULL,
+  neighborhood VARCHAR(120) NULL,
+  zip VARCHAR(10) NULL,
+  rating TINYINT NOT NULL,
+  comment TEXT NOT NULL,
+  status VARCHAR(32) NOT NULL DEFAULT 'pending',
+  is_verified TINYINT(1) NOT NULL DEFAULT 0,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_reviews_lead FOREIGN KEY (lead_id) REFERENCES leads(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS pricing (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  rule_key VARCHAR(80) NOT NULL UNIQUE,
+  label VARCHAR(160) NOT NULL,
+  category VARCHAR(64) NOT NULL,
+  unit_price DECIMAL(10,2) NOT NULL DEFAULT 0.00,
+  min_price DECIMAL(10,2) NOT NULL DEFAULT 0.00,
+  multiplier DECIMAL(6,3) NOT NULL DEFAULT 1.000,
+  description TEXT NULL,
+  is_owner_configured TINYINT(1) NOT NULL DEFAULT 0,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS settings (
+  setting_key VARCHAR(120) PRIMARY KEY,
+  setting_value TEXT NOT NULL,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS plans (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  slug VARCHAR(80) NOT NULL UNIQUE,
+  name VARCHAR(120) NOT NULL,
+  cadence VARCHAR(80) NOT NULL,
+  price_label VARCHAR(120) NOT NULL,
+  base_price DECIMAL(10,2) NOT NULL DEFAULT 0.00,
+  description TEXT NOT NULL,
+  features_json TEXT NOT NULL,
+  is_active TINYINT(1) NOT NULL DEFAULT 1,
+  sort_order INT NOT NULL DEFAULT 0,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS call_logs (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  lead_id INT NULL,
+  caller_name VARCHAR(150) NOT NULL,
+  caller_phone VARCHAR(40) NOT NULL,
+  zip VARCHAR(10) NULL,
+  direction VARCHAR(32) NOT NULL DEFAULT 'inbound',
+  outcome VARCHAR(80) NOT NULL,
+  followup_needed TINYINT(1) NOT NULL DEFAULT 0,
+  followup_completed TINYINT(1) NOT NULL DEFAULT 0,
+  duration_minutes INT NOT NULL DEFAULT 0,
+  notes TEXT NULL,
+  logged_by_user_id INT NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_call_logs_lead FOREIGN KEY (lead_id) REFERENCES leads(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS consents (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  lead_id INT NOT NULL,
+  consent_type VARCHAR(64) NOT NULL DEFAULT 'tcpa_contact',
+  consent_text TEXT NOT NULL,
+  consented TINYINT(1) NOT NULL DEFAULT 1,
+  ip_address VARCHAR(64) NULL,
+  user_agent VARCHAR(255) NULL,
+  consented_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_consents_lead FOREIGN KEY (lead_id) REFERENCES leads(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS uploads (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  lead_id INT NOT NULL,
+  storage_provider VARCHAR(32) NOT NULL,
+  object_key VARCHAR(255) NOT NULL,
+  original_name VARCHAR(255) NOT NULL,
+  mime_type VARCHAR(64) NOT NULL,
+  byte_size INT NOT NULL,
+  exif_stripped TINYINT(1) NOT NULL DEFAULT 1,
+  preview_blob LONGBLOB NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_uploads_lead FOREIGN KEY (lead_id) REFERENCES leads(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS leadsmart_sync_logs (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  lead_id INT NOT NULL,
+  attempt_number INT NOT NULL DEFAULT 1,
+  status VARCHAR(32) NOT NULL,
+  http_status INT NULL,
+  request_payload TEXT NULL,
+  response_body TEXT NULL,
+  error_message TEXT NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_sync_lead FOREIGN KEY (lead_id) REFERENCES leads(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS jobs (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  job_type VARCHAR(64) NOT NULL,
+  payload_json TEXT NOT NULL,
+  status VARCHAR(32) NOT NULL DEFAULT 'pending',
+  attempts INT NOT NULL DEFAULT 0,
+  max_attempts INT NOT NULL DEFAULT 4,
+  next_run_at DATETIME NOT NULL,
+  last_error TEXT NULL,
+  completed_at DATETIME NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_jobs_status_run (status, next_run_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

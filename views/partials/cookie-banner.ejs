@@ -1,0 +1,11 @@
+<% if (typeof analytics !== 'undefined' && analytics.usesNonEssentialCookies) { %>
+<aside class="cookie-banner hidden" data-cookie-banner aria-label="Analytics cookie preferences">
+  <p style="margin:0 0 10px 0;font-size:0.875rem;">
+    <strong>Analytics Preference:</strong> We use optional analytics cookies to measure phone call clicks and service demand in McLean. No personal data is included in analytics events.
+  </p>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+    <button type="button" class="btn btn-primary btn-sm" data-cookie-accept>Accept Analytics</button>
+    <button type="button" class="btn btn-secondary btn-sm" data-cookie-decline>Essential Only</button>
+  </div>
+</aside>
+<% } %>

@@ -1,0 +1,52 @@
+<%
+  const blogMediaMap = {
+    'solar-panel-cleaning-cost-mclean-va': 'process-step-2',
+    'how-often-clean-solar-panels-northern-virginia': 'service-residential-card',
+    'mclean-pollen-season-solar-panels': 'season-spring',
+    'squirrel-damage-prevention-solar-panels-mclean': 'critter-squirrel',
+    'deionized-pure-water-solar-cleaning-explained': 'window-pure-droplets',
+    'solar-panel-cleaning-manufacturer-warranty-guide': 'res-racking-closeup',
+    'signs-your-solar-panels-need-cleaning': 'ba-before',
+    'winter-snow-care-solar-panels-virginia': 'season-winter',
+    'commercial-solar-maintenance-checklist-mclean': 'com-rooftop-tilted',
+    'before-after-solar-cleaning-case-studies-mclean': 'ba-after',
+  };
+  const postsList = typeof posts !== 'undefined' ? posts : siteConfig.blogPosts;
+%>
+<section class="section" data-section="blog-carousel" data-reveal>
+  <div class="container" data-carousel-wrap>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:28px;">
+      <div class="section-header" style="margin-bottom:0;">
+        <p class="kicker">Northern Virginia Resource Library</p>
+        <h2>McLean Solar Care Guides</h2>
+        <p class="muted" style="margin-bottom:0;">Swipe horizontally or use arrows to explore local guides.</p>
+      </div>
+      <div class="carousel-controls">
+        <button type="button" class="carousel-btn" aria-label="Scroll guides left" data-carousel-prev>←</button>
+        <button type="button" class="carousel-btn" aria-label="Scroll guides right" data-carousel-next>→</button>
+        <a href="/blog" class="btn btn-secondary btn-sm">All Guides</a>
+      </div>
+    </div>
+
+    <div class="carousel-track" data-carousel-track>
+      <% postsList.forEach(function(post) { %>
+        <% const mId = blogMediaMap[post.slug] || 'hero-aerial-home'; %>
+        <article class="photo-card">
+          <a href="/blog/<%= post.slug %>" class="photo-card-media">
+            <%- include('../picture', { media: mId, sizes: '340px', zoomable: true }) %>
+          </a>
+          <div class="photo-card-body">
+            <div class="meta-line">
+              <span><%= post.category %></span>
+              <span aria-hidden="true">·</span>
+              <span><%= post.readTime %></span>
+            </div>
+            <h3><a href="/blog/<%= post.slug %>"><%= post.title %></a></h3>
+            <p class="muted" style="font-size:0.875rem;margin:0 0 8px 0;"><%= post.excerpt %></p>
+            <a href="/blog/<%= post.slug %>" style="font-weight:600;text-decoration:underline;margin-top:auto;">Read Guide →</a>
+          </div>
+        </article>
+      <% }); %>
+    </div>
+  </div>
+</section>

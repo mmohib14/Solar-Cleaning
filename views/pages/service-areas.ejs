@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="has-mobile-bar">
+  <%- include('../partials/header') %>
+  <%- include('../partials/breadcrumbs') %>
+
+  <main>
+    <!-- 1. Full-Screen Service Areas Hero -->
+    <%- include('../partials/hero-full', {
+      heroMedia: 'neigh-langley',
+      heroKicker: 'Fairfax County · McLean Only',
+      heroHeadline: 'Solar Cleaning Across McLean 22101 & 22102',
+      heroSubline: 'Fast local routing tailored to Langley, Chesterbrook, Woodside Estates, Salona, and Tysons.',
+      heroPrimaryCta: 'Check Your Street'
+    }) %>
+
+    <!-- 2. Two-Up ZIP 22101 & 22102 Coverage Split -->
+    <section class="section section-surface" data-section="service-areas-zips" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Focused Territory</p>
+          <h2>Two ZIP Codes, Every Street Covered</h2>
+          <p class="muted">Staying dedicated to McLean keeps travel tight and scheduling responsive.</p>
+        </div>
+
+        <div class="photo-grid-2">
+          <article class="photo-card">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'hero-aerial-home', sizes: '(max-width: 720px) 100vw, 50vw', zoomable: true }) %>
+            </div>
+            <div class="photo-card-body">
+              <div class="meta-line"><span>ZIP 22101</span><span aria-hidden="true">·</span><span>Eastern &amp; Central McLean</span></div>
+              <h3>Langley, Chesterbrook &amp; Salona</h3>
+              <ul class="short-bullets">
+                <li>Mature oak and pine canopy care</li>
+                <li>Estate standing-seam &amp; slate safety</li>
+                <li>Bundled gutter &amp; window add-ons</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <div class="photo-card-media">
+              <%- include('../partials/picture', { media: 'service-commercial-card', sizes: '(max-width: 720px) 100vw, 50vw', zoomable: true }) %>
+            </div>
+            <div class="photo-card-body">
+              <div class="meta-line"><span>ZIP 22102</span><span aria-hidden="true">·</span><span>Western McLean &amp; Tysons Edge</span></div>
+              <h3>Woodside Estates &amp; Tysons Border</h3>
+              <ul class="short-bullets">
+                <li>Multi-plane residential and HOA arrays</li>
+                <li>Route 7 &amp; Route 123 dust flushing</li>
+                <li>Commercial flat-roof row cleaning</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <details class="seo-details">
+          <summary>Borderline Fairfax addresses near Great Falls or Falls Church</summary>
+          <div class="seo-details-body">
+            Online form estimates accept McLean ZIP codes 22101 and 22102 directly. If your property sits immediately adjacent to Georgetown Pike, Lewinsville Road, or Old Dominion Drive, call us during business hours to verify technician availability.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 3. Neighborhood Photo Grid -->
+    <%- include('../partials/sections/neighborhood-grid') %>
+
+    <!-- 4. Seasonal Care Visual Tabs -->
+    <%- include('../partials/sections/seasonal-tabs') %>
+
+    <!-- 5. Complete Visual Services Grid -->
+    <%- include('../partials/sections/services-visual-grid') %>
+
+    <!-- Closing Block: Call Now + The ONE Form + Service-Area Map -->
+    <%- include('../partials/closing-block') %>
+  </main>
+
+  <%- include('../partials/mobile-bar') %>
+  <%- include('../partials/cookie-banner') %>
+  <%- include('../partials/footer') %>
+</body>
+</html>

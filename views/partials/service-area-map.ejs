@@ -1,0 +1,87 @@
+<div class="grid-2" style="align-items:center;">
+  <div>
+    <p class="kicker">Exclusively McLean, Fairfax County</p>
+    <h2>Serving McLean ZIP Codes 22101 &amp; 22102</h2>
+    <p class="muted">Local knowledge, focused routes, and convenient scheduling across both McLean ZIP codes.</p>
+
+    <div class="grid-2" style="gap:12px;margin-bottom:20px;">
+      <div class="card" style="padding:18px;">
+        <div class="meta-line"><span>ZIP 22101</span></div>
+        <strong>Central &amp; East McLean</strong>
+        <p class="muted" style="font-size:0.875rem;margin:6px 0 10px 0;">Langley · Chesterbrook · Salona Village</p>
+        <a href="/service-areas/langley" class="text-link">Explore 22101 <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="card" style="padding:18px;">
+        <div class="meta-line"><span>ZIP 22102</span></div>
+        <strong>West McLean &amp; Tysons Border</strong>
+        <p class="muted" style="font-size:0.875rem;margin:6px 0 10px 0;">Woodside Estates · Scotts Run · Tysons Border</p>
+        <a href="/service-areas/woodside-estates" class="text-link">Explore 22102 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <form data-zip-check-form style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+      <label for="mclean-zip-check" class="sr-only">Enter your 5-digit ZIP code</label>
+      <input
+        id="mclean-zip-check"
+        name="zipCheck"
+        type="text"
+        maxlength="5"
+        inputmode="numeric"
+        class="input tabular"
+        style="max-width:200px;"
+        placeholder="Check ZIP (e.g. 22101)"
+      />
+      <button type="submit" class="btn btn-primary btn-sm">Check Service Area</button>
+    </form>
+    <div class="alert hidden" data-zip-check-result style="margin-top:12px;"></div>
+  </div>
+
+  <div>
+    <% if (typeof mapsEmbedUrl !== 'undefined' && mapsEmbedUrl) { %>
+      <div class="card" style="padding:0;overflow:hidden;">
+        <iframe
+          title="McLean Solar Wash Service Area Map"
+          src="<%= mapsEmbedUrl %>"
+          width="100%"
+          height="380"
+          style="border:0;display:block;"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    <% } else { %>
+      <div class="card" style="padding:22px;">
+        <div class="meta-line">
+          <span>McLean Corridor Map</span>
+          <span aria-hidden="true">·</span>
+          <span>22101 &amp; 22102 Boundaries</span>
+        </div>
+        <svg viewBox="0 0 460 320" role="img" aria-label="Interactive boundary map of McLean Virginia ZIP 22101 and 22102 neighborhoods" style="width:100%;height:auto;border-radius:8px;background:#f8fafc;border:1px solid rgba(15,23,42,0.08);">
+          <path d="M20,42 Q180,18 320,54 T445,88" fill="none" stroke="#93c5fd" stroke-width="10" stroke-linecap="round" />
+          <text x="275" y="34" font-size="11" fill="#1e3a8a" font-weight="600">Potomac River</text>
+          <polygon points="48,110 218,74 238,248 76,272" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" />
+          <polygon points="222,74 422,102 406,276 242,248" fill="#d1fae5" stroke="#10b981" stroke-width="2" />
+          <line x1="78" y1="210" x2="408" y2="144" stroke="#64748b" stroke-width="2" stroke-dasharray="5,4" />
+          <line x1="158" y1="78" x2="294" y2="268" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4" />
+          <circle cx="290" cy="128" r="6" fill="#0f172a" />
+          <text x="302" y="132" font-size="12" font-weight="700" fill="#0f172a">Langley (22101)</text>
+          <circle cx="348" cy="192" r="6" fill="#0f172a" />
+          <text x="275" y="212" font-size="12" font-weight="700" fill="#0f172a">Chesterbrook (22101)</text>
+          <circle cx="268" cy="182" r="6" fill="#0f172a" />
+          <text x="242" y="168" font-size="11" font-weight="600" fill="#0f172a">Salona Village</text>
+          <circle cx="130" cy="144" r="6" fill="#0f172a" />
+          <text x="82" y="132" font-size="12" font-weight="700" fill="#0f172a">Woodside Estates (22102)</text>
+          <circle cx="152" cy="236" r="6" fill="#0f172a" />
+          <text x="92" y="256" font-size="12" font-weight="700" fill="#0f172a">Tysons Border (22102)</text>
+        </svg>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:12px;font-size:0.8125rem;">
+          <a href="/service-areas/langley" style="text-decoration:underline;">Langley</a>
+          <a href="/service-areas/chesterbrook" style="text-decoration:underline;">Chesterbrook</a>
+          <a href="/service-areas/woodside-estates" style="text-decoration:underline;">Woodside Estates</a>
+          <a href="/service-areas/salona-village" style="text-decoration:underline;">Salona Village</a>
+          <a href="/service-areas/tysons-border" style="text-decoration:underline;">Tysons Border</a>
+        </div>
+      </div>
+    <% } %>
+  </div>
+</div>
