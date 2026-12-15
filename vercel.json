@@ -1,13 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "express",
   "buildCommand": "npm run build",
+  "outputDirectory": null,
   "functions": {
     "app.ts": {
-      "includeFiles": [
-        "views/**",
-        "images-manifest.json",
-        "migrations/schema.mysql.sql"
-      ],
+      "includeFiles": "{views/**,images-manifest.json,migrations/schema.mysql.sql}",
       "maxDuration": 60
     }
   }
